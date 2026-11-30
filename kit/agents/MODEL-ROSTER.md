@@ -32,5 +32,5 @@ policy intent only — this file is the only per-agent model mapping doc.
 | `ui-designer` | studio | `openrouter/anthropic/claude-haiku-5.5` | high |
 | `bookkeeper` | finance | `openrouter/z-ai/glm-5.3-flash` | high |
 | `director` | finance | `openrouter/z-ai/glm-5.3-flash` | high |
-| `oracle (builtin)` | builtin | `anthropic/claude-haiku-5.5` | high |
+| `oracle (builtin)` | builtin | `openrouter/anthropic/claude-haiku-5.5` | high |
 | `reviewer (builtin)` | builtin | `openrouter/anthropic/claude-haiku-5.5` | high |
