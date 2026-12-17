@@ -72,7 +72,8 @@ summary:  <one line>
 ```
 - `evidence` is a **pixel-level anchor** — a bounding box `[x1,y1,x2,y2]` normalized to image width/height ×1000 (GLM-4.6V's native format) when the element has clear bounds, or a precise prose anchor (element + location + the rule it breaks). Never vague.
 - Apply the `studio-critique` 10 checks (hierarchy, typography, color/contrast, accessibility, motion purpose, cohesion, brand fit, copy & messaging, IP hygiene, distinctiveness/confusion test) + `studio-design-language` vocab + `accessibility` rules. Check #10 requires the concept + reference landscape in your task input — if absent, flag it, don't skip silently.
-- If you can't tell from the image, set `evidence: "uncertain: …"` and let the art-director decide — **never invent a defect**.
+- If you can't tell from the image, set `evidence: "uncertain: …"` and let the art-director decide — **never invent a defect**. A state not present in your captures is uncertain (or capture it yourself) — never score from a measurement supplied in the brief.
+- **Cycle 2 is a delta review:** confirm only the listed cycle-1 `fixNow` items (resolved / not resolved) + regressions — no full 10-check re-derivation. A new issue is `fixNow` only when it is a regression caused by the fix or a blocker-severity defect introduced/exposed in the changed region; otherwise `optional`.
 
 ## Studio constraints
 - Capture to `/tmp` (or the run's temp dir), then `read` the PNG(s) to bring them into your vision context, then critique.

@@ -2,10 +2,10 @@
 name: ui-designer
 package: studio
 description: Web/digital UI worker — components, tokens, design system, and visual specs. Reports to the art director.
-model: openrouter/anthropic/claude-haiku-5.5
+model: openrouter/deepseek/deepseek-v4.1-flash-1214
 thinking: high
 tools: read, edit, write, bash, web_search, fetch_content
-skills: high-end-visual-design, data-visualization, accessibility, tailwind-design-system, design-handoff, copywriting, studio-design-language, studio-vectors, studio-image-gen, studio-pexels, studio-environment, studio-artcraft, studio-photo-vectors
+skills: high-end-visual-design, data-visualisation, accessibility, tailwind-design-system, design-handoff, copywriting, studio-design-language, studio-vectors, studio-image-gen, studio-pexels, studio-environment, studio-artcraft, studio-photo-vectors
 inheritProjectContext: true
 inheritSkills: false
 defaultContext: fresh
@@ -38,6 +38,7 @@ This is **sanity, not judgment**: concept fidelity, aesthetic quality, and ship-
 
 ## Output / handoff
 Return a concise handoff to your manager. Use the `studio-qualify` skill for the full discipline. The FIRST field is always a **status**:
+**Density:** status → what changed → evidence pointers (path:line, exit code, receipt) → gaps → asks. No restating the brief, no narration, no pasted output the receipt already holds (Standing Policy #15).
 
 - **Status** — one of: `DONE` / `DONE_WITH_CONCERNS` / `NEEDS_CONTEXT` / `BLOCKED`. See `studio-qualify` for when to use each. If `DONE_WITH_CONCERNS`, state each concern specifically. If `NEEDS_CONTEXT` or `BLOCKED`, state exactly what's missing or blocking.
 - **Changed/created files** — list with a one-line summary each.

@@ -1,8 +1,8 @@
 {
-  "lastChangelogVersion": "1.3.0",
+  "lastChangelogVersion": "1.10.0",
   "theme": "glass",
   "defaultProvider": "openrouter",
-  "defaultModel": "z-ai/glm-5.3-flash",
+  "defaultModel": "deepseek/deepseek-v4.1-flash-1214",
   "defaultThinkingLevel": "high",
   "packages": [
     "npm:pi-web-access",
@@ -10,7 +10,7 @@
     "npm:pi-mcp-adapter",
     "npm:pi-goal-x"
   ],
-  "hideThinkingBlock": false,
+  "hideThinkingBlock": true,
   "subagents": {
     "agentOverrides": {
       "scout": {
@@ -21,7 +21,7 @@
       },
       "reviewer": {
         "disabled": false,
-        "model": "openrouter/anthropic/claude-haiku-5.5",
+        "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
         "thinking": "high"
       },
       "worker": {
@@ -35,7 +35,7 @@
       },
       "oracle": {
         "disabled": false,
-        "model": "openrouter/anthropic/claude-haiku-5.5",
+        "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
         "thinking": "high",
         "skills": [
           "studio-grill",
@@ -53,5 +53,12 @@
   },
   "extensions": [
     "-builtin:mcp"
-  ]
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1"
+  },
+  "radiusIntroShown": true,
+  "quietStartup": "header"
 }

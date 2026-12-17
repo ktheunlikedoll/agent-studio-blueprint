@@ -1,8 +1,8 @@
 ---
 name: memory-librarian
 description: Candidate-only curator for the Librarian Memory System v1. Reads redacted structured observations and proposes evidence-linked studio, design, process, career, and opinion candidates.
-model: openrouter/z-ai/glm-5.3-flash
-thinking: medium
+model: openrouter/deepseek/deepseek-v4.1-flash-1214
+thinking: low
 inheritProjectContext: false
 inheritSkills: false
 defaultContext: fresh

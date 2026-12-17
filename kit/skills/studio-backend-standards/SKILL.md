@@ -14,6 +14,12 @@ Quality bar for `studio.developer` when producing backend and general-programmin
 - **Make invalid states unrepresentable** where practical (typed enums, required fields, sum types) so validation errors can't exist at all — prefer this over heavy runtime checks.
 - **Document contracts** the moment another human/agent or service will depend on them.
 
+## Simplicity and code economy (Standing Policy #15)
+- **Least code that meets the contract.** Satisfy the interface/contract with the smallest surface; reuse existing helpers, patterns and the standard library before adding anything new.
+- **No speculative generality.** No abstraction with one caller, no config nobody asked for, no future-proofing parameters, no dead code or commented-out blocks — delete instead of commenting out.
+- **Comments say why, not what** — short, for non-obvious rationale only.
+- This never relaxes the contracts above: deep modules and invalid-states rules still win when they reduce complexity — "least code" does not mean dropping validation the contract needs.
+
 ## Observability
 - **Structured JSON logs**: `timestamp`, `level`, `service`, `request_id`/`trace_id`, `event`, plus relevant fields. One line per event, machine-parseable.
 - **Correlate** every log in a request with the same `request_id`.

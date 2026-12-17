@@ -13,6 +13,8 @@ The starter kit bundles engine-authored orchestration files and skills. The item
 | `watch-skill-video-evidence` | Engine adapter around upstream `watch-skill`; https://github.com/oxbshw/watch-skill | Install the upstream CLI with its documented Python toolchain, then add the adapter separately. |
 | `webapp-testing` | Upstream Playwright testing skill with its own complete terms. | Install the upstream skill and Python Playwright according to its documentation. |
 | `herdr` | External terminal multiplexer integration; requires the Herdr runtime. | Install Herdr using its official distribution, then add the skill separately. |
+| `last30days` | House wrapper around a third-party social-signal research engine (pinned local install; needs its own runtime and API keys). | Install the upstream last30days engine separately, add the skill under `~/.pi/agent/skills/last30days/`, and review its licenses and key requirements. |
+| `studio-pricing-intake` | Pricing-intake skill for the quote pipeline; depends on a business-specific deterministic pricing engine (`price_engine.py`) not included here. | Not bundled; define your own pricing policy and deterministic engine, or adapt the skill to your own. |
 | Sensitive payment-provider onboarding skill | Client-specific payment-provider integration with credentials and legal acceptance steps. | Not bundled; use only an independently reviewed integration for your own provider and context. |
 | `studio-client-deploy` | Deployment convention tied to a particular business, host, and credential setup. | Define your own deployment policy and runner; do not copy a deployment runner without reviewing it. |
 
@@ -21,7 +23,8 @@ The starter kit bundles engine-authored orchestration files and skills. The item
 - `bin/pi` is supplied by the official Pi installation rather than this kit. Install Pi using the official command in `SETUP.md`.
 - `bin/fd` and `bin/rg` are platform binaries and are not redistributed. Install `fd` and `ripgrep` from your operating system package manager or their official releases.
 - `bin/studio-deploy` is a business-specific deployment runner and is not included. Use your own approved deployment mechanism.
-- Generic engine-authored ops tools ARE included: `bin/github-comment.py` (GitHub issue/PR engagement helper), `bin/site-maintenance.py` (deterministic, report-only site monitor — runtime state and site registry are yours to create), and `bin/studio-sanitize` (served-tree comment stripper used by the sanitation law in APPEND_SYSTEM.md policy #3).
+- Generic engine-authored ops tools ARE included: `bin/github-comment.py` (GitHub issue/PR engagement helper), `bin/site-maintenance.py` (deterministic, report-only site monitor — runtime state and site registry are yours to create), `bin/usage-report.py` (per-session token/cost usage report from local session logs — no network, no writes), and `bin/studio-sanitize` (served-tree comment stripper used by the sanitation law in APPEND_SYSTEM.md policy #3).
+- Workstation-maintenance and voice utilities are NOT bundled (machine-specific): `bin/vpn-exec.sh` (tunnel helper), `bin/lan-sweep`, `bin/say` + `bin/kokoro-say-daemon.py` (local TTS), `bin/security-bot`, and `bin/herdr-restart-pi`. Write your own or use your system tools.
 
 ## Memory module — included code, excluded runtime state
 

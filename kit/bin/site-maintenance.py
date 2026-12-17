@@ -54,6 +54,8 @@ from pathlib import Path
 
 EXIT_OK, EXIT_REFUSED, EXIT_INCONCLUSIVE, EXIT_ERROR = 0, 1, 2, 3
 UA = "Mozilla/5.0 (compatible; site-maintenance/1.0; report-only)"
+INTERSTITIAL_TITLE_MARKERS = ("one moment, please", "just a moment", "checking your browser",
+                              "attention required")
 MAX_PAGE = 2_000_000
 MAX_PROBE = 4096
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -216,7 +218,7 @@ DEFAULT_CONFIG = {
         "window_days": 7,
         "window_cap_days": 30,
     },
-    "digest": {"enabled": True, "model": "z-ai/glm-5.3-flash", "timeout_s": 240},
+    "digest": {"enabled": True, "model": "deepseek/deepseek-v4.1-flash-1214", "timeout_s": 240},
     "suppress": [],
 }
 
@@ -404,9 +406,13 @@ class Resp:
 _OPENER = urllib.request.build_opener()
 
 
-def fetch(url: str, method: str = "GET", cap: int = MAX_PAGE, timeout: float = 15) -> Resp:
+def fetch(url: str, method: str = "GET", cap: int = MAX_PAGE, timeout: float = 15,
+          headers: dict | None = None) -> Resp:
     """Read-only HTTP. Bodies are capped; callers decide what to keep (nothing is persisted)."""
-    req = urllib.request.Request(url, method=method, headers={"User-Agent": UA, "Accept": "*/*"})
+    hdrs = {"User-Agent": UA, "Accept": "*/*"}
+    if headers:
+        hdrs.update(headers)
+    req = urllib.request.Request(url, method=method, headers=hdrs)
     try:
         with _OPENER.open(req, timeout=timeout) as r:
             body = r.read(cap) if method != "HEAD" else None
@@ -800,9 +806,14 @@ def check_hygiene(r: SiteResult, site: dict, origin: str, canon: str, home: Resp
 
 def check_exposure(r: SiteResult, origin: str, timeout: float):
     statuses = []
-    for cid, path, sig_name, sig, sev in EXPOSURE_PROBES:
+
+    def _probe(item):
+        return item, fetch(origin + item[1], cap=MAX_PROBE, timeout=timeout)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        probes = list(pool.map(_probe, EXPOSURE_PROBES))
+    for (cid, path, sig_name, sig, sev), rsp in probes:
         r.run(cid)
-        rsp = fetch(origin + path, cap=MAX_PROBE, timeout=timeout)
         statuses.append(rsp.status)
         if rsp.status is None:
             r.inconc(cid, f"probe error on {path}: {rsp.error}")
@@ -853,7 +864,7 @@ def manifest_selection(repo: Path, served: list[str], max_bytes: int):
     return files, absent, counts
 
 
-def check_drift(r: SiteResult, site: dict, origin: str, cfg: dict, timeout: float):
+def check_drift(r: SiteResult, site: dict, origin: str, cfg: dict, timeout: float, p=None):
     prof = site_profile(site)
     mode = prof["drift_mode"]
     if mode in ("none", "build-output"):
@@ -919,13 +930,43 @@ def check_drift(r: SiteResult, site: dict, origin: str, cfg: dict, timeout: floa
         return
     mismatched = missing = blocked = compared = 0
 
-    def _get(item):
-        return fetch(origin + "/" + urllib.parse.quote(item[0]), cap=max_bytes + 1, timeout=timeout)
+    # Conditional-GET cache (state/drift-cache.json): when the git blob for a file is
+    # unchanged since the last successful comparison, send If-None-Match/
+    # If-Modified-Since. A 304 reuses the recorded verdict instead of re-downloading.
+    old_cache: dict = {}
+    if p is not None:
+        try:
+            old_cache = (load_json(p.state / "drift-cache.json", {}) or {}).get(r.ref, {}) or {}
+        except Exception:
+            old_cache = {}
+    new_cache: dict = {}
 
-    # bounded concurrency (6) for the GETs only; processing stays sequential so output is deterministic
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    def _get(item):
+        rel, sha = item
+        hdrs = None
+        ent = old_cache.get(rel)
+        if isinstance(ent, dict) and ent.get("blob") == sha:
+            if ent.get("etag"):
+                hdrs = {"If-None-Match": ent["etag"]}
+            elif ent.get("lastmod"):
+                hdrs = {"If-Modified-Since": ent["lastmod"]}
+        return fetch(origin + "/" + urllib.parse.quote(rel), cap=max_bytes + 1, timeout=timeout, headers=hdrs)
+
+    workers = int(cfg.get("drift_workers", 8))
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         served_list = list(pool.map(_get, files))
     for (rel, sha), rsp in zip(files, served_list):
+        if rsp.status == 304:
+            ent = old_cache.get(rel)
+            if isinstance(ent, dict) and ent.get("blob") == sha and ent.get("result") in ("match", "mismatch"):
+                compared += 1
+                new_cache[rel] = dict(ent)
+                if ent["result"] == "mismatch":
+                    mismatched += 1
+                    r.fail(cid, "medium", rel, f"{rel}: served bytes differ from git HEAD blob")
+                continue
+            blocked += 1
+            continue
         if rsp.status is None or rsp.status in (401, 403, 429) or (rsp.status and rsp.status >= 500):
             blocked += 1
             continue
@@ -938,18 +979,27 @@ def check_drift(r: SiteResult, site: dict, origin: str, cfg: dict, timeout: floa
             continue
         compared += 1
         served = rsp.body
+        served_sha = hashlib.sha256(served).hexdigest()
         head = subprocess_bytes(["git", "-C", str(repo), "cat-file", "blob", sha])
         if head is None:
             blocked += 1
             continue
-        if hashlib.sha256(served).digest() == hashlib.sha256(head).digest():
-            continue
-        if rel.lower().endswith((".html", ".htm", ".css", ".js")):
+        matched = hashlib.sha256(served).digest() == hashlib.sha256(head).digest()
+        if not matched and rel.lower().endswith((".html", ".htm", ".css", ".js")):
             norm = lambda b: re.sub(rb"\?v=[0-9A-Za-z._-]+", b"", b)
-            if hashlib.sha256(norm(served)).digest() == hashlib.sha256(norm(head)).digest():
-                continue
-        mismatched += 1
-        r.fail(cid, "medium", rel, f"{rel}: served bytes differ from git HEAD blob")
+            matched = hashlib.sha256(norm(served)).digest() == hashlib.sha256(norm(head)).digest()
+        if not matched:
+            mismatched += 1
+            r.fail(cid, "medium", rel, f"{rel}: served bytes differ from git HEAD blob")
+        if p is not None:
+            ent = {"blob": sha, "served_sha": served_sha, "result": "match" if matched else "mismatch"}
+            if rsp.headers.get("etag"):
+                ent["etag"] = rsp.headers["etag"]
+            if rsp.headers.get("last-modified"):
+                ent["lastmod"] = rsp.headers["last-modified"]
+            new_cache[rel] = ent
+    if p is not None:
+        r.drift_cache_new = new_cache
     info.update({"compared": compared, "mismatched": mismatched, "missing": missing, "blocked": blocked})
     if blocked:
         r.inconc(cid, f"{blocked} files could not be compared (blocked, errored or oversized after fetch)")
@@ -989,11 +1039,17 @@ def check_links(r: SiteResult, origin: str, canon: str, page: PageParser | None,
     if len(items) > cap:
         r.inconc(cid, f"{len(items)} same-origin targets exceed max_links={cap}; first {cap} checked")
         items = items[:cap]
+    def _probe(item):
+        it_url, it_src = item
+        it_rsp = fetch(it_url, method="HEAD", cap=0, timeout=timeout)
+        if it_rsp.status in (405, 501) or it_rsp.status is None:
+            it_rsp = fetch(it_url, method="GET", cap=MAX_PROBE, timeout=timeout)
+        return it_url, it_src, it_rsp
+
     checked = 0
-    for url, src in items:
-        rsp = fetch(url, method="HEAD", cap=0, timeout=timeout)
-        if rsp.status in (405, 501) or rsp.status is None:
-            rsp = fetch(url, method="GET", cap=MAX_PROBE, timeout=timeout)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        probes = list(pool.map(_probe, items))
+    for url, src, rsp in probes:
         checked += 1
         path = urllib.parse.urlsplit(url).path or "/"
         if rsp.status is None:
@@ -1022,8 +1078,13 @@ def check_secrets(r: SiteResult, origin: str, canon: str, page: PageParser | Non
             urls.append(loc)
     urls = urls[: cfg["max_secret_urls"]]
     scanned = 0
-    for u in urls:
-        rsp = r.get(u, cap=MAX_PAGE, timeout=timeout)
+
+    def _get(u):
+        return u, r.get(u, cap=MAX_PAGE, timeout=timeout)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        fetched = list(pool.map(_get, urls))
+    for u, rsp in fetched:
         if rsp.status != 200 or rsp.body is None:
             continue
         ctype = rsp.headers.get("content-type", "")
@@ -1044,7 +1105,8 @@ def check_secrets(r: SiteResult, origin: str, canon: str, page: PageParser | Non
         r.inconc(cid, "no same-origin text assets fetched; nothing scanned")
 
 
-def check_site(site: dict, cfg: dict) -> SiteResult:
+def check_site(site: dict, cfg: dict, p=None) -> SiteResult:
+    t0 = time.monotonic()
     r = SiteResult(site)
     canon = site["canonical"]
     origin = origin_of(canon)
@@ -1054,10 +1116,28 @@ def check_site(site: dict, cfg: dict) -> SiteResult:
     check_domain(r, site, timeout)
     page, sitemap_locs = check_hygiene(r, site, origin, canon, home, timeout)
     check_exposure(r, origin, timeout)
-    check_drift(r, site, origin, cfg, timeout)
+    check_drift(r, site, origin, cfg, timeout, p)
     check_links(r, origin, canon, page, sitemap_locs, cfg, timeout)
     check_secrets(r, origin, canon, page, sitemap_locs, cfg, timeout)
     r.extra["homepage"] = {"status": home.status}
+    # WAF challenge/interstitial guard: the host's anti-bot sometimes serves a
+    # "One moment, please..." reload page (HTTP 200) to VPN exit IPs. That is not the
+    # site. Treat the whole site check as inconclusive instead of recording a burst
+    # of false faults (see 2026-12-17 084615Z / 085248Z runs).
+    interstitial = False
+    if page is not None and home.status == 200:
+        t = page.title.strip().lower()
+        if any(m in t for m in INTERSTITIAL_TITLE_MARKERS):
+            interstitial = True
+        elif not page.title.strip() and not page.h1_texts and not page.hrefs and not page.metas:
+            interstitial = True
+    if interstitial:
+        note = "challenge/interstitial page served (host anti-bot) — site checks inconclusive"
+        for cid in list(r.checks_run):
+            r.reasons.setdefault(cid, []).append(note)
+        r.findings = []
+        r.extra["interstitial"] = True
+    r.extra["elapsed_s"] = round(time.monotonic() - t0, 1)
     return r
 
 
@@ -1278,7 +1358,8 @@ class Run:
         self.id = rid
         self.rec = {"run_id": rid, "kind": kind, "started": iso(now_utc()), "finished": None,
                     "control": None, "sites": [], "feeds": [], "doctor": None, "drift": [],
-                    "notify": None, "digest": None, "errors": [], "exit_code": None}
+                    "obligations": None, "notify": None, "digest": None, "errors": [],
+                    "timings": {}, "exit_code": None}
 
     def err(self, stage: str, exc: Exception):
         self.rec["errors"].append({"stage": stage, "error": type(exc).__name__, "message": str(exc)[:200]})
@@ -1390,16 +1471,36 @@ def stage_check(run: Run, cfg: dict, sites: list[dict], persist: bool = True) ->
                                      "check_status": {}, "checks": [],
                                      "skipped": "control check failed; no site faults recorded"})
         return EXIT_INCONCLUSIVE
-    results = []
-    for s in sites:
+    def _one(s):
         try:
-            results.append(check_site(s, cfg).as_record())
+            res = check_site(s, cfg, run.p)
+            return res.as_record(), getattr(res, "drift_cache_new", None), None
         except Exception as e:  # runner error on one site: that site is inconclusive, not pass
-            run.err(f"check:{s['ref']}", e)
-            results.append({"ref": s["ref"], "domain": s["domain"], "canonical": s["canonical"],
-                            "check_status": {"RUNNER": "inconclusive"},
-                            "checks": [{"fault_id": None, "check_id": "RUNNER", "severity": None,
-                                        "status": "inconclusive", "evidence": type(e).__name__}]})
+            rec = {"ref": s["ref"], "domain": s["domain"], "canonical": s["canonical"],
+                   "check_status": {"RUNNER": "inconclusive"},
+                   "checks": [{"fault_id": None, "check_id": "RUNNER", "severity": None,
+                               "status": "inconclusive", "evidence": type(e).__name__}]}
+            return rec, None, (f"check:{s['ref']}", e)
+
+    # sites are independent -> check them concurrently (bounded, order preserved)
+    with ThreadPoolExecutor(max_workers=min(2, max(1, len(sites)))) as pool:
+        outs = list(pool.map(_one, sites))
+    results = []
+    cache_updates = {}
+    for rec, cache_new, err in outs:
+        if err is not None:
+            run.err(err[0], err[1])
+        results.append(rec)
+        if cache_new is not None:
+            cache_updates[rec["ref"]] = cache_new
+    if cache_updates:
+        try:
+            dpath = run.p.state / "drift-cache.json"
+            full = load_json(dpath, {}) or {}
+            full.update(cache_updates)
+            save_json_atomic(dpath, full)
+        except Exception as e:
+            run.err("drift-cache", e)
     run.rec["sites"].extend(results)
     run.rec["drift"] = [{"ref": s["ref"], **(s.get("drift") or {"checked": False})} for s in results]
     if persist:
@@ -1619,6 +1720,8 @@ def print_summary(rec: dict):
         print(f"  notify: {rec['notify'].get('status')}")
     if rec.get("digest"):
         print(f"  digest: {rec['digest'].get('status')}")
+    if rec.get("timings"):
+        print("  timings: " + ", ".join(f"{k}={v}s" for k, v in rec["timings"].items()))
     for e in rec.get("errors", []):
         print(f"  ERROR {e['stage']}: {e['error']}")
 
@@ -1701,6 +1804,7 @@ def cmd_weekly(p: Paths, args) -> int:
     sites = active_sites(p)
     run = Run("weekly", p)
     rc_check = EXIT_OK
+    timings = run.rec.setdefault("timings", {})
     for stage, fn in [
         ("check", lambda: stage_check(run, cfg, sites)),
         ("feeds", lambda: stage_feeds(run, cfg, sites, None)),
@@ -1708,12 +1812,14 @@ def cmd_weekly(p: Paths, args) -> int:
         ("notify", lambda: stage_notify(run, cfg, scope="open")),
         ("digest", lambda: stage_digest(run, cfg)),
     ]:
+        t0 = time.monotonic()
         try:
             out = fn()
             if stage == "check":
                 rc_check = out
         except Exception as e:
             run.err(stage, e)
+        timings[stage] = round(time.monotonic() - t0, 1)
         run.save()  # persist after every stage; a crash leaves a partial but honest record
     rc = EXIT_ERROR if run.rec["errors"] else (EXIT_INCONCLUSIVE if rc_check == EXIT_INCONCLUSIVE else EXIT_OK)
     run.rec["exit_code"] = rc

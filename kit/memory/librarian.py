@@ -15,7 +15,7 @@ HERE = Path(os.environ.get('PI_CONFIG_DIR', str(Path.home() / '.pi/agent'))).res
 DEFAULT_DB = HERE / 'memory/memory.db'
 DEFAULT_SESSIONS = HERE / 'sessions'
 LOG = HERE / 'memory/consolidation.log'
-MODEL = 'z-ai/glm-5.3-flash'
+MODEL = 'deepseek/deepseek-v4.1-flash-1214'
 MAX_BATCH = 80
 
 def utcnow(): return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00','Z')

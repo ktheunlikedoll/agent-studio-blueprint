@@ -38,10 +38,14 @@ No acceptance criterion (AC) is satisfied by assertion. Each AC must have **fres
 
 **The evidence chain:**
 1. **Execute** — do the work.
-2. **Verify** — run the validation command (build, test, lint, render).
+2. **Verify** — run the validation command (build, test, lint, render) for the **current artifact state**.
 3. **Read output** — read the actual command output, not your memory of running it.
 4. **Compare to spec** — compare the output against the AC's Given/When/Then.
 5. **Then claim** — cite the evidence in your handoff.
+
+**Evidence belongs to an artifact state.** A receipt (command, exit code, output, reviewed file) is valid for the state it was produced against. If the artifact changed since, the receipt is stale and must be re-produced; if it did not change, cite the receipt — do not re-run the check.
+
+**One evidence record.** When your dispatch carries an acceptance contract, the fenced `acceptance-report` JSON is the canonical evidence record — echo the contract's criterion ids verbatim (never add a synthesized `criterion-*` entry: a duplicate id rejects the run). The prose handoff stays short (Standing Policy #15): status + one line per AC pointing at the report — no restating the brief, no narration, not a second full restatement.
 
 Breaking any link in the chain produces false completion:
 
@@ -72,7 +76,7 @@ This is the canonical reference. Before claiming any task is complete, check you
 | If you're thinking... | STOP. Instead... | Because... |
 |---|---|---|
 | "Should work now" | Run the verify command and read its output | Confidence is not evidence |
-| "I already checked this" | Check it again, fresh | Memory of checking is not verification |
+| "I already checked this" | Cite the receipt if the artifact is unchanged since it was produced; re-run only if the artifact changed or the receipt is missing/inconsistent | Evidence is valid for the artifact state it was produced against; re-running an unchanged state is churn (Context & verification budget) |
 | "It's close enough" | Compare against the AC word by word | "Close" fails acceptance criteria |
 | "The test passes" | Also compare against the spec | Tests can be incomplete |
 | "This is a minor deviation" | Log it explicitly | Minor deviations compound into drift |
@@ -130,4 +134,4 @@ If verification produces `GAP` or `DRIFT`:
 - This is a methodology skill — it does not spawn subagents, does not write state files, and does not own a lifecycle.
 - It applies to ALL studio workers and managers, tech and art.
 - The 4 statuses are the **minimum** handoff format. Workers and managers may add more detail, but the status field is always first.
-- Evidence citations must be **fresh** — re-read files, re-run commands. Stale checks are not evidence.
+- Evidence citations must match the **current artifact state** — evidence produced against an earlier state is stale and is not evidence; evidence for an unchanged state is valid and is cited, not re-run.

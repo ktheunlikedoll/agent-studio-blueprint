@@ -54,7 +54,7 @@ This section is the shared vocabulary: the same terms label the companion visual
 
 **Specialist** — the narrow, higher-cost tier reserved for vision and judgment seats (§10).
 
-**Frontier** — the deliberately expensive top tier, used for exactly one seat (§10).
+**Frontier** — the deliberately expensive top tier; currently unused — no seat runs on it (§10).
 
 **Advisory seat** — a fixed seat that advises and never executes; in this system, the Planner and the Adversarial Reviewer.
 
@@ -108,7 +108,7 @@ Six duties:
 
 This section covers the Studio department: two directors under the Orchestrator with fixed rosters, and the Strategist above both as an advisory-only planner.
 
-The Strategist is the creative planner, in two phases. Diverge: three genuinely distinct creative territories — one safe-excellent, at least one bold; different concepts, not different palettes. Converge: after the user selects, one detailed master plan. The Strategist is advisory-only — never executes, never edits files, never spawns workers — and is the only frontier-tier seat (§10).
+The Strategist is the creative planner, in two phases. Diverge: three genuinely distinct creative territories — one safe-excellent, at least one bold; different concepts, not different palettes. Converge: after the user selects, one detailed master plan. The Strategist is advisory-only — never executes, never edits files, never spawns workers. It runs on the workhorse tier: the system deliberately spends no frontier-tier seat (§10).
 
 The Technical Director is the backend and general-programming manager, commanding four workers: the Developer, the Game Developer, the Researcher, and the Scout.
 
@@ -118,20 +118,20 @@ Spawn rules: a manager may spawn only its own listed workers; workers never spaw
 
 | Seat | Reports to | Role | Tier |
 |---|---|---|---|
-| Strategist | Orchestrator | Two-phase creative planner; advisory-only | [F] |
+| Strategist | Orchestrator | Two-phase creative planner; advisory-only | [W] |
 | Technical Director | Orchestrator | Backend/general-programming manager | [W] |
 | Developer | Technical Director | Implementation writer: backend/general programming | [W] |
 | Game Developer | Technical Director | Implementation writer: native/desktop game code | [W] |
-| Researcher | Either director | Deep web research; technical and design modes | [S] |
+| Researcher | Either director | Deep web research; technical and design modes | [W] |
 | Scout | Technical Director | Codebase and structure recon | [W] |
 | Art Director | Orchestrator | Visual-design manager | [W] |
 | UI Designer | Art Director | Web/digital UI implementation | [W] |
 | Layout Designer | Art Director | Poster/editorial/print implementation | [W] |
 | Motion Designer | Art Director | Motion/video implementation | [W] |
-| Generative Designer | Art Director | Algorithmic/generative art; studio-wide reviewer | [S] |
+| Generative Designer | Art Director | Algorithmic/generative art; studio-wide reviewer | [W] |
 | Critic | Art Director | Visual reviewer; fresh context per cycle; sole visual gate | [S] |
 
-Legend: [W] workhorse · [S] specialist · [F] frontier (tier definitions in §10).
+Legend: [W] workhorse · [S] specialist (tier definitions in §10).
 
 Every production worker runs a mechanical visual self-check (capture, inspect the render) before handoff — sanity only; the Critic remains the sole visual gate.
 
@@ -165,7 +165,7 @@ This section covers the support crew: three seats, all reporting to the Orchestr
 
 - **Utility Agent.** The general-purpose heavy lifter for non-project work: environment setup, deep research, configuration. The Utility Agent may parallelize by spawning its own helpers, keeps the main context lean, and follows single-writer discipline on its writes.
 - **Version-Control Agent.** Commits and pushes to a remote backup at checkpoints. The Version-Control Agent stages only files belonging to the work being committed, never writes code — the seat commits work that is already done — and runs deployment only on an exact per-invocation instruction.
-- **Adversarial Reviewer.** Fresh-context code review from a deliberately different model family than the implementers. The seat is read-only; its findings route back through the single writer.
+- **Adversarial Reviewer.** Fresh-context adversarial code review, run explicitly for high-risk changes (security, payments, destructive operations) or on request — not a routine step. The seat is read-only; its findings route back through the single writer.
 
 The harness ships default subagent types; this system deliberately disables the ones its crews already cover. Unfilled seats are disabled, not forgotten: an empty seat stays visible and documented.
 
@@ -193,10 +193,10 @@ Derived summaries are generated from the declarations, never hand-edited — a d
 
 Tier legend:
 
-- **Workhorse.** The economical tier for code, synthesis, and structured work; carries most seats — the Orchestrator, both directors, the implementation workers, the Scout, the Bookkeeper, the Reviser, the Version-Control Agent (12 named seats).
-- **Specialist.** A narrow, higher-cost tier reserved for vision and judgment: the Researcher, the Critic, the Generative Designer, the Utility Agent (4 seats).
-- **Frontier.** The deliberately expensive tier; exactly one seat, the Strategist — the system's single frontier spend.
-- **Fixed advisory seats.** Permanently pinned: the Planner and the Adversarial Reviewer.
+- **Workhorse.** The economical tier for code, synthesis, and structured work; carries nearly every seat — the Orchestrator, both directors, the implementation workers, the Researcher, the Strategist, the Scout, the Bookkeeper, the Reviser, the Version-Control Agent, the advisory seats, and the Utility Agent (a video-capable carve-out).
+- **Specialist.** A narrow, higher-cost tier reserved for vision and judgment: the Critic — the sole visual gate, deliberately on a different model family from the producers (1 seat).
+- **Frontier.** The deliberately expensive tier — currently unused: the system runs no frontier-tier seat; it stays a documented option if strategy depth regresses.
+- **Fixed advisory seats.** Permanently pinned in harness settings: the Planner and the Adversarial Reviewer.
 
 Discipline policies:
 

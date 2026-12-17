@@ -199,11 +199,11 @@
     <text x="72" y="323" class="s13 w7 track2 t-ink">STUDIO</text>
     <text x="676" y="323" text-anchor="end" class="s95 t-ink2">SPAWN RULE — a manager spawns only its listed workers · workers never spawn</text>
 
-    <!-- Strategist (advisory, frontier) -->
+    <!-- Strategist (advisory, workhorse) -->
     <g class="layer">
       <title>Strategist — two-phase creative planner, advisory-only</title>
       <rect x="118" y="354" width="528" height="58" class="node node-adv"/>
-      <use href="#mk-f" x="138" y="372"/>
+      <use href="#mk-w" x="138" y="372"/>
       <text x="156" y="378" class="s125 w6 track2 t-ink">STRATEGIST</text>
       <text x="156" y="398" class="s10 t-ink2">ADVISORY-ONLY — never executes, never edits, never spawns</text>
     </g>
@@ -279,7 +279,7 @@
     </g>
     <g class="layer"><title>Generative Designer — algorithmic art; also a studio-wide reviewer</title>
       <rect x="420" y="776" width="232" height="56" class="node node-spec"/>
-      <use href="#mk-s" x="436" y="794"/><text x="450" y="800" class="s12 w5 t-ink">GENERATIVE DESIGNER</text>
+      <use href="#mk-w" x="436" y="794"/><text x="450" y="800" class="s12 w5 t-ink">GENERATIVE DESIGNER</text>
       <text x="450" y="818" class="s95 t-ink2">algorithmic/generative art</text>
       <text x="450" y="829" class="s85 t-ink3 track2">ALSO A STUDIO-WIDE REVIEWER</text>
     </g>
@@ -293,7 +293,7 @@
     <!-- Researcher (shared) -->
     <g class="layer"><title>Researcher — deep web research, shared across both directors</title>
       <rect x="96" y="922" width="556" height="56" class="node node-spec"/>
-      <use href="#mk-s" x="112" y="940"/><text x="130" y="946" class="s12 w5 t-ink">RESEARCHER</text>
+      <use href="#mk-w" x="112" y="940"/><text x="130" y="946" class="s12 w5 t-ink">RESEARCHER</text>
       <text x="130" y="964" class="s95 t-ink2">deep web research — technical + design modes · shared across both directors</text>
       <rect x="576" y="936" width="60" height="16" class="chip-ink"/>
       <text x="606" y="947" text-anchor="middle" class="s9 w6 track t-paper">SHARED</text>
@@ -403,7 +403,7 @@
     <text x="952" y="749" class="s11 w7 track2 t-ink">SUPPORT CREW</text>
     <g class="layer"><title>Utility Agent</title>
       <rect x="952" y="780" width="180" height="70" class="node node-spec"/>
-      <use href="#mk-s" x="966" y="798"/><text x="980" y="804" class="s12 w5 t-ink">UTILITY AGENT</text>
+      <use href="#mk-w" x="966" y="798"/><text x="980" y="804" class="s12 w5 t-ink">UTILITY AGENT</text>
       <text x="966" y="822" class="s95 t-ink2">heavy lifter for</text>
       <text x="966" y="834" class="s95 t-ink2">non-project work ·</text>
       <text x="966" y="846" class="s95 t-ink2">may parallelize</text>
@@ -415,12 +415,12 @@
       <text x="966" y="908" class="s95 t-ink2">commits + pushes;</text>
       <text x="966" y="920" class="s95 t-ink2">never writes code</text>
     </g>
-    <g class="layer"><title>Adversarial Reviewer — fresh context, different model family</title>
+    <g class="layer"><title>Adversarial Reviewer — fresh context, explicit high-risk review</title>
       <rect x="952" y="936" width="180" height="70" class="node node-adv"/>
       <text x="966" y="958" class="s105 w6 t-ink">ADVERSARIAL</text>
       <text x="966" y="970" class="s105 w6 t-ink">REVIEWER</text>
-      <text x="966" y="986" class="s95 t-ink2">fresh context · different</text>
-      <text x="966" y="998" class="s95 t-ink2">model family · read-only</text>
+      <text x="966" y="986" class="s95 t-ink2">fresh context · explicit</text>
+      <text x="966" y="998" class="s95 t-ink2">request · read-only</text>
     </g>
   </g>
 
@@ -586,8 +586,8 @@
     <text x="1612" y="278" class="s95 t-ink2">+ judgment seats</text>
     <use href="#mk-f" x="1592" y="296"/>
     <text x="1612" y="300" class="s11 w6 t-ink">FRONTIER</text>
-    <text x="1612" y="314" class="s95 t-ink2">deliberately expensive — exactly</text>
-    <text x="1612" y="326" class="s95 t-ink2">one seat</text>
+    <text x="1612" y="314" class="s95 t-ink2">deliberately expensive — no seat</text>
+    <text x="1612" y="326" class="s95 t-ink2">sits on it at present</text>
     <rect x="1585" y="340" width="14" height="14" fill="none" stroke="var(--ink)" stroke-width="1.25" stroke-dasharray="4 3"/>
     <text x="1612" y="352" class="s11 w6 t-ink">ADVISORY SEAT</text>
     <text x="1612" y="366" class="s95 t-ink2">fixed seat — advises, never</text>
@@ -659,24 +659,24 @@ Orchestrator — plans, delegates, gates, synthesizes; never writes the work its
   Gate-keeper: the user decides at gates; the agent at a gate stops and reports; the
   Orchestrator returns the verdict — never approves for the user.
 ├── Studio [department]
-│   ├── Strategist — advisory-only, never executes [frontier]
+│   ├── Strategist — advisory-only, never executes [workhorse]
 │   ├── Technical Director [workhorse]
 │   │   ├── Developer [workhorse] — backend + general programming
 │   │   ├── Game Developer [workhorse] — native/desktop game code
 │   │   ├── Scout [workhorse] — codebase + structure recon
-│   │   └── (Researcher [specialist] — shared across both directors)
+│   │   └── (Researcher [workhorse] — shared across both directors)
 │   └── Art Director [workhorse]
 │       ├── UI Designer [workhorse] — web/digital UI
 │       ├── Layout Designer [workhorse] — poster/editorial/print
 │       ├── Motion Designer [workhorse] — motion/video
-│       ├── Generative Designer [specialist] — algorithmic art; also a studio-wide reviewer
+│       ├── Generative Designer [workhorse] — algorithmic art; also a studio-wide reviewer
 │       └── Critic [specialist] — sole visual gate, fresh context per cycle
 ├── Commercial Ops [department]
 │   └── Director [workhorse] — quotes, invoices, registry, AR
 │       └── Bookkeeper [workhorse] — deterministic tooling owns the arithmetic
 ├── Workshop Lane [side rail] — Planner (advisory, user-gated)
 ├── Revision Lane [side rail] — Reviser (≤ ~5 files, no new features)
-└── Support [side rail] — Utility Agent [specialist] · Version-Control Agent [workhorse] · Adversarial Reviewer (advisory)
+└── Support [side rail] — Utility Agent [workhorse] · Version-Control Agent [workhorse] · Adversarial Reviewer (advisory)
 
 REQUEST LIFECYCLE (zone B): 1 intake & routing → 2 discovery (on ambiguity) →
 3 research + recon (parallel) → 4 evidence synthesis → 5 strategy (diverge →
@@ -689,7 +689,7 @@ under verification gates (render self-check, geometry read-back, import-warnings
 Parallel asset lanes: procedural generation · stock-photo search · image generation.
 
 MODEL-COST TIERS (zone C): workhorse (economical, majority of seats) · specialist
-(narrow, vision + judgment) · frontier (exactly one seat) · advisory seat (advises,
+(narrow, vision + judgment) · frontier (unused at present) · advisory seat (advises,
 never executes). Declared per seat in each agent's own definition file.
 
 THE TEN LAWS (zone C): research-first · creative gates are hard gates · single writer

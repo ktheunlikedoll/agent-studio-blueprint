@@ -22,6 +22,7 @@ The planning method for `studio.tech-director`. You use it to turn a handoff (go
 6. **Per-task context payload.** Each worker prompt gets only the slice it needs — the research points that affect it, the scout pointers it must read, the exact file paths, the acceptance criteria, the validation. Don't dump the whole handoff into every worker.
 7. **Pre-delegation grill.** Run `studio-grill` on the plan before launching workers — surface hidden assumptions, pin unknowns.
 8. **Decide parallelism vs. sequence.** Parallel only when tasks don't share files and don't depend on each other's output. Sequence otherwise.
+9. **Simplest sufficient plan first (Standing Policy #15).** State the minimal set of slices that carries every AC, what to reuse, and justify any extra slice or abstraction by a named requirement. Fewest slices that carry the ACs — no slice exists only because it was easy to name.
 
 ## Delegation discipline (avoid the read-forever stall)
 On big/open-ended tasks, MiniMax-M3 workers can over-read context (100k+ tokens) then stall just before authoring and terminate with **nothing**. These rules prevent that — they're the difference between workers that deliver and workers that evaporate:
@@ -73,11 +74,13 @@ A plan is a short Markdown block in your manager handoff. Sections:
 - The plan produces the agreed folder structure end-to-end; gaps are flagged.
 - Validation commands are real (already known to work, or flagged as "must be discovered in recon").
 - Parallelism is justified, not assumed — declare dependencies.
+- The plan is the smallest sufficient plan: every task, worker and abstraction is justified by an AC; nothing exists for its own sake.
 
 ## Anti-patterns
 - Don't plan "all at once" for a non-trivial handoff. Slice it.
 - Don't depend on a worker to do its own recon unless the task *is* the recon.
 - Don't re-deliver the full handoff into every worker prompt.
+- Don't over-engineer: no speculative abstraction, config nobody asked for, or extra slice a single worker could carry in one pass.
 - Don't plan past what the orchestrator approved. If the work requires an unapproved product/scope/architecture decision, stop and escalate.
 
 ## Studio constraints

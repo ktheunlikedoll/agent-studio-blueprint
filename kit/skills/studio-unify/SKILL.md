@@ -47,6 +47,10 @@ If an AC shows Gap or Drift, check whether the manager classified it (INTENT / S
 ### 4. Write SUMMARY.md
 Create or update `.studio/SUMMARY.md` in the project folder. For standard/complex work, use the full format. For quick-fix work (1 file, 1 change), use the compressed format.
 
+**Density (Standing Policy #15):** facts, not narrative — one line per AC, evidence as pointers (path:line, command + exit code), no pasted output a receipt already holds; a section with nothing to report is one line (`none`).
+
+**Usage line (system audits):** run `python3 ~/.pi/agent/bin/usage-report.py` (defaults to this session via `$PI_SESSION_FILE`; `PATH.jsonl` for another session; `--all` for the full ledger) and record its TOTAL line under `## Usage` in SUMMARY.md — one line: total cost, orchestrator vs subagent split, subagent runs.
+
 **Full SUMMARY.md sections:**
 ```markdown
 # SUMMARY — <project name>
@@ -65,6 +69,9 @@ Create or update `.studio/SUMMARY.md` in the project folder. For standard/comple
 
 ## Verification Results
 <commands run, exit codes, test output summaries>
+
+## Usage
+<bin/usage-report.py TOTAL line: $x.xx (orchestrator $a + subagents $b; N subagent runs)>
 
 ## Deviations
 <anything that diverged from the plan — even minor ones. Each deviation: what changed, why, and whether it was approved>
@@ -85,6 +92,7 @@ Create or update `.studio/SUMMARY.md` in the project folder. For standard/comple
 ## Objective: <one line>
 ## What was built: <one line>
 ## AC results: AC-1: <Pass/Gap> — <evidence>
+## Usage: <bin/usage-report.py TOTAL line>
 ## Deferred: <none, or one line>
 ```
 

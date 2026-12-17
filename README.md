@@ -12,7 +12,7 @@ This repository contains both the blueprint documentation and an installable sta
 | `ARCHITECTURE.md` | The write-up — human- and agent-readable, safe to hand to your own AI agent as context. |
 | `ARCHITECTURE.pdf` | Print edition. |
 | `exports/` | PNG and PDF of the map. |
-| `kit/` | Sanitized agents, engine-authored skills, policy append, settings examples, and setup tools. |
+| `kit/` | Sanitized starter kit: agents, engine-authored skills, policy append, settings examples + `themes/glass.json`, setup/ops tools (`bin/`), a disarmed librarian memory module (`memory/` + `extensions/memory-router.ts`), and the `corvid` TUI extension (`extensions/corvid/`). |
 | `kit/extensions/corvid/` | TUI character extension for Pi — pixel-art header + wordmark, side-rail editor, agent pad, tool chips, resource summary (rendering only). Pairs with the `glass` theme at `kit/themes/glass.json`. |
 | `atlas/` | Optional companion tool: a generated, read-only live system map of your agent home (TypeScript + React; its own npm project, not copied into the agent home). |
 

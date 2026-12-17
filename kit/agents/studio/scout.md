@@ -1,11 +1,12 @@
 ---
 name: scout
+acceptanceRole: read-only
 package: studio
 description: Codebase + folder-structure analyst. Maps the project, existing patterns, conventions, and likely integration points, and reports whether a project structure exists at all.
-model: openrouter/z-ai/glm-5.3-flash
-thinking: medium
+model: openrouter/deepseek/deepseek-v4.1-flash-1214
+thinking: low
 tools: read, grep, find, ls, bash, write
-skills: librarian, studio-recon
+skills: studio-recon
 inheritProjectContext: true
 inheritSkills: false
 defaultContext: fresh

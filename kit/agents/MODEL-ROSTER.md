@@ -13,24 +13,24 @@ policy intent only — this file is the only per-agent model mapping doc.
 
 | Agent | Dept | Model | Thinking |
 |---|---|---|---|
-| `git-committer` | engine | `openrouter/z-ai/glm-5.3-flash` | off |
-| `memory-librarian` | engine | `openrouter/z-ai/glm-5.3-flash` | medium |
+| `git-committer` | engine | `openrouter/deepseek/deepseek-v4.1-flash-1214` | low |
+| `memory-librarian` | engine | `openrouter/deepseek/deepseek-v4.1-flash-1214` | low |
 | `minion` | engine | `openrouter/z-ai/glm-5.3-flash` | high |
-| `planner` | engine | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `reviser` | engine | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `art-director` | studio | `openrouter/z-ai/glm-5.3-flash` | high |
+| `planner` | engine | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `reviser` | engine | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `art-director` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
 | `critic` | studio | `openrouter/openai/gpt-6-luna` | high |
-| `developer` | studio | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `game-developer` | studio | `openrouter/z-ai/glm-5.3-flash` | high |
-| `generative-designer` | studio | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `layout-designer` | studio | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `motion-designer` | studio | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `researcher` | studio | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `scout` | studio | `openrouter/z-ai/glm-5.3-flash` | medium |
-| `strategist` | studio | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `tech-director` | studio | `openrouter/z-ai/glm-5.3-flash` | high |
-| `ui-designer` | studio | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `bookkeeper` | finance | `openrouter/z-ai/glm-5.3-flash` | high |
-| `director` | finance | `openrouter/z-ai/glm-5.3-flash` | high |
-| `oracle (builtin)` | builtin | `openrouter/anthropic/claude-haiku-5.5` | high |
-| `reviewer (builtin)` | builtin | `openrouter/anthropic/claude-haiku-5.5` | high |
+| `developer` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `game-developer` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `generative-designer` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `layout-designer` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `motion-designer` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `researcher` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `scout` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | low |
+| `strategist` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `tech-director` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `ui-designer` | studio | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `bookkeeper` | finance | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `director` | finance | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `oracle (builtin)` | builtin | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |
+| `reviewer (builtin)` | builtin | `openrouter/deepseek/deepseek-v4.1-flash-1214` | high |

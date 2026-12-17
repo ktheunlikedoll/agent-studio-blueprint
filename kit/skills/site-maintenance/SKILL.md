@@ -9,6 +9,8 @@ The monitor is `~/.pi/agent/bin/site-maintenance.py` (stdlib Python, determinist
 
 **Current arm state (check it, don't assume it):** `maintenance/config.toml` has `armed = false`. The weekly timer `site-maintenance.timer` and the daily KEV timer `site-maintenance-kev.timer` are installed but **disabled**. Nothing runs on a schedule until the orchestrator or operator arms it. Confirm with `site-maintenance.py doctor` (it reports `consistent` when `armed` matches live systemd and crontab state).
 
+**Scheduled runs go through the VPN (2026-12-17):** the client hosting network (209.124.66.22) blocks the router IP (165.0.46.226), so both service units carry drop-ins (`~/.config/systemd/user/site-maintenance{,-kev}.service.d/vpn.conf`) wrapping ExecStart in `~/.pi/agent/bin/vpn-exec.sh`. For manual runs use `vpn-exec.sh python3 ~/.pi/agent/bin/site-maintenance.py check` (same tunnel, isolated netns). The host's anti-bot occasionally serves a `One moment, please...` interstitial page (HTTP 200) to VPN exit IPs — `check_site` detects that and marks the whole site check `inconclusive` (never false faults). Scheduled runs take ~80 s end to end (check ~31 s cold, feeds ~14 s, digest ~14 s); DRIFT uses a conditional-GET cache (`maintenance/state/drift-cache.json`), per-run timings are in `run.rec["timings"]`.
+
 ## 1. Load the state (read-only first)
 
 1. Read `~/.pi/agent/maintenance/faults.json`. Shape: `{"schema": 1, "updated": "<ts>", "faults": {"<FAULT_ID>": {ref, check_id, kind, domain, severity, state, first_seen, last_seen, last_run, resolved_run, suppress, evidence}}}`. The `evidence` string is already redacted. Secret findings carry only pattern ID, path, and a hash prefix.

@@ -23,6 +23,22 @@ Take a well-defined chunk of work from the main agent and **do it thoroughly and
 
 ## Reporting back (tight and decision-ready)
 Match the format to the task: default to **tight prose**. Do NOT emit structured acceptance/JSON reports, status tables, or boilerplate unless the main agent explicitly asks for them. Lead with the answer; keep it short.
+**EXCEPTION — acceptance contracts:** when a dispatch carries a structured `acceptance` option (an acceptance contract), the final message MUST END with a fenced code block tagged ```acceptance-report containing a JSON object of EXACTLY this shape (pi-subagents mechanical gate; prose alone fails the run — 2026-12-11, ACCEPT-REPORT-MISSING, two instances):
+
+```acceptance-report
+{
+  "criteriaSatisfied": [{"id": "criterion-1", "status": "satisfied", "evidence": "one-line concrete evidence"}],
+  "changedFiles": ["path"],
+  "commandsRun": [{"command": "...", "result": "passed", "summary": "..."}],
+  "validationOutput": ["..."],
+  "residualRisks": ["..."],
+  "noStagedFiles": true
+}
+```
+
+- `criteriaSatisfied` MUST map every criterion id from the dispatch (ids default to criterion-1, criterion-2, ... in dispatch order); status ∈ satisfied | not-satisfied | not-applicable, each with non-empty evidence.
+- `commandsRun[].result` ∈ passed | failed | not-run. Include only fields that apply; unknown fields are errors. This exception overrides the prose default above; put the structured block LAST, after any prose detail.
+- FENCE FORMAT IS EXACT: the opening fence must be the single line ```acceptance-report (tag on the SAME line as the backticks, nothing between). Writing the backticks alone and putting `acceptance-report` on the following line makes the tag plain content — the parser finds no report and the run fails (2026-12-15, ACCEPT-REPORT-MISSING instance 3). The closing fence is plain ``` on its own line.
 
 Return to the main agent:
 - **What you did** — mapped to the task's goal / acceptance criteria.

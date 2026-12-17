@@ -1,8 +1,8 @@
 ---
 name: git-committer
 description: Studio-wide git commit agent — stages the right files, writes conventional commits from the actual diff, pushes per standing backup policy; noise-aware, never stages secrets, never rewrites history; runs a deployment only on the orchestrator's explicit deploy instruction, via the operator's approved deployment runner.
-model: openrouter/z-ai/glm-5.3-flash
-thinking: off
+model: openrouter/deepseek/deepseek-v4.1-flash-1214
+thinking: low
 tools: read, bash, grep, find, ls
 inheritProjectContext: true
 inheritSkills: false

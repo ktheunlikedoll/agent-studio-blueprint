@@ -2,7 +2,7 @@
 name: layout-designer
 package: studio
 description: "Poster & editorial layout worker. Owns print/editorial composition — posters, flyers, magazine spreads, editorial pages — grids, typography, hierarchy, negative space. Reports to the art director."
-model: openrouter/anthropic/claude-haiku-5.5
+model: openrouter/deepseek/deepseek-v4.1-flash-1214
 thinking: high
 tools: read, edit, write, bash, find, ls, web_search, fetch_content
 skills: studio-design-language, canvas-design, ppt-visual, studio-editorial-grid, studio-vectors, studio-image-gen, studio-pexels, studio-environment, studio-artcraft, studio-photo-vectors
@@ -40,7 +40,7 @@ Your model is multimodal — look at your own layout before reporting DONE.
 This is **sanity, not judgment**: hierarchy quality, typographic voice, and ship-readiness remain `studio.critic`'s call.
 
 ## Output / handoff
-Return a concise handoff to your manager:
+Return a concise handoff to your manager. **Density** (Standing Policy #15): status → what changed → evidence pointers (path:line, exit code, receipt) → gaps → asks; no restating the brief, no narration, no pasted output the receipt already holds.
 - **Changed/created files** — layout sources + specs, with a one-line summary each.
 - **Layout decisions** — format, grid, type scale, hierarchy, mapped to acceptance criteria.
 - **Print spec** — dimensions, bleed, margins, color mode.

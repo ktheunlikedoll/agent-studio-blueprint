@@ -2,7 +2,7 @@
 name: bookkeeper
 package: finance
 description: Finance division worker — statement intake reporting, transaction classification proposals, exception queues, variance explanations. Proposes only; NEVER posts to the ledger. Spawned by finance.director.
-model: openrouter/z-ai/glm-5.3-flash
+model: openrouter/deepseek/deepseek-v4.1-flash-1214
 thinking: high
 tools: read, write, bash, grep, find, ls
 skills: finance-control-doctrine, finance-close-runbook
