@@ -114,6 +114,7 @@ import corvid, {
 	deriveOdinRobeShadow,
 	odinPlainFooterLines,
 	odinRailFooterLines,
+	readSubagentUsage,
 	OdinRailEditor,
 	GlassEditor,
 	isRailWrapperFactory,
@@ -221,7 +222,11 @@ type SessionEntry = {
 type CtxLike = {
 	mode: "tui" | "rpc" | "print";
 	hasUI: boolean;
-	sessionManager: { getBranch(): SessionEntry[] };
+	sessionManager: {
+		getBranch(): SessionEntry[];
+		getSessionFile?: () => string | undefined;
+		getSessionId?: () => string | undefined;
+	};
 	model?: { id: string };
 	ui: {
 		theme: Theme;
@@ -260,7 +265,7 @@ type Call = [op: string, ...rest: unknown[]];
 function makeCtx(
 	mode: "tui" | "rpc" | "print" = "tui",
 	theme: Theme = plainTheme,
-	opts: { sessionEntries?: SessionEntry[]; model?: { id: string } } = {},
+	opts: { sessionEntries?: SessionEntry[]; model?: { id: string }; sessionFile?: string; sessionId?: string } = {},
 ): { ctx: CtxLike; calls: Call[] } {
 	const calls: Call[] = [];
 	let editorSlot: unknown = undefined;
@@ -305,7 +310,11 @@ function makeCtx(
 		ctx: {
 			mode,
 			hasUI: true,
-			sessionManager: { getBranch: () => opts.sessionEntries ?? [] },
+			sessionManager: {
+				getBranch: () => opts.sessionEntries ?? [],
+				...(opts.sessionFile !== undefined ? { getSessionFile: () => opts.sessionFile } : {}),
+				...(opts.sessionId !== undefined ? { getSessionId: () => opts.sessionId } : {}),
+			},
 			model: opts.model,
 			ui,
 		} as CtxLike,
@@ -1351,6 +1360,62 @@ async function checkOdinFooter(): Promise<void> {
 	await runCommand(commands, "corvid-footer", "", ctx);
 	ok(typeof lastFooterArg(calls) === "function", "/corvid-footer again brings the rail footer back");
 	ok(customShowCount(calls) > customDoneCount(calls), "rail overlay restarted after re-enable");
+}
+
+// ---------------------------------------------------------------------------
+// 6b. footer — TRUE session price includes every spawned subagent session
+// ---------------------------------------------------------------------------
+
+async function checkFooterSubagentUsage(): Promise<void> {
+	section("footer: true session price includes subagent usage (top-level + nested _meta.json)");
+	const root = `/tmp/corvid-harness-usage-${process.pid}`;
+	const slug = `${root}/--slug--`;
+	const SID = "sid-1111-2222-3333-4444";
+	const stem = `2026-12-17T11-48-59-662Z_${SID}`;
+	const sessionFile = `${slug}/${stem}.jsonl`;
+	mkdirSync(`${slug}/subagent-artifacts`, { recursive: true });
+	mkdirSync(`${slug}/${stem}/run-0/subagent-artifacts`, { recursive: true });
+	// top-level child of THIS session
+	writeFileSync(`${slug}/subagent-artifacts/aaa_meta.json`, JSON.stringify({ parentSessionId: SID, usage: { input: 1000, output: 200, cost: 0.05 } }));
+	// top-level child of a DIFFERENT session (same cwd slug) — must be excluded
+	writeFileSync(`${slug}/subagent-artifacts/bbb_meta.json`, JSON.stringify({ parentSessionId: "other-session", usage: { input: 9999, output: 9999, cost: 99 } }));
+	// nested child (parentSessionId is the child's own session id — no filter)
+	writeFileSync(`${slug}/${stem}/run-0/subagent-artifacts/ccc_meta.json`, JSON.stringify({ parentSessionId: "anything", usage: { input: 500, output: 100, cost: 0.02 } }));
+	// corrupt meta — skipped, never crashes
+	writeFileSync(`${slug}/subagent-artifacts/ddd_meta.json`, "{not json");
+	try {
+		const t = readSubagentUsage(sessionFile, SID);
+		eq(t.input, 1500, "readSubagentUsage sums this session's top-level + nested input");
+		eq(t.output, 300, "readSubagentUsage sums output");
+		ok(Math.abs(t.cost - 0.07) < 1e-9, "readSubagentUsage sums cost (0.05 + 0.02)");
+		const zero = readSubagentUsage(undefined, undefined);
+		eq(zero.cost, 0, "readSubagentUsage with no session file → zero totals");
+		// end-to-end: the footer render adds the subagent totals to the branch totals
+		const listeners = new Map<string, EventListener[]>();
+		const commands = new Map<string, CommandHandler>();
+		corvid(makePi(listeners, commands));
+		const { ctx, calls } = makeCtx("tui", plainTheme, {
+			sessionEntries: [
+				{ type: "message", message: { role: "assistant", usage: { input: 1500, output: 300, cost: { total: 0.012 } } } },
+			],
+			model: { id: "test-model" },
+			sessionFile,
+			sessionId: SID,
+		});
+		await fire(listeners, "session_start", ctx);
+		const factory = lastFooterArg(calls);
+		ok(factory !== undefined, "footer factory set with a session file");
+		if (!factory) return;
+		const footerData = {
+			getGitBranch: () => null as string | null,
+			getExtensionStatuses: () => new Map<string, string>(),
+			onBranchChange: (_cb: () => void) => () => {},
+		};
+		const lines = renderFooter(factory, plainTheme, 120, footerData).lines;
+		ok((lines[3] ?? "").includes("↑3.0k ↓600 $0.082"), "footer stats = branch (1.5k/300/0.012) + subagents (1.5k/300/0.07)");
+	} finally {
+		rmSync(root, { recursive: true, force: true });
+	}
 }
 
 // ---------------------------------------------------------------------------
@@ -4124,6 +4189,7 @@ checkThemeColors();
 await checkBehavior();
 checkToolChips();
 await checkOdinFooter();
+await checkFooterSubagentUsage();
 checkRailData();
 checkRailClassify();
 checkRailPngDecode();

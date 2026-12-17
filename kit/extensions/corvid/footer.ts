@@ -17,12 +17,95 @@
  */
 
 import { truncateToWidth, visibleWidth } from "@earendil-works/pi-tui";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { homedir } from "node:os";
+import { basename, dirname, join } from "node:path";
 import type { AssistantMessage } from "@earendil-works/pi-ai";
 import type { ExtensionContext } from "@earendil-works/pi-coding-agent";
 import type { Theme } from "@earendil-works/pi-coding-agent";
 import { fmtTokens, RAIL_COLS, RAIL_MIN_WIDTH } from "./odin-art.ts";
+
+/** Subagent usage for the CURRENT session (the footer's "true price"): every
+ * spawned subagent's `_meta.json` usage summed — top-level artifacts filtered
+ * by parentSessionId (shared per-cwd dir) + every nested meta under the
+ * session-stem dir (children of subagents). Missing/unreadable files are
+ * skipped silently; a broken artifact dir must never crash a footer render.
+ * Cached briefly: the footer renders on every TUI repaint. */
+export interface SubagentUsageTotals {
+	input: number;
+	output: number;
+	cost: number;
+}
+
+let subagentUsageCache: { key: string; at: number; totals: SubagentUsageTotals } | undefined;
+const SUBAGENT_USAGE_TTL_MS = 1000;
+
+function addMetaUsage(file: string, totals: SubagentUsageTotals, requireParent?: string): void {
+	try {
+		const m = JSON.parse(readFileSync(file, "utf8")) as {
+			parentSessionId?: string;
+			usage?: { input?: number; output?: number; cost?: number };
+		};
+		if (requireParent !== undefined && m?.parentSessionId !== requireParent) return;
+		const u = m?.usage;
+		if (!u) return;
+		totals.input += Number(u.input) || 0;
+		totals.output += Number(u.output) || 0;
+		totals.cost += Number(u.cost) || 0;
+	} catch {
+		// corrupt/partial/absent meta — skip this artifact only
+	}
+}
+
+function walkMetaFiles(dir: string, out: string[]): void {
+	let entries: ReturnType<typeof readdirSync>;
+	try {
+		entries = readdirSync(dir, { withFileTypes: true });
+	} catch {
+		return;
+	}
+	for (const e of entries) {
+		const p = join(dir, e.name);
+		if (e.isDirectory()) walkMetaFiles(p, out);
+		else if (e.name.endsWith("_meta.json")) out.push(p);
+	}
+}
+
+export function readSubagentUsage(sessionFile: string | undefined, sessionId: string | undefined): SubagentUsageTotals {
+	const totals: SubagentUsageTotals = { input: 0, output: 0, cost: 0 };
+	if (!sessionFile || !sessionId) return totals;
+	const slugDir = dirname(sessionFile);
+	const stem = basename(sessionFile).replace(/\.jsonl$/, "");
+	// top-level children: the subagent-artifacts dir is shared by every session
+	// in that cwd, so filter by parentSessionId (the orchestrator session id)
+	const top = join(slugDir, "subagent-artifacts");
+	try {
+		for (const name of readdirSync(top)) {
+			if (name.endsWith("_meta.json")) addMetaUsage(join(top, name), totals, sessionId);
+		}
+	} catch {
+		// no top-level artifacts yet
+	}
+	// nested children: everything under the session-stem dir (children of
+	// subagents; their parentSessionId is the CHILD's session id, not ours)
+	const nested: string[] = [];
+	walkMetaFiles(join(slugDir, stem), nested);
+	for (const f of nested) addMetaUsage(f, totals);
+	return totals;
+}
+
+/** Cached wrapper (1s TTL) — the footer render path must stay cheap. */
+export function subagentUsage(sessionFile: string | undefined, sessionId: string | undefined): SubagentUsageTotals {
+	if (!sessionFile || !sessionId) return { input: 0, output: 0, cost: 0 };
+	const key = `${sessionFile}|${sessionId}`;
+	const now = Date.now();
+	if (subagentUsageCache && subagentUsageCache.key === key && now - subagentUsageCache.at < SUBAGENT_USAGE_TTL_MS) {
+		return subagentUsageCache.totals;
+	}
+	const totals = readSubagentUsage(sessionFile, sessionId);
+	subagentUsageCache = { key, at: now, totals };
+	return totals;
+}
 
 /** The installed pi release version, read once from the install manager's
  * authoritative marker (~/.pi/agent/install/current-version). Memoized —
@@ -208,6 +291,18 @@ export function applyFooter(ctx: ExtensionContext, deps: FooterDeps): void {
 							output += m.usage.output;
 							cost += m.usage.cost.total;
 						}
+					}
+					// TRUE session price: add every spawned subagent session's usage
+					// (top-level children filtered by parentSessionId + nested children)
+					{
+						const sm = ctx.sessionManager as unknown as {
+							getSessionFile?: () => string | undefined;
+							getSessionId?: () => string | undefined;
+						};
+						const sub = subagentUsage(sm.getSessionFile?.(), sm.getSessionId?.());
+						input += sub.input;
+						output += sub.output;
+						cost += sub.cost;
 					}
 					const statuses = Array.from(footerData.getExtensionStatuses().entries())
 						.sort(([a], [b]) => a.localeCompare(b))

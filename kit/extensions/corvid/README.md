@@ -18,6 +18,7 @@ agent home (`~/.pi/agent/extensions/corvid/`). Start a new session or run
 | **Rail editor** | Reserves a 20-column gutter with a wrapped editor, a bottom-anchored non-capturing art overlay (never covers Pi's own dialogs) and a padded footer. |
 | **Pad agent monitor** | While busy, relocates status (spinner, elapsed, activity, tokens, cost, thinking, subagent detail) into the rail's pad rows, including background-run awareness. |
 | **Subagent fleet** | Shows running subagents organised under their manager in up to four pad columns. |
+| **Footer** | Installed pi version + resource summary + true session price — the orchestrator's usage plus every spawned subagent's usage (`_meta.json` totals) summed, refreshed cheaply with a short cache. |
 | **Tool chips** | Rounded glass-style chip renderers for built-in tools (read/write/edit/bash) plus a neutral fallback so every tool reads consistently. |
 | **Resources** | Compact `corvid: odin · N skills · N prompts · N ext` status summary and `/corvid-resources` detail listing. |
 
