@@ -1,0 +1,16 @@
+/*
+ * App entry (art-owned, S7). Order is load-bearing; do not reorder:
+ *   1. cascade layers (theme < base < xyflow < components < utilities);
+ *   2. Tailwind utilities, with source(none): automatic source detection would scan the whole repository
+ *      (src/**, web/src/app/**), which is not UI source and contains words that Tailwind would turn into
+ *      banned utilities (e.g. the `filter` class). Only the explicit @source lines below are scanned;
+ *   3. React Flow's base stylesheet, in the xyflow layer, so it sits below every Tailwind utility;
+ *   4. the shared theme (tokens, chrome, canvas component rules);
+ *   5. the canvas sources, so the canvas's utility classes are generated.
+ * Preflight is not imported (its placeholder rule emits translucency). See theme.css.
+ */
+@layer theme, base, xyflow, components, utilities;
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@import "@xyflow/react/dist/base.css" layer(xyflow);
+@import "./theme.css";
+@source "../canvas";

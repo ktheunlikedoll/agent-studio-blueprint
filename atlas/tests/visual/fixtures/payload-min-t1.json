@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "schema": "pi-atlas.payload/v1",
+  "hash_struct": "ec92e8be64d85c4afbcfbc8192dcbeb4b6dcfb4c2713e47638b76d8c02250306",
+  "hash_full": "20cbe3d2dcda69bd11832ed10b470b1686d8a1c4a41a1e9ab463a48b136beb0d",
+  "generated_at": "2026-12-01T09:00:00Z",
+  "config_home_label": "config",
+  "tier": "T1",
+  "tier_reason": null
+ },
+ "counts": {
+  "agents": 3,
+  "builtins": 0,
+  "skills": 0,
+  "mcp_servers": 0,
+  "express": 0,
+  "bars_drawn": 0,
+  "bars_total": 0
+ },
+ "geometry": {
+  "units": "px",
+  "grid_px": 8,
+  "width": 648,
+  "height": 352,
+  "column_order": "baseline",
+  "bar_columns": 0,
+  "labels_in_list": 0,
+  "arm_sets": {
+   "station": {
+    "arms": 0,
+    "routed": 0,
+    "crossings_avg": 0,
+    "crossings_max": 0,
+    "bends_max": 0,
+    "expansions_max": 0,
+    "hops": 0
+   },
+   "lane": {
+    "arms": 0,
+    "routed": 0,
+    "crossings_avg": 0,
+    "crossings_max": 0,
+    "bends_max": 0,
+    "expansions_max": 0,
+    "hops": 0
+   }
+  },
+  "crossings": {
+   "station": [],
+   "lane": []
+  }
+ },
+ "routes": [
+  {
+   "id": "R1",
+   "order": 1,
+   "kind": "dept",
+   "terminus": "pkgalpha",
+   "empty": false,
+   "station_count": 1,
+   "express_count": 0,
+   "model_mix_line": "haiku 1",
+   "stations": [
+    {
+     "id": "pkgalpha.alpha-one",
+     "identity": "alpha-one",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgalpha/alpha-one.md:name",
+     "description": "Synthetic fixture agent alpha-one.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "alpha-one"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 48,
+    "x0": 224,
+    "x1": 624
+   },
+   "header": {
+    "x": 24,
+    "y": 24,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": []
+  },
+  {
+   "id": "R2",
+   "order": 2,
+   "kind": "dept",
+   "terminus": "pkgbeta",
+   "empty": false,
+   "station_count": 1,
+   "express_count": 0,
+   "model_mix_line": "opus 1",
+   "stations": [
+    {
+     "id": "pkgbeta.beta-one",
+     "identity": "beta-one",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgbeta/beta-one.md:name",
+     "description": "Synthetic fixture agent beta-one.",
+     "skills": [],
+     "tools": "read, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "beta-one"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 176,
+    "x0": 224,
+    "x1": 624
+   },
+   "header": {
+    "x": 24,
+    "y": 152,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": []
+  },
+  {
+   "id": "R3",
+   "order": 3,
+   "kind": "unpackaged",
+   "terminus": "unpackaged",
+   "empty": false,
+   "station_count": 1,
+   "express_count": 0,
+   "model_mix_line": "glm-3-flash 1",
+   "stations": [
+    {
+     "id": "root-one",
+     "identity": "root-one",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/root-one.md:name",
+     "description": "Synthetic fixture agent root-one.",
+     "skills": [],
+     "tools": "read",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "root-one"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 304,
+    "x0": 224,
+    "x1": 624
+   },
+   "header": {
+    "x": 24,
+    "y": 280,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": []
+  },
+  {
+   "id": "R4",
+   "order": 4,
+   "kind": "builtin",
+   "terminus": "builtin",
+   "empty": true,
+   "station_count": 0,
+   "express_count": 0,
+   "model_mix_line": "no agents",
+   "stations": [],
+   "lane": null,
+   "header": null,
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": []
+  }
+ ],
+ "bars": [],
+ "arms": [],
+ "omissions": {
+  "who_commands_whom": true,
+  "single_dept_skills": 0,
+  "single_dept_mcp": 0,
+  "unused": 0,
+  "bars_capped": 0,
+  "unreadable_files": 0,
+  "labels_in_list": 0
+ },
+ "verification": {
+  "parity": {
+   "status": "matches",
+   "matched": 3,
+   "mismatches": [],
+   "reason": null
+  },
+  "unreadable": [],
+  "warnings": [],
+  "infos": [],
+  "errors": []
+ },
+ "live": {
+  "status": "absent",
+  "at": null,
+  "states": {},
+  "unmatched": 0
+ },
+ "outline": {
+  "routes": [
+   {
+    "id": "R1",
+    "station_ids": [
+     "pkgalpha.alpha-one"
+    ]
+   },
+   {
+    "id": "R2",
+    "station_ids": [
+     "pkgbeta.beta-one"
+    ]
+   },
+   {
+    "id": "R3",
+    "station_ids": [
+     "root-one"
+    ]
+   },
+   {
+    "id": "R4",
+    "station_ids": []
+   }
+  ],
+  "bars": []
+ }
+}

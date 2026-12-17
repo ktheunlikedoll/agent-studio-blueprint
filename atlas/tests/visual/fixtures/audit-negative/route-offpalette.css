@@ -1,0 +1,5 @@
+/* Negative control for the route palette (P4 amendment v2): near-miss and off-palette route hues must FAIL.
+   The fourteen token values are #4688D9 .. #AD6C9F (route) and the six locked tokens; each line below is one off by a bit. */
+.route-near-1 { color: #4688d8; }
+.route-near-2 { fill: #aa4667; }
+.route-off { stroke: #ff4f9a; }

@@ -1,0 +1,7 @@
+# Root install and test-harness install only — the synthetic fixture builtins
+# (fixtures/config-*/npm/node_modules/pi-subagents/agents/) ARE committed.
+/node_modules/
+tests/visual/harness/node_modules/
+dist/
+*.log
+.DS_Store

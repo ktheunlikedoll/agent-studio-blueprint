@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  },
+  "include": [
+    "../../web/src/chrome/**/*.ts",
+    "../../web/src/chrome/**/*.tsx",
+    "../../web/src/canvas/**/*.ts",
+    "../../web/src/canvas/**/*.tsx",
+    "harness/src/**/*.tsx",
+    "harness/src/**/*.ts"
+  ]
+}

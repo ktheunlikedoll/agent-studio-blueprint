@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "mcp-syn-10": {
+      "command": "fixture-cmd-mcp-syn-10",
+      "args": []
+    },
+    "mcp-syn-05": {
+      "command": "fixture-cmd-mcp-syn-05",
+      "args": []
+    },
+    "mcp-syn-20": {
+      "command": "fixture-cmd-mcp-syn-20",
+      "args": []
+    },
+    "mcp-syn-15": {
+      "command": "fixture-cmd-mcp-syn-15",
+      "args": []
+    }
+  }
+}

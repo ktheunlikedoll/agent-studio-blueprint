@@ -1,0 +1,8 @@
+/* Negative control for the vendor allowance: these vendor-shaped declarations sit OUTSIDE @layer xyflow and must FAIL. */
+.our-own-rule {
+  color: #999;
+  --xy-edge-stroke-default: #b1b1b7;
+}
+@keyframes dashdraw {
+  from { stroke-dashoffset: 10; }
+}

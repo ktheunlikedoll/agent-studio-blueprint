@@ -1,0 +1,17 @@
+{
+  "name": "pi-atlas-visual-harness",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Visual test harness for web/src/chrome + web/src/styles (art-director G5). Builds dist/ only; never touches repo-root package.json.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.1.11",
+    "tailwindcss": "4.1.11",
+    "esbuild": "0.25.5",
+    "react": "19.1.10",
+    "react-dom": "19.1.10"
+  }
+}

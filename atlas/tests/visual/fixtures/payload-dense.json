@@ -1,0 +1,11365 @@
+{
+ "meta": {
+  "schema": "pi-atlas.payload/v1",
+  "hash_struct": "013ceb2309c1d0d07600a769c053792999e39daf024c151d30e948d3911ba798",
+  "hash_full": "60a96e4236fab519c3b496519f881227eb0b2c82105a33dc7c8fdd5784b04ca8",
+  "generated_at": "2026-12-01T09:00:00Z",
+  "config_home_label": "config",
+  "tier": "T1",
+  "tier_reason": null
+ },
+ "counts": {
+  "agents": 56,
+  "builtins": 10,
+  "skills": 16,
+  "mcp_servers": 4,
+  "express": 4,
+  "bars_drawn": 16,
+  "bars_total": 16
+ },
+ "geometry": {
+  "units": "px",
+  "grid_px": 8,
+  "width": 2648,
+  "height": 992,
+  "column_order": "baseline",
+  "bar_columns": 15,
+  "labels_in_list": 10,
+  "arm_sets": {
+   "station": {
+    "arms": 93,
+    "routed": 93,
+    "crossings_avg": 2.54,
+    "crossings_max": 15,
+    "bends_max": 3,
+    "expansions_max": 31512,
+    "hops": 89
+   },
+   "lane": {
+    "arms": 57,
+    "routed": 57,
+    "crossings_avg": 0,
+    "crossings_max": 0,
+    "bends_max": 1,
+    "expansions_max": 24,
+    "hops": 68
+   }
+  },
+  "crossings": {
+   "station": [
+    {
+     "x": 1216,
+     "y": 64,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-05|I13"
+     ]
+    },
+    {
+     "x": 1224,
+     "y": 64,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-05|I1"
+     ]
+    },
+    {
+     "x": 1232,
+     "y": 64,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-05|I6"
+     ]
+    },
+    {
+     "x": 1416,
+     "y": 64,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-06|I9"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 64,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-06|I1"
+     ]
+    },
+    {
+     "x": 1432,
+     "y": 64,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-06|I5"
+     ]
+    },
+    {
+     "x": 1216,
+     "y": 72,
+     "arms": [
+      "R1|dept-a.agent-05|I13",
+      "R1|dept-a.agent-06|I9"
+     ]
+    },
+    {
+     "x": 1224,
+     "y": 72,
+     "arms": [
+      "R1|dept-a.agent-05|I1",
+      "R1|dept-a.agent-06|I9"
+     ]
+    },
+    {
+     "x": 1232,
+     "y": 72,
+     "arms": [
+      "R1|dept-a.agent-05|I6",
+      "R1|dept-a.agent-06|I9"
+     ]
+    },
+    {
+     "x": 1624,
+     "y": 72,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-06|I5"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 80,
+     "arms": [
+      "R1|dept-a.agent-06|I1",
+      "R1|dept-a.agent-08|I15"
+     ]
+    },
+    {
+     "x": 1624,
+     "y": 80,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-08|I15"
+     ]
+    },
+    {
+     "x": 2016,
+     "y": 80,
+     "arms": [
+      "R1|dept-a.agent-08|I1",
+      "R1|dept-a.agent-09|I13"
+     ]
+    },
+    {
+     "x": 1624,
+     "y": 104,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-06|I1"
+     ]
+    },
+    {
+     "x": 816,
+     "y": 112,
+     "arms": [
+      "R1|dept-a.agent-04|I2",
+      "R2|dept-b.agent-12|I7"
+     ]
+    },
+    {
+     "x": 1624,
+     "y": 112,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-05|I6"
+     ]
+    },
+    {
+     "x": 1640,
+     "y": 112,
+     "arms": [
+      "R1|dept-a.agent-05|I6",
+      "R1|dept-a.agent-06|I1"
+     ]
+    },
+    {
+     "x": 1824,
+     "y": 112,
+     "arms": [
+      "R1|dept-a.agent-05|I6",
+      "R1|dept-a.agent-08|I2"
+     ]
+    },
+    {
+     "x": 816,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-02|I15",
+      "R2|dept-b.agent-12|I7"
+     ]
+    },
+    {
+     "x": 1024,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-02|I15",
+      "R1|dept-a.agent-04|I13"
+     ]
+    },
+    {
+     "x": 1040,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-02|I15",
+      "R1|dept-a.agent-06|I9"
+     ]
+    },
+    {
+     "x": 1216,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-02|I15",
+      "R1|dept-a.agent-05|I13"
+     ]
+    },
+    {
+     "x": 1224,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-02|I15",
+      "R1|dept-a.agent-05|I1"
+     ]
+    },
+    {
+     "x": 1624,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R2|dept-b.agent-15|I7"
+     ]
+    },
+    {
+     "x": 1640,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-06|I1",
+      "R2|dept-b.agent-15|I7"
+     ]
+    },
+    {
+     "x": 1824,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-08|I2",
+      "R2|dept-b.agent-15|I7"
+     ]
+    },
+    {
+     "x": 2016,
+     "y": 120,
+     "arms": [
+      "R1|dept-a.agent-09|I13",
+      "R2|dept-b.agent-15|I7"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 128,
+     "arms": [
+      "R1|dept-a.agent-02|I6",
+      "R1|dept-a.agent-04|I13"
+     ]
+    },
+    {
+     "x": 816,
+     "y": 128,
+     "arms": [
+      "R1|dept-a.agent-04|I13",
+      "R2|dept-b.agent-12|I7"
+     ]
+    },
+    {
+     "x": 1040,
+     "y": 128,
+     "arms": [
+      "R1|dept-a.agent-05|I13",
+      "R1|dept-a.agent-06|I9"
+     ]
+    },
+    {
+     "x": 1624,
+     "y": 128,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R2|dept-b.agent-15|I5"
+     ]
+    },
+    {
+     "x": 1640,
+     "y": 128,
+     "arms": [
+      "R1|dept-a.agent-06|I1",
+      "R2|dept-b.agent-15|I5"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 136,
+     "arms": [
+      "R1|dept-a.agent-02|I6",
+      "R1|dept-a.agent-05|I13"
+     ]
+    },
+    {
+     "x": 816,
+     "y": 136,
+     "arms": [
+      "R1|dept-a.agent-05|I13",
+      "R2|dept-b.agent-12|I7"
+     ]
+    },
+    {
+     "x": 1640,
+     "y": 136,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-06|I1"
+     ]
+    },
+    {
+     "x": 1824,
+     "y": 136,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-08|I2"
+     ]
+    },
+    {
+     "x": 2016,
+     "y": 136,
+     "arms": [
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-09|I13"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 144,
+     "arms": [
+      "R1|dept-a.agent-02|I6",
+      "R1|dept-a.agent-06|I9"
+     ]
+    },
+    {
+     "x": 816,
+     "y": 144,
+     "arms": [
+      "R1|dept-a.agent-06|I9",
+      "R2|dept-b.agent-12|I7"
+     ]
+    },
+    {
+     "x": 1824,
+     "y": 144,
+     "arms": [
+      "R1|dept-a.agent-06|I1",
+      "R1|dept-a.agent-08|I2"
+     ]
+    },
+    {
+     "x": 2016,
+     "y": 144,
+     "arms": [
+      "R1|dept-a.agent-06|I1",
+      "R1|dept-a.agent-09|I13"
+     ]
+    },
+    {
+     "x": 816,
+     "y": 152,
+     "arms": [
+      "R2|dept-b.agent-11|I5",
+      "R2|dept-b.agent-12|I7"
+     ]
+    },
+    {
+     "x": 432,
+     "y": 160,
+     "arms": [
+      "R1|dept-a.agent-09|I13",
+      "R2|dept-b.agent-13|I13"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 160,
+     "arms": [
+      "R1|dept-a.agent-02|I6",
+      "R2|dept-b.agent-13|I13"
+     ]
+    },
+    {
+     "x": 632,
+     "y": 160,
+     "arms": [
+      "R2|dept-b.agent-11|I5",
+      "R2|dept-b.agent-13|I13"
+     ]
+    },
+    {
+     "x": 816,
+     "y": 160,
+     "arms": [
+      "R2|dept-b.agent-12|I7",
+      "R2|dept-b.agent-13|I13"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 160,
+     "arms": [
+      "R1|dept-a.agent-05|I1",
+      "R2|dept-b.agent-15|I7"
+     ]
+    },
+    {
+     "x": 1432,
+     "y": 160,
+     "arms": [
+      "R1|dept-a.agent-05|I1",
+      "R2|dept-b.agent-15|I5"
+     ]
+    },
+    {
+     "x": 1456,
+     "y": 224,
+     "arms": [
+      "R1|dept-a.agent-05|I1",
+      "R2|dept-b.agent-16|I12"
+     ]
+    },
+    {
+     "x": 1656,
+     "y": 232,
+     "arms": [
+      "R1|dept-a.agent-05|I1",
+      "R1|dept-a.agent-08|I2"
+     ]
+    },
+    {
+     "x": 1840,
+     "y": 232,
+     "arms": [
+      "R1|dept-a.agent-05|I1",
+      "R2|dept-b.agent-17|I9"
+     ]
+    },
+    {
+     "x": 2016,
+     "y": 232,
+     "arms": [
+      "R1|dept-a.agent-05|I1",
+      "R1|dept-a.agent-09|I13"
+     ]
+    },
+    {
+     "x": 1056,
+     "y": 240,
+     "arms": [
+      "R2|dept-b.agent-11|I5",
+      "R2|dept-b.agent-12|I12"
+     ]
+    },
+    {
+     "x": 1216,
+     "y": 240,
+     "arms": [
+      "R2|dept-b.agent-12|I12",
+      "R2|dept-b.agent-14|I16"
+     ]
+    },
+    {
+     "x": 1224,
+     "y": 240,
+     "arms": [
+      "R2|dept-b.agent-12|I12",
+      "R2|dept-b.agent-15|I4"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 248,
+     "arms": [
+      "R1|dept-a.agent-02|I6",
+      "R2|dept-b.agent-14|I16"
+     ]
+    },
+    {
+     "x": 1056,
+     "y": 248,
+     "arms": [
+      "R2|dept-b.agent-11|I5",
+      "R2|dept-b.agent-14|I16"
+     ]
+    },
+    {
+     "x": 1056,
+     "y": 256,
+     "arms": [
+      "R2|dept-b.agent-11|I5",
+      "R2|dept-b.agent-15|I4"
+     ]
+    },
+    {
+     "x": 432,
+     "y": 264,
+     "arms": [
+      "R1|dept-a.agent-09|I13",
+      "R3|dept-c.agent-21|I11"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 264,
+     "arms": [
+      "R1|dept-a.agent-02|I6",
+      "R3|dept-c.agent-21|I11"
+     ]
+    },
+    {
+     "x": 1016,
+     "y": 272,
+     "arms": [
+      "R1|dept-a.agent-08|I2",
+      "R3|dept-c.agent-21|I11"
+     ]
+    },
+    {
+     "x": 1016,
+     "y": 280,
+     "arms": [
+      "R1|dept-a.agent-02|I6",
+      "R3|dept-c.agent-21|I11"
+     ]
+    },
+    {
+     "x": 1840,
+     "y": 280,
+     "arms": [
+      "R1|dept-a.agent-02|I6",
+      "R2|dept-b.agent-17|I9"
+     ]
+    },
+    {
+     "x": 432,
+     "y": 320,
+     "arms": [
+      "R1|dept-a.agent-09|I13",
+      "R3|dept-c.agent-19|I10"
+     ]
+    },
+    {
+     "x": 624,
+     "y": 392,
+     "arms": [
+      "R4|dept-d.agent-29|I12",
+      "R4|dept-d.agent-30|I9"
+     ]
+    },
+    {
+     "x": 624,
+     "y": 400,
+     "arms": [
+      "R4|dept-d.agent-28|I4",
+      "R4|dept-d.agent-29|I12"
+     ]
+    },
+    {
+     "x": 1416,
+     "y": 416,
+     "arms": [
+      "R4|dept-d.agent-32|I6",
+      "R4|dept-d.agent-33|I4"
+     ]
+    },
+    {
+     "x": 1432,
+     "y": 416,
+     "arms": [
+      "R4|dept-d.agent-32|I6",
+      "R4|dept-d.agent-33|I1"
+     ]
+    },
+    {
+     "x": 600,
+     "y": 520,
+     "arms": [
+      "R5|dept-e.agent-40|I10",
+      "R8|syn-builtin-02|I1"
+     ]
+    },
+    {
+     "x": 608,
+     "y": 520,
+     "arms": [
+      "R5|dept-e.agent-36|I1",
+      "R5|dept-e.agent-40|I10"
+     ]
+    },
+    {
+     "x": 624,
+     "y": 520,
+     "arms": [
+      "R5|dept-e.agent-36|I14",
+      "R5|dept-e.agent-40|I10"
+     ]
+    },
+    {
+     "x": 600,
+     "y": 544,
+     "arms": [
+      "R5|dept-e.agent-37|I11",
+      "R8|syn-builtin-02|I1"
+     ]
+    },
+    {
+     "x": 608,
+     "y": 544,
+     "arms": [
+      "R5|dept-e.agent-36|I1",
+      "R5|dept-e.agent-37|I11"
+     ]
+    },
+    {
+     "x": 624,
+     "y": 544,
+     "arms": [
+      "R5|dept-e.agent-36|I14",
+      "R5|dept-e.agent-37|I11"
+     ]
+    },
+    {
+     "x": 632,
+     "y": 544,
+     "arms": [
+      "R5|dept-e.agent-36|I8",
+      "R5|dept-e.agent-37|I11"
+     ]
+    },
+    {
+     "x": 1416,
+     "y": 544,
+     "arms": [
+      "R5|dept-e.agent-39|I14",
+      "R5|dept-e.agent-40|I3"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 544,
+     "arms": [
+      "R5|dept-e.agent-39|I14",
+      "R5|dept-e.agent-40|I10"
+     ]
+    },
+    {
+     "x": 824,
+     "y": 616,
+     "arms": [
+      "R5|dept-e.agent-36|I6",
+      "R5|dept-e.agent-37|I1"
+     ]
+    },
+    {
+     "x": 832,
+     "y": 616,
+     "arms": [
+      "R5|dept-e.agent-36|I6",
+      "R5|dept-e.agent-37|I7"
+     ]
+    },
+    {
+     "x": 824,
+     "y": 632,
+     "arms": [
+      "R5|dept-e.agent-36|I7",
+      "R5|dept-e.agent-37|I1"
+     ]
+    },
+    {
+     "x": 600,
+     "y": 704,
+     "arms": [
+      "R6|dept-f.agent-42|I11",
+      "R8|syn-builtin-02|I1"
+     ]
+    },
+    {
+     "x": 1416,
+     "y": 712,
+     "arms": [
+      "R6|dept-f.agent-45|I6",
+      "R6|dept-f.agent-46|I2"
+     ]
+    },
+    {
+     "x": 1624,
+     "y": 712,
+     "arms": [
+      "R6|dept-f.agent-45|I6",
+      "R6|dept-f.agent-47|I2"
+     ]
+    },
+    {
+     "x": 1816,
+     "y": 712,
+     "arms": [
+      "R6|dept-f.agent-45|I6",
+      "R6|dept-f.agent-48|I9"
+     ]
+    },
+    {
+     "x": 1416,
+     "y": 736,
+     "arms": [
+      "R6|dept-f.agent-46|I2",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 1624,
+     "y": 736,
+     "arms": [
+      "R6|dept-f.agent-47|I2",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 1816,
+     "y": 736,
+     "arms": [
+      "R6|dept-f.agent-48|I9",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 1024,
+     "y": 744,
+     "arms": [
+      "R6|dept-f.agent-46|I2",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 1024,
+     "y": 752,
+     "arms": [
+      "R6|dept-f.agent-47|I2",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 600,
+     "y": 760,
+     "arms": [
+      "R6|dept-f.agent-48|I9",
+      "R8|syn-builtin-02|I1"
+     ]
+    },
+    {
+     "x": 1024,
+     "y": 760,
+     "arms": [
+      "R6|dept-f.agent-48|I9",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 600,
+     "y": 768,
+     "arms": [
+      "R8|syn-builtin-02|I1",
+      "R8|syn-builtin-06|I11"
+     ]
+    },
+    {
+     "x": 1024,
+     "y": 768,
+     "arms": [
+      "R8|syn-builtin-06|I11",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 1024,
+     "y": 776,
+     "arms": [
+      "R7|dept-g.agent-53|I5",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 776,
+     "arms": [
+      "R7|dept-g.agent-53|I5",
+      "R8|syn-builtin-06|I11"
+     ]
+    },
+    {
+     "x": 600,
+     "y": 784,
+     "arms": [
+      "R8|syn-builtin-02|I1",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 632,
+     "y": 784,
+     "arms": [
+      "R7|dept-g.agent-53|I5",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 784,
+     "arms": [
+      "R7|dept-g.agent-56|I5",
+      "R8|syn-builtin-06|I11"
+     ]
+    },
+    {
+     "x": 1232,
+     "y": 792,
+     "arms": [
+      "R7|dept-g.agent-54|I15",
+      "R7|dept-g.agent-56|I5"
+     ]
+    },
+    {
+     "x": 1232,
+     "y": 800,
+     "arms": [
+      "R7|dept-g.agent-55|I15",
+      "R7|dept-g.agent-56|I5"
+     ]
+    },
+    {
+     "x": 600,
+     "y": 832,
+     "arms": [
+      "R7|dept-g.agent-53|I16",
+      "R8|syn-builtin-02|I1"
+     ]
+    },
+    {
+     "x": 600,
+     "y": 840,
+     "arms": [
+      "R7|dept-g.agent-52|I3",
+      "R8|syn-builtin-02|I1"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 872,
+     "arms": [
+      "R8|syn-builtin-06|I11",
+      "R8|syn-builtin-07|I2"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 880,
+     "arms": [
+      "R8|syn-builtin-02|I1",
+      "R8|syn-builtin-05|I10"
+     ]
+    },
+    {
+     "x": 1224,
+     "y": 888,
+     "arms": [
+      "R8|syn-builtin-05|I10",
+      "R8|syn-builtin-07|I3"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 888,
+     "arms": [
+      "R8|syn-builtin-06|I11",
+      "R8|syn-builtin-07|I3"
+     ]
+    },
+    {
+     "x": 1224,
+     "y": 896,
+     "arms": [
+      "R8|syn-builtin-05|I10",
+      "R8|syn-builtin-06|I2"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 904,
+     "arms": [
+      "R8|syn-builtin-02|I1",
+      "R8|syn-builtin-05|I9"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 912,
+     "arms": [
+      "R8|syn-builtin-02|I1",
+      "R8|syn-builtin-04|I16"
+     ]
+    },
+    {
+     "x": 2224,
+     "y": 912,
+     "arms": [
+      "R8|syn-builtin-08|I1",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 2416,
+     "y": 912,
+     "arms": [
+      "R6|dept-f.agent-51|I2",
+      "R8|syn-builtin-08|I1"
+     ]
+    },
+    {
+     "x": 1832,
+     "y": 920,
+     "arms": [
+      "R8|syn-builtin-07|I7",
+      "R8|syn-builtin-08|I1"
+     ]
+    },
+    {
+     "x": 2224,
+     "y": 920,
+     "arms": [
+      "R8|syn-builtin-07|I7",
+      "R8|syn-builtin-10|I10"
+     ]
+    },
+    {
+     "x": 616,
+     "y": 928,
+     "arms": [
+      "R8|syn-builtin-02|I1",
+      "R8|syn-builtin-03|I10"
+     ]
+    },
+    {
+     "x": 1216,
+     "y": 928,
+     "arms": [
+      "R8|syn-builtin-04|I12",
+      "R8|syn-builtin-05|I9"
+     ]
+    },
+    {
+     "x": 1224,
+     "y": 928,
+     "arms": [
+      "R8|syn-builtin-04|I12",
+      "R8|syn-builtin-05|I10"
+     ]
+    },
+    {
+     "x": 1416,
+     "y": 928,
+     "arms": [
+      "R8|syn-builtin-04|I12",
+      "R8|syn-builtin-06|I2"
+     ]
+    },
+    {
+     "x": 1424,
+     "y": 928,
+     "arms": [
+      "R8|syn-builtin-04|I12",
+      "R8|syn-builtin-06|I11"
+     ]
+    }
+   ],
+   "lane": []
+  }
+ },
+ "routes": [
+  {
+   "id": "R1",
+   "order": 1,
+   "kind": "dept",
+   "terminus": "dept-a",
+   "empty": false,
+   "station_count": 9,
+   "express_count": 1,
+   "model_mix_line": "opus 9",
+   "stations": [
+    {
+     "id": "dept-a.agent-01",
+     "identity": "agent-01",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": true,
+     "provenance": "agents/dept-a/agent-01.md:name",
+     "description": "Synthetic fixture agent agent-01.",
+     "skills": [],
+     "tools": "read, subagent",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 432,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "agent-01"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-a.agent-02",
+     "identity": "agent-02",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-a/agent-02.md:name",
+     "description": "Synthetic fixture agent agent-02.",
+     "skills": [
+      "skill-syn-08",
+      "skill-syn-14"
+     ],
+     "tools": "read, grep, syn-tool-15",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 632,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "agent-02"
+     },
+     "arms_station": [
+      "R1|dept-a.agent-02|I15",
+      "R1|dept-a.agent-02|I6"
+     ]
+    },
+    {
+     "id": "dept-a.agent-03",
+     "identity": "agent-03",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-a/agent-03.md:name",
+     "description": "Synthetic fixture agent agent-03.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 832,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "agent-03"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-a.agent-04",
+     "identity": "agent-04",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-a/agent-04.md:name",
+     "description": "Synthetic fixture agent agent-04.",
+     "skills": [
+      "skill-syn-06",
+      "skill-syn-12",
+      "skill-syn-13"
+     ],
+     "tools": "read, grep, syn-tool-10",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 1032,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "agent-04"
+     },
+     "arms_station": [
+      "R1|dept-a.agent-04|I13",
+      "R1|dept-a.agent-04|I14",
+      "R1|dept-a.agent-04|I2"
+     ]
+    },
+    {
+     "id": "dept-a.agent-05",
+     "identity": "agent-05",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-a/agent-05.md:name",
+     "description": "Synthetic fixture agent agent-05.",
+     "skills": [
+      "skill-syn-04",
+      "skill-syn-08",
+      "skill-syn-12"
+     ],
+     "tools": "read, grep, syn-tool-10, syn-tool-15",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 1232,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "agent-05"
+     },
+     "arms_station": [
+      "R1|dept-a.agent-05|I1",
+      "R1|dept-a.agent-05|I13",
+      "R1|dept-a.agent-05|I6"
+     ]
+    },
+    {
+     "id": "dept-a.agent-06",
+     "identity": "agent-06",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-a/agent-06.md:name",
+     "description": "Synthetic fixture agent agent-06.",
+     "skills": [
+      "skill-syn-04",
+      "skill-syn-02",
+      "skill-syn-03"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 1432,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "agent-06"
+     },
+     "arms_station": [
+      "R1|dept-a.agent-06|I1",
+      "R1|dept-a.agent-06|I5",
+      "R1|dept-a.agent-06|I9"
+     ]
+    },
+    {
+     "id": "dept-a.agent-07",
+     "identity": "agent-07",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-a/agent-07.md:name",
+     "description": "Synthetic fixture agent agent-07.",
+     "skills": [
+      "skill-syn-02"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 1632,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "agent-07"
+     },
+     "arms_station": [
+      "R1|dept-a.agent-07|I5"
+     ]
+    },
+    {
+     "id": "dept-a.agent-08",
+     "identity": "agent-08",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-a/agent-08.md:name",
+     "description": "Synthetic fixture agent agent-08.",
+     "skills": [
+      "skill-syn-04",
+      "skill-syn-06",
+      "skill-syn-14"
+     ],
+     "tools": "read, grep, syn-tool-10",
+     "list_only": false,
+     "tick": {
+      "x": 1824,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 1832,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "agent-08"
+     },
+     "arms_station": [
+      "R1|dept-a.agent-08|I1",
+      "R1|dept-a.agent-08|I15",
+      "R1|dept-a.agent-08|I2"
+     ]
+    },
+    {
+     "id": "dept-a.agent-09",
+     "identity": "agent-09",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-a/agent-09.md:name",
+     "description": "Synthetic fixture agent agent-09.",
+     "skills": [
+      "skill-syn-17",
+      "skill-syn-12",
+      "skill-syn-13"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 2024,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 2032,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "agent-09"
+     },
+     "arms_station": [
+      "R1|dept-a.agent-09|I13",
+      "R1|dept-a.agent-09|I14",
+      "R1|dept-a.agent-09|I7"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 48,
+    "x0": 224,
+    "x1": 2624
+   },
+   "header": {
+    "x": 24,
+    "y": 24,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 816,
+     "by": "arm",
+     "ref": "R2|dept-b.agent-12|I7"
+    },
+    {
+     "x": 2240,
+     "by": "arm",
+     "ref": "R2|dept-b.agent-12|I7"
+    }
+   ],
+   "hops_lane": [],
+   "arms_lane": [
+    "R1|lane|I1",
+    "R1|lane|I13",
+    "R1|lane|I14",
+    "R1|lane|I15",
+    "R1|lane|I2",
+    "R1|lane|I5",
+    "R1|lane|I6",
+    "R1|lane|I7",
+    "R1|lane|I9"
+   ]
+  },
+  {
+   "id": "R2",
+   "order": 2,
+   "kind": "dept",
+   "terminus": "dept-b",
+   "empty": false,
+   "station_count": 8,
+   "express_count": 0,
+   "model_mix_line": "haiku 8",
+   "stations": [
+    {
+     "id": "dept-b.agent-10",
+     "identity": "agent-10",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-b/agent-10.md:name",
+     "description": "Synthetic fixture agent agent-10.",
+     "skills": [
+      "skill-syn-18"
+     ],
+     "tools": "read, grep, syn-tool-10",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 256,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "agent-10"
+     },
+     "arms_station": [
+      "R2|dept-b.agent-10|I11"
+     ]
+    },
+    {
+     "id": "dept-b.agent-11",
+     "identity": "agent-11",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-b/agent-11.md:name",
+     "description": "Synthetic fixture agent agent-11.",
+     "skills": [
+      "skill-syn-09",
+      "skill-syn-02"
+     ],
+     "tools": "read, grep",
+     "list_only": true,
+     "tick": {
+      "x": 624,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": null,
+     "arms_station": [
+      "R2|dept-b.agent-11|I4",
+      "R2|dept-b.agent-11|I5"
+     ]
+    },
+    {
+     "id": "dept-b.agent-12",
+     "identity": "agent-12",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-b/agent-12.md:name",
+     "description": "Synthetic fixture agent agent-12.",
+     "skills": [
+      "skill-syn-09",
+      "skill-syn-17",
+      "skill-syn-19"
+     ],
+     "tools": "read, grep, syn-tool-20",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 864,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "agent-12"
+     },
+     "arms_station": [
+      "R2|dept-b.agent-12|I12",
+      "R2|dept-b.agent-12|I4",
+      "R2|dept-b.agent-12|I7"
+     ]
+    },
+    {
+     "id": "dept-b.agent-13",
+     "identity": "agent-13",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-b/agent-13.md:name",
+     "description": "Synthetic fixture agent agent-13.",
+     "skills": [
+      "skill-syn-01",
+      "skill-syn-12"
+     ],
+     "tools": "read, grep, syn-tool-10, syn-tool-05",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 1064,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "agent-13"
+     },
+     "arms_station": [
+      "R2|dept-b.agent-13|I13",
+      "R2|dept-b.agent-13|I8"
+     ]
+    },
+    {
+     "id": "dept-b.agent-14",
+     "identity": "agent-14",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-b/agent-14.md:name",
+     "description": "Synthetic fixture agent agent-14.",
+     "skills": [
+      "skill-syn-16"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "above",
+      "x": 1088,
+      "y": 136,
+      "w": 128,
+      "h": 32,
+      "text": "agent-14"
+     },
+     "arms_station": [
+      "R2|dept-b.agent-14|I16"
+     ]
+    },
+    {
+     "id": "dept-b.agent-15",
+     "identity": "agent-15",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-b/agent-15.md:name",
+     "description": "Synthetic fixture agent agent-15.",
+     "skills": [
+      "skill-syn-09",
+      "skill-syn-02",
+      "skill-syn-17"
+     ],
+     "tools": "read, grep, syn-tool-10",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 1464,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "agent-15"
+     },
+     "arms_station": [
+      "R2|dept-b.agent-15|I4",
+      "R2|dept-b.agent-15|I5",
+      "R2|dept-b.agent-15|I7"
+     ]
+    },
+    {
+     "id": "dept-b.agent-16",
+     "identity": "agent-16",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-b/agent-16.md:name",
+     "description": "Synthetic fixture agent agent-16.",
+     "skills": [
+      "skill-syn-19"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "above",
+      "x": 1488,
+      "y": 136,
+      "w": 128,
+      "h": 32,
+      "text": "agent-16"
+     },
+     "arms_station": [
+      "R2|dept-b.agent-16|I12"
+     ]
+    },
+    {
+     "id": "dept-b.agent-17",
+     "identity": "agent-17",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-b/agent-17.md:name",
+     "description": "Synthetic fixture agent agent-17.",
+     "skills": [
+      "skill-syn-03"
+     ],
+     "tools": "read, grep, syn-tool-20",
+     "list_only": false,
+     "tick": {
+      "x": 1824,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 1688,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "agent-17"
+     },
+     "arms_station": [
+      "R2|dept-b.agent-17|I9"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 176,
+    "x0": 224,
+    "x1": 2624
+   },
+   "header": {
+    "x": 24,
+    "y": 152,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 432,
+     "by": "arm",
+     "ref": "R1|dept-a.agent-09|I13"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 616,
+     "by": "arm",
+     "ref": "R1|dept-a.agent-02|I6"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 1056,
+     "by": "arm",
+     "ref": "R2|dept-b.agent-11|I5"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1456,
+     "by": "arm",
+     "ref": "R1|dept-a.agent-05|I1"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1656,
+     "by": "arm",
+     "ref": "R1|dept-a.agent-08|I2"
+    },
+    {
+     "x": 1840,
+     "by": "arm",
+     "ref": "R2|dept-b.agent-17|I9"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2016,
+     "by": "arm",
+     "ref": "R1|dept-a.agent-09|I13"
+    },
+    {
+     "x": 2048,
+     "by": "bar",
+     "ref": "I14"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2048,
+     "by": "bar",
+     "ref": "I14"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "arms_lane": [
+    "R2|lane|I11",
+    "R2|lane|I12",
+    "R2|lane|I13",
+    "R2|lane|I16",
+    "R2|lane|I4",
+    "R2|lane|I5",
+    "R2|lane|I7",
+    "R2|lane|I8",
+    "R2|lane|I9"
+   ]
+  },
+  {
+   "id": "R3",
+   "order": 3,
+   "kind": "dept",
+   "terminus": "dept-c",
+   "empty": false,
+   "station_count": 10,
+   "express_count": 1,
+   "model_mix_line": "glm-3-flash 10",
+   "stations": [
+    {
+     "id": "dept-c.agent-18",
+     "identity": "agent-18",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": true,
+     "provenance": "agents/dept-c/agent-18.md:name",
+     "description": "Synthetic fixture agent agent-18.",
+     "skills": [],
+     "tools": "read, subagent, syn-tool-20",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "above",
+      "x": 288,
+      "y": 264,
+      "w": 128,
+      "h": 32,
+      "text": "agent-18"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-c.agent-19",
+     "identity": "agent-19",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-19.md:name",
+     "description": "Synthetic fixture agent agent-19.",
+     "skills": [
+      "skill-syn-11"
+     ],
+     "tools": "read, grep, syn-tool-15",
+     "list_only": true,
+     "tick": {
+      "x": 624,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": null,
+     "arms_station": [
+      "R3|dept-c.agent-19|I10"
+     ]
+    },
+    {
+     "id": "dept-c.agent-20",
+     "identity": "agent-20",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-20.md:name",
+     "description": "Synthetic fixture agent agent-20.",
+     "skills": [],
+     "tools": "read, grep, syn-tool-20",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 832,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "agent-20"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-c.agent-21",
+     "identity": "agent-21",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-21.md:name",
+     "description": "Synthetic fixture agent agent-21.",
+     "skills": [
+      "skill-syn-18"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1064,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "agent-21"
+     },
+     "arms_station": [
+      "R3|dept-c.agent-21|I11"
+     ]
+    },
+    {
+     "id": "dept-c.agent-22",
+     "identity": "agent-22",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-22.md:name",
+     "description": "Synthetic fixture agent agent-22.",
+     "skills": [],
+     "tools": "read, grep, syn-tool-20",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1264,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "agent-22"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-c.agent-23",
+     "identity": "agent-23",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-23.md:name",
+     "description": "Synthetic fixture agent agent-23.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1464,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "agent-23"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-c.agent-24",
+     "identity": "agent-24",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-24.md:name",
+     "description": "Synthetic fixture agent agent-24.",
+     "skills": [
+      "skill-syn-01"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1664,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "agent-24"
+     },
+     "arms_station": [
+      "R3|dept-c.agent-24|I8"
+     ]
+    },
+    {
+     "id": "dept-c.agent-25",
+     "identity": "agent-25",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-25.md:name",
+     "description": "Synthetic fixture agent agent-25.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1824,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1864,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "agent-25"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-c.agent-26",
+     "identity": "agent-26",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-26.md:name",
+     "description": "Synthetic fixture agent agent-26.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 2024,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 2064,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "agent-26"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-c.agent-27",
+     "identity": "agent-27",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-c/agent-27.md:name",
+     "description": "Synthetic fixture agent agent-27.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 2224,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 2264,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "agent-27"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 304,
+    "x0": 224,
+    "x1": 2624
+   },
+   "header": {
+    "x": 24,
+    "y": 280,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 432,
+     "by": "arm",
+     "ref": "R1|dept-a.agent-09|I13"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 648,
+     "by": "bar",
+     "ref": "I4"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 1048,
+     "by": "bar",
+     "ref": "I8"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1840,
+     "by": "arm",
+     "ref": "R2|dept-b.agent-17|I9"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2016,
+     "by": "arm",
+     "ref": "R1|dept-a.agent-09|I13"
+    },
+    {
+     "x": 2048,
+     "by": "bar",
+     "ref": "I14"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 648,
+     "by": "bar",
+     "ref": "I4"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 1048,
+     "by": "bar",
+     "ref": "I8"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2048,
+     "by": "bar",
+     "ref": "I14"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "arms_lane": [
+    "R3|lane|I10",
+    "R3|lane|I11",
+    "R3|lane|I8"
+   ]
+  },
+  {
+   "id": "R4",
+   "order": 4,
+   "kind": "dept",
+   "terminus": "dept-d",
+   "empty": false,
+   "station_count": 7,
+   "express_count": 0,
+   "model_mix_line": "gpt-6-mini 7",
+   "stations": [
+    {
+     "id": "dept-d.agent-28",
+     "identity": "agent-28",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/dept-d/agent-28.md:name",
+     "description": "Synthetic fixture agent agent-28.",
+     "skills": [
+      "skill-syn-09"
+     ],
+     "tools": "read, grep",
+     "list_only": true,
+     "tick": {
+      "x": 424,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": null,
+     "arms_station": [
+      "R4|dept-d.agent-28|I4"
+     ]
+    },
+    {
+     "id": "dept-d.agent-29",
+     "identity": "agent-29",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/dept-d/agent-29.md:name",
+     "description": "Synthetic fixture agent agent-29.",
+     "skills": [
+      "skill-syn-09",
+      "skill-syn-19",
+      "skill-syn-16"
+     ],
+     "tools": "read, grep",
+     "list_only": true,
+     "tick": {
+      "x": 624,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": null,
+     "arms_station": [
+      "R4|dept-d.agent-29|I12",
+      "R4|dept-d.agent-29|I16",
+      "R4|dept-d.agent-29|I4"
+     ]
+    },
+    {
+     "id": "dept-d.agent-30",
+     "identity": "agent-30",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/dept-d/agent-30.md:name",
+     "description": "Synthetic fixture agent agent-30.",
+     "skills": [
+      "skill-syn-07",
+      "skill-syn-09",
+      "skill-syn-01",
+      "skill-syn-03"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 864,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "agent-30"
+     },
+     "arms_station": [
+      "R4|dept-d.agent-30|I3",
+      "R4|dept-d.agent-30|I4",
+      "R4|dept-d.agent-30|I8",
+      "R4|dept-d.agent-30|I9"
+     ]
+    },
+    {
+     "id": "dept-d.agent-31",
+     "identity": "agent-31",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/dept-d/agent-31.md:name",
+     "description": "Synthetic fixture agent agent-31.",
+     "skills": [
+      "skill-syn-09"
+     ],
+     "tools": "read, grep, syn-tool-20",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 1064,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "agent-31"
+     },
+     "arms_station": [
+      "R4|dept-d.agent-31|I4"
+     ]
+    },
+    {
+     "id": "dept-d.agent-32",
+     "identity": "agent-32",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/dept-d/agent-32.md:name",
+     "description": "Synthetic fixture agent agent-32.",
+     "skills": [
+      "skill-syn-08"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 1264,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "agent-32"
+     },
+     "arms_station": [
+      "R4|dept-d.agent-32|I6"
+     ]
+    },
+    {
+     "id": "dept-d.agent-33",
+     "identity": "agent-33",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/dept-d/agent-33.md:name",
+     "description": "Synthetic fixture agent agent-33.",
+     "skills": [
+      "skill-syn-04",
+      "skill-syn-07",
+      "skill-syn-09"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 1464,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "agent-33"
+     },
+     "arms_station": [
+      "R4|dept-d.agent-33|I1",
+      "R4|dept-d.agent-33|I3",
+      "R4|dept-d.agent-33|I4"
+     ]
+    },
+    {
+     "id": "dept-d.agent-34",
+     "identity": "agent-34",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/dept-d/agent-34.md:name",
+     "description": "Synthetic fixture agent agent-34.",
+     "skills": [],
+     "tools": "read, grep, syn-tool-20",
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 1664,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "agent-34"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 432,
+    "x0": 224,
+    "x1": 2624
+   },
+   "header": {
+    "x": 24,
+    "y": 408,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 296,
+     "by": "bar",
+     "ref": "I10"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 1048,
+     "by": "bar",
+     "ref": "I8"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2048,
+     "by": "bar",
+     "ref": "I14"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 296,
+     "by": "bar",
+     "ref": "I10"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 1048,
+     "by": "bar",
+     "ref": "I8"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2048,
+     "by": "bar",
+     "ref": "I14"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "arms_lane": [
+    "R4|lane|I1",
+    "R4|lane|I12",
+    "R4|lane|I16",
+    "R4|lane|I3",
+    "R4|lane|I4",
+    "R4|lane|I6",
+    "R4|lane|I8",
+    "R4|lane|I9"
+   ]
+  },
+  {
+   "id": "R5",
+   "order": 5,
+   "kind": "dept",
+   "terminus": "dept-e",
+   "empty": false,
+   "station_count": 6,
+   "express_count": 1,
+   "model_mix_line": "opus 6",
+   "stations": [
+    {
+     "id": "dept-e.agent-35",
+     "identity": "agent-35",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": true,
+     "provenance": "agents/dept-e/agent-35.md:name",
+     "description": "Synthetic fixture agent agent-35.",
+     "skills": [],
+     "tools": "read, subagent",
+     "list_only": true,
+     "tick": {
+      "x": 424,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": null,
+     "arms_station": []
+    },
+    {
+     "id": "dept-e.agent-36",
+     "identity": "agent-36",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-e/agent-36.md:name",
+     "description": "Synthetic fixture agent agent-36.",
+     "skills": [
+      "skill-syn-04",
+      "skill-syn-08",
+      "skill-syn-17",
+      "skill-syn-01",
+      "skill-syn-13"
+     ],
+     "tools": "read, grep",
+     "list_only": true,
+     "tick": {
+      "x": 624,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": null,
+     "arms_station": [
+      "R5|dept-e.agent-36|I1",
+      "R5|dept-e.agent-36|I14",
+      "R5|dept-e.agent-36|I6",
+      "R5|dept-e.agent-36|I7",
+      "R5|dept-e.agent-36|I8"
+     ]
+    },
+    {
+     "id": "dept-e.agent-37",
+     "identity": "agent-37",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-e/agent-37.md:name",
+     "description": "Synthetic fixture agent agent-37.",
+     "skills": [
+      "skill-syn-04",
+      "skill-syn-17",
+      "skill-syn-18"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": {
+      "side": "below",
+      "x": 864,
+      "y": 568,
+      "w": 128,
+      "h": 32,
+      "text": "agent-37"
+     },
+     "arms_station": [
+      "R5|dept-e.agent-37|I1",
+      "R5|dept-e.agent-37|I11",
+      "R5|dept-e.agent-37|I7"
+     ]
+    },
+    {
+     "id": "dept-e.agent-38",
+     "identity": "agent-38",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-e/agent-38.md:name",
+     "description": "Synthetic fixture agent agent-38.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": {
+      "side": "below",
+      "x": 1032,
+      "y": 568,
+      "w": 128,
+      "h": 32,
+      "text": "agent-38"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-e.agent-39",
+     "identity": "agent-39",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-e/agent-39.md:name",
+     "description": "Synthetic fixture agent agent-39.",
+     "skills": [
+      "skill-syn-01",
+      "skill-syn-13"
+     ],
+     "tools": "read, grep, syn-tool-10, syn-tool-05",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": {
+      "side": "below",
+      "x": 1264,
+      "y": 568,
+      "w": 128,
+      "h": 32,
+      "text": "agent-39"
+     },
+     "arms_station": [
+      "R5|dept-e.agent-39|I14",
+      "R5|dept-e.agent-39|I8"
+     ]
+    },
+    {
+     "id": "dept-e.agent-40",
+     "identity": "agent-40",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/dept-e/agent-40.md:name",
+     "description": "Synthetic fixture agent agent-40.",
+     "skills": [
+      "skill-syn-04",
+      "skill-syn-07",
+      "skill-syn-11"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": {
+      "side": "below",
+      "x": 1464,
+      "y": 568,
+      "w": 128,
+      "h": 32,
+      "text": "agent-40"
+     },
+     "arms_station": [
+      "R5|dept-e.agent-40|I1",
+      "R5|dept-e.agent-40|I10",
+      "R5|dept-e.agent-40|I3"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 560,
+    "x0": 224,
+    "x1": 2624
+   },
+   "header": {
+    "x": 24,
+    "y": 536,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 296,
+     "by": "bar",
+     "ref": "I10"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 600,
+     "by": "arm",
+     "ref": "R8|syn-builtin-02|I1"
+    },
+    {
+     "x": 608,
+     "by": "arm",
+     "ref": "R5|dept-e.agent-36|I1"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I3"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 296,
+     "by": "bar",
+     "ref": "I10"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I3"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "arms_lane": [
+    "R5|lane|I1",
+    "R5|lane|I10",
+    "R5|lane|I11",
+    "R5|lane|I14",
+    "R5|lane|I3",
+    "R5|lane|I6",
+    "R5|lane|I7",
+    "R5|lane|I8"
+   ]
+  },
+  {
+   "id": "R6",
+   "order": 6,
+   "kind": "dept",
+   "terminus": "dept-f",
+   "empty": false,
+   "station_count": 11,
+   "express_count": 0,
+   "model_mix_line": "haiku 11",
+   "stations": [
+    {
+     "id": "dept-f.agent-41",
+     "identity": "agent-41",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-41.md:name",
+     "description": "Synthetic fixture agent agent-41.",
+     "skills": [],
+     "tools": "read, grep, syn-tool-05",
+     "list_only": true,
+     "tick": {
+      "x": 424,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": null,
+     "arms_station": []
+    },
+    {
+     "id": "dept-f.agent-42",
+     "identity": "agent-42",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-42.md:name",
+     "description": "Synthetic fixture agent agent-42.",
+     "skills": [
+      "skill-syn-18"
+     ],
+     "tools": "read, grep",
+     "list_only": true,
+     "tick": {
+      "x": 624,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": null,
+     "arms_station": [
+      "R6|dept-f.agent-42|I11"
+     ]
+    },
+    {
+     "id": "dept-f.agent-43",
+     "identity": "agent-43",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-43.md:name",
+     "description": "Synthetic fixture agent agent-43.",
+     "skills": [],
+     "tools": "read, grep, syn-tool-05",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "below",
+      "x": 864,
+      "y": 696,
+      "w": 128,
+      "h": 32,
+      "text": "agent-43"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-f.agent-44",
+     "identity": "agent-44",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-44.md:name",
+     "description": "Synthetic fixture agent agent-44.",
+     "skills": [
+      "skill-syn-06"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "above",
+      "x": 1032,
+      "y": 648,
+      "w": 128,
+      "h": 32,
+      "text": "agent-44"
+     },
+     "arms_station": [
+      "R6|dept-f.agent-44|I2"
+     ]
+    },
+    {
+     "id": "dept-f.agent-45",
+     "identity": "agent-45",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-45.md:name",
+     "description": "Synthetic fixture agent agent-45.",
+     "skills": [
+      "skill-syn-08"
+     ],
+     "tools": "read, grep, syn-tool-05",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "above",
+      "x": 1264,
+      "y": 648,
+      "w": 128,
+      "h": 32,
+      "text": "agent-45"
+     },
+     "arms_station": [
+      "R6|dept-f.agent-45|I6"
+     ]
+    },
+    {
+     "id": "dept-f.agent-46",
+     "identity": "agent-46",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-46.md:name",
+     "description": "Synthetic fixture agent agent-46.",
+     "skills": [
+      "skill-syn-06"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "above",
+      "x": 1464,
+      "y": 648,
+      "w": 128,
+      "h": 32,
+      "text": "agent-46"
+     },
+     "arms_station": [
+      "R6|dept-f.agent-46|I2"
+     ]
+    },
+    {
+     "id": "dept-f.agent-47",
+     "identity": "agent-47",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-47.md:name",
+     "description": "Synthetic fixture agent agent-47.",
+     "skills": [
+      "skill-syn-06",
+      "skill-syn-19"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "above",
+      "x": 1664,
+      "y": 648,
+      "w": 128,
+      "h": 32,
+      "text": "agent-47"
+     },
+     "arms_station": [
+      "R6|dept-f.agent-47|I12",
+      "R6|dept-f.agent-47|I2"
+     ]
+    },
+    {
+     "id": "dept-f.agent-48",
+     "identity": "agent-48",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-48.md:name",
+     "description": "Synthetic fixture agent agent-48.",
+     "skills": [
+      "skill-syn-03"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1824,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "above",
+      "x": 1864,
+      "y": 648,
+      "w": 128,
+      "h": 32,
+      "text": "agent-48"
+     },
+     "arms_station": [
+      "R6|dept-f.agent-48|I9"
+     ]
+    },
+    {
+     "id": "dept-f.agent-49",
+     "identity": "agent-49",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-49.md:name",
+     "description": "Synthetic fixture agent agent-49.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 2024,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "below",
+      "x": 2032,
+      "y": 696,
+      "w": 128,
+      "h": 32,
+      "text": "agent-49"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-f.agent-50",
+     "identity": "agent-50",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-50.md:name",
+     "description": "Synthetic fixture agent agent-50.",
+     "skills": [],
+     "tools": "read, grep, syn-tool-10",
+     "list_only": false,
+     "tick": {
+      "x": 2224,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "below",
+      "x": 2264,
+      "y": 696,
+      "w": 128,
+      "h": 32,
+      "text": "agent-50"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "dept-f.agent-51",
+     "identity": "agent-51",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/dept-f/agent-51.md:name",
+     "description": "Synthetic fixture agent agent-51.",
+     "skills": [
+      "skill-syn-06"
+     ],
+     "tools": "read, grep, syn-tool-05",
+     "list_only": false,
+     "tick": {
+      "x": 2424,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "above",
+      "x": 2288,
+      "y": 648,
+      "w": 128,
+      "h": 32,
+      "text": "agent-51"
+     },
+     "arms_station": [
+      "R6|dept-f.agent-51|I2"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 688,
+    "x0": 224,
+    "x1": 2624
+   },
+   "header": {
+    "x": 24,
+    "y": 664,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 296,
+     "by": "bar",
+     "ref": "I10"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 600,
+     "by": "arm",
+     "ref": "R8|syn-builtin-02|I1"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I3"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 296,
+     "by": "bar",
+     "ref": "I10"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I3"
+    },
+    {
+     "x": 1248,
+     "by": "bar",
+     "ref": "I15"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1648,
+     "by": "bar",
+     "ref": "I5"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "arms_lane": [
+    "R6|lane|I11",
+    "R6|lane|I12",
+    "R6|lane|I2",
+    "R6|lane|I6",
+    "R6|lane|I9"
+   ]
+  },
+  {
+   "id": "R7",
+   "order": 7,
+   "kind": "dept",
+   "terminus": "dept-g",
+   "empty": false,
+   "station_count": 5,
+   "express_count": 1,
+   "model_mix_line": "glm-3-flash 5",
+   "stations": [
+    {
+     "id": "dept-g.agent-52",
+     "identity": "agent-52",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": true,
+     "provenance": "agents/dept-g/agent-52.md:name",
+     "description": "Synthetic fixture agent agent-52.",
+     "skills": [
+      "skill-syn-07"
+     ],
+     "tools": "read, subagent",
+     "list_only": true,
+     "tick": {
+      "x": 424,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": null,
+     "arms_station": [
+      "R7|dept-g.agent-52|I3"
+     ]
+    },
+    {
+     "id": "dept-g.agent-53",
+     "identity": "agent-53",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-g/agent-53.md:name",
+     "description": "Synthetic fixture agent agent-53.",
+     "skills": [
+      "skill-syn-02",
+      "skill-syn-16"
+     ],
+     "tools": "read, grep",
+     "list_only": true,
+     "tick": {
+      "x": 624,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": null,
+     "arms_station": [
+      "R7|dept-g.agent-53|I16",
+      "R7|dept-g.agent-53|I5"
+     ]
+    },
+    {
+     "id": "dept-g.agent-54",
+     "identity": "agent-54",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-g/agent-54.md:name",
+     "description": "Synthetic fixture agent agent-54.",
+     "skills": [
+      "skill-syn-07",
+      "skill-syn-14"
+     ],
+     "tools": "read, grep, syn-tool-15",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "below",
+      "x": 864,
+      "y": 824,
+      "w": 128,
+      "h": 32,
+      "text": "agent-54"
+     },
+     "arms_station": [
+      "R7|dept-g.agent-54|I15",
+      "R7|dept-g.agent-54|I3"
+     ]
+    },
+    {
+     "id": "dept-g.agent-55",
+     "identity": "agent-55",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-g/agent-55.md:name",
+     "description": "Synthetic fixture agent agent-55.",
+     "skills": [
+      "skill-syn-14"
+     ],
+     "tools": "read, grep, syn-tool-15",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "below",
+      "x": 1032,
+      "y": 824,
+      "w": 128,
+      "h": 32,
+      "text": "agent-55"
+     },
+     "arms_station": [
+      "R7|dept-g.agent-55|I15"
+     ]
+    },
+    {
+     "id": "dept-g.agent-56",
+     "identity": "agent-56",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/dept-g/agent-56.md:name",
+     "description": "Synthetic fixture agent agent-56.",
+     "skills": [
+      "skill-syn-06",
+      "skill-syn-02"
+     ],
+     "tools": "read, grep, syn-tool-10",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "below",
+      "x": 1264,
+      "y": 824,
+      "w": 128,
+      "h": 32,
+      "text": "agent-56"
+     },
+     "arms_station": [
+      "R7|dept-g.agent-56|I2",
+      "R7|dept-g.agent-56|I5"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 816,
+    "x0": 224,
+    "x1": 2624
+   },
+   "header": {
+    "x": 24,
+    "y": 792,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 296,
+     "by": "bar",
+     "ref": "I10"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 600,
+     "by": "arm",
+     "ref": "R8|syn-builtin-02|I1"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I3"
+    },
+    {
+     "x": 1424,
+     "by": "arm",
+     "ref": "R8|syn-builtin-06|I11"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2224,
+     "by": "arm",
+     "ref": "R8|syn-builtin-10|I10"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2416,
+     "by": "arm",
+     "ref": "R6|dept-f.agent-51|I2"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 248,
+     "by": "bar",
+     "ref": "I11"
+    },
+    {
+     "x": 296,
+     "by": "bar",
+     "ref": "I10"
+    },
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I16"
+    },
+    {
+     "x": 496,
+     "by": "bar",
+     "ref": "I9"
+    },
+    {
+     "x": 696,
+     "by": "bar",
+     "ref": "I2"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I3"
+    },
+    {
+     "x": 1448,
+     "by": "bar",
+     "ref": "I12"
+    },
+    {
+     "x": 1848,
+     "by": "bar",
+     "ref": "I6"
+    },
+    {
+     "x": 2248,
+     "by": "bar",
+     "ref": "I7"
+    },
+    {
+     "x": 2448,
+     "by": "bar",
+     "ref": "I1"
+    }
+   ],
+   "arms_lane": [
+    "R7|lane|I15",
+    "R7|lane|I16",
+    "R7|lane|I2",
+    "R7|lane|I3",
+    "R7|lane|I5"
+   ]
+  },
+  {
+   "id": "R8",
+   "order": 8,
+   "kind": "builtin",
+   "terminus": "builtin",
+   "empty": false,
+   "station_count": 10,
+   "express_count": 0,
+   "model_mix_line": "glm-3-flash 3 · haiku 3 · gpt-6-mini 2 · opus 2",
+   "stations": [
+    {
+     "id": "syn-builtin-01",
+     "identity": "syn-builtin-01",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-01.md:name",
+     "description": "Synthetic builtin syn-builtin-01.",
+     "skills": [],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-01"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "syn-builtin-02",
+     "identity": "syn-builtin-02",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-02.md:name",
+     "description": "Synthetic builtin syn-builtin-02.",
+     "skills": [
+      "skill-syn-04"
+     ],
+     "tools": "read, grep, syn-tool-05",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 632,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-02"
+     },
+     "arms_station": [
+      "R8|syn-builtin-02|I1"
+     ]
+    },
+    {
+     "id": "syn-builtin-03",
+     "identity": "syn-builtin-03",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-03.md:name",
+     "description": "Synthetic builtin syn-builtin-03.",
+     "skills": [
+      "skill-syn-07",
+      "skill-syn-11"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 832,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-03"
+     },
+     "arms_station": [
+      "R8|syn-builtin-03|I10",
+      "R8|syn-builtin-03|I3"
+     ]
+    },
+    {
+     "id": "syn-builtin-04",
+     "identity": "syn-builtin-04",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-04.md:name",
+     "description": "Synthetic builtin syn-builtin-04.",
+     "skills": [
+      "skill-syn-07",
+      "skill-syn-19",
+      "skill-syn-16"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 1032,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-04"
+     },
+     "arms_station": [
+      "R8|syn-builtin-04|I12",
+      "R8|syn-builtin-04|I16",
+      "R8|syn-builtin-04|I3"
+     ]
+    },
+    {
+     "id": "syn-builtin-05",
+     "identity": "syn-builtin-05",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-05.md:name",
+     "description": "Synthetic builtin syn-builtin-05.",
+     "skills": [
+      "skill-syn-03",
+      "skill-syn-11"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 1232,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-05"
+     },
+     "arms_station": [
+      "R8|syn-builtin-05|I10",
+      "R8|syn-builtin-05|I9"
+     ]
+    },
+    {
+     "id": "syn-builtin-06",
+     "identity": "syn-builtin-06",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-06.md:name",
+     "description": "Synthetic builtin syn-builtin-06.",
+     "skills": [
+      "skill-syn-06",
+      "skill-syn-18"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 1432,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-06"
+     },
+     "arms_station": [
+      "R8|syn-builtin-06|I11",
+      "R8|syn-builtin-06|I2"
+     ]
+    },
+    {
+     "id": "syn-builtin-07",
+     "identity": "syn-builtin-07",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-07.md:name",
+     "description": "Synthetic builtin syn-builtin-07.",
+     "skills": [
+      "skill-syn-06",
+      "skill-syn-07",
+      "skill-syn-17"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 1632,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-07"
+     },
+     "arms_station": [
+      "R8|syn-builtin-07|I2",
+      "R8|syn-builtin-07|I3",
+      "R8|syn-builtin-07|I7"
+     ]
+    },
+    {
+     "id": "syn-builtin-08",
+     "identity": "syn-builtin-08",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-08.md:name",
+     "description": "Synthetic builtin syn-builtin-08.",
+     "skills": [
+      "skill-syn-04"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 1824,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 1832,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-08"
+     },
+     "arms_station": [
+      "R8|syn-builtin-08|I1"
+     ]
+    },
+    {
+     "id": "syn-builtin-09",
+     "identity": "syn-builtin-09",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-09.md:name",
+     "description": "Synthetic builtin syn-builtin-09.",
+     "skills": [],
+     "tools": "read, grep, syn-tool-05",
+     "list_only": false,
+     "tick": {
+      "x": 2024,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 2032,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-09"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "syn-builtin-10",
+     "identity": "syn-builtin-10",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/syn-builtin-10.md:name",
+     "description": "Synthetic builtin syn-builtin-10.",
+     "skills": [
+      "skill-syn-08",
+      "skill-syn-11"
+     ],
+     "tools": "read, grep",
+     "list_only": false,
+     "tick": {
+      "x": 2224,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 2232,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "syn-builtin-10"
+     },
+     "arms_station": [
+      "R8|syn-builtin-10|I10",
+      "R8|syn-builtin-10|I6"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 944,
+    "x0": 224,
+    "x1": 2624
+   },
+   "header": {
+    "x": 24,
+    "y": 920,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 768,
+     "by": "arm",
+     "ref": "R6|dept-f.agent-51|I2"
+    },
+    {
+     "x": 2416,
+     "by": "arm",
+     "ref": "R6|dept-f.agent-51|I2"
+    }
+   ],
+   "hops_lane": [],
+   "arms_lane": [
+    "R8|lane|I1",
+    "R8|lane|I10",
+    "R8|lane|I11",
+    "R8|lane|I12",
+    "R8|lane|I16",
+    "R8|lane|I2",
+    "R8|lane|I3",
+    "R8|lane|I6",
+    "R8|lane|I7",
+    "R8|lane|I9"
+   ]
+  }
+ ],
+ "bars": [
+  {
+   "id": "I1",
+   "agent_count": 9,
+   "dept_count": 4,
+   "kind": "skill",
+   "name": "skill-syn-04",
+   "provenance": "skills/skill-syn-04/SKILL.md",
+   "segment": {
+    "x1": 2448,
+    "y1": 48,
+    "x2": 2448,
+    "y2": 944
+   },
+   "label": {
+    "x": 2456,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I1 · 9"
+   },
+   "arms": [
+    "R1|dept-a.agent-05|I1",
+    "R1|dept-a.agent-06|I1",
+    "R1|dept-a.agent-08|I1",
+    "R1|lane|I1",
+    "R4|dept-d.agent-33|I1",
+    "R4|lane|I1",
+    "R5|dept-e.agent-36|I1",
+    "R5|dept-e.agent-37|I1",
+    "R5|dept-e.agent-40|I1",
+    "R5|lane|I1",
+    "R8|lane|I1",
+    "R8|syn-builtin-02|I1",
+    "R8|syn-builtin-08|I1"
+   ]
+  },
+  {
+   "id": "I2",
+   "agent_count": 9,
+   "dept_count": 4,
+   "kind": "skill",
+   "name": "skill-syn-06",
+   "provenance": "skills/skill-syn-06/SKILL.md",
+   "segment": {
+    "x1": 696,
+    "y1": 48,
+    "x2": 696,
+    "y2": 944
+   },
+   "label": {
+    "x": 704,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I2 · 9"
+   },
+   "arms": [
+    "R1|dept-a.agent-04|I2",
+    "R1|dept-a.agent-08|I2",
+    "R1|lane|I2",
+    "R6|dept-f.agent-44|I2",
+    "R6|dept-f.agent-46|I2",
+    "R6|dept-f.agent-47|I2",
+    "R6|dept-f.agent-51|I2",
+    "R6|lane|I2",
+    "R7|dept-g.agent-56|I2",
+    "R7|lane|I2",
+    "R8|lane|I2",
+    "R8|syn-builtin-06|I2",
+    "R8|syn-builtin-07|I2"
+   ]
+  },
+  {
+   "id": "I3",
+   "agent_count": 8,
+   "dept_count": 4,
+   "kind": "skill",
+   "name": "skill-syn-07",
+   "provenance": "skills/skill-syn-07/SKILL.md",
+   "segment": {
+    "x1": 848,
+    "y1": 432,
+    "x2": 848,
+    "y2": 944
+   },
+   "label": {
+    "x": 816,
+    "y": 472,
+    "w": 24,
+    "h": 16,
+    "text": "I3 · 8"
+   },
+   "arms": [
+    "R4|dept-d.agent-30|I3",
+    "R4|dept-d.agent-33|I3",
+    "R4|lane|I3",
+    "R5|dept-e.agent-40|I3",
+    "R5|lane|I3",
+    "R7|dept-g.agent-52|I3",
+    "R7|dept-g.agent-54|I3",
+    "R7|lane|I3",
+    "R8|lane|I3",
+    "R8|syn-builtin-03|I3",
+    "R8|syn-builtin-04|I3",
+    "R8|syn-builtin-07|I3"
+   ]
+  },
+  {
+   "id": "I4",
+   "agent_count": 8,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "skill-syn-09",
+   "provenance": "skills/skill-syn-09/SKILL.md",
+   "segment": {
+    "x1": 648,
+    "y1": 176,
+    "x2": 648,
+    "y2": 432
+   },
+   "label": {
+    "x": 656,
+    "y": 216,
+    "w": 24,
+    "h": 16,
+    "text": "I4 · 8"
+   },
+   "arms": [
+    "R2|dept-b.agent-11|I4",
+    "R2|dept-b.agent-12|I4",
+    "R2|dept-b.agent-15|I4",
+    "R2|lane|I4",
+    "R4|dept-d.agent-28|I4",
+    "R4|dept-d.agent-29|I4",
+    "R4|dept-d.agent-30|I4",
+    "R4|dept-d.agent-31|I4",
+    "R4|dept-d.agent-33|I4",
+    "R4|lane|I4"
+   ]
+  },
+  {
+   "id": "I5",
+   "agent_count": 6,
+   "dept_count": 3,
+   "kind": "skill",
+   "name": "skill-syn-02",
+   "provenance": "skills/skill-syn-02/SKILL.md",
+   "segment": {
+    "x1": 1648,
+    "y1": 48,
+    "x2": 1648,
+    "y2": 816
+   },
+   "label": {
+    "x": 1656,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I5 · 6"
+   },
+   "arms": [
+    "R1|dept-a.agent-06|I5",
+    "R1|dept-a.agent-07|I5",
+    "R1|lane|I5",
+    "R2|dept-b.agent-11|I5",
+    "R2|dept-b.agent-15|I5",
+    "R2|lane|I5",
+    "R7|dept-g.agent-53|I5",
+    "R7|dept-g.agent-56|I5",
+    "R7|lane|I5"
+   ]
+  },
+  {
+   "id": "I6",
+   "agent_count": 6,
+   "dept_count": 5,
+   "kind": "skill",
+   "name": "skill-syn-08",
+   "provenance": "skills/skill-syn-08/SKILL.md",
+   "segment": {
+    "x1": 1848,
+    "y1": 48,
+    "x2": 1848,
+    "y2": 944
+   },
+   "label": {
+    "x": 1856,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I6 · 6"
+   },
+   "arms": [
+    "R1|dept-a.agent-02|I6",
+    "R1|dept-a.agent-05|I6",
+    "R1|lane|I6",
+    "R4|dept-d.agent-32|I6",
+    "R4|lane|I6",
+    "R5|dept-e.agent-36|I6",
+    "R5|lane|I6",
+    "R6|dept-f.agent-45|I6",
+    "R6|lane|I6",
+    "R8|lane|I6",
+    "R8|syn-builtin-10|I6"
+   ]
+  },
+  {
+   "id": "I7",
+   "agent_count": 6,
+   "dept_count": 4,
+   "kind": "skill",
+   "name": "skill-syn-17",
+   "provenance": "skills/skill-syn-17/SKILL.md",
+   "segment": {
+    "x1": 2248,
+    "y1": 48,
+    "x2": 2248,
+    "y2": 944
+   },
+   "label": {
+    "x": 2256,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I7 · 6"
+   },
+   "arms": [
+    "R1|dept-a.agent-09|I7",
+    "R1|lane|I7",
+    "R2|dept-b.agent-12|I7",
+    "R2|dept-b.agent-15|I7",
+    "R2|lane|I7",
+    "R5|dept-e.agent-36|I7",
+    "R5|dept-e.agent-37|I7",
+    "R5|lane|I7",
+    "R8|lane|I7",
+    "R8|syn-builtin-07|I7"
+   ]
+  },
+  {
+   "id": "I8",
+   "agent_count": 5,
+   "dept_count": 4,
+   "kind": "skill",
+   "name": "skill-syn-01",
+   "provenance": "skills/skill-syn-01/SKILL.md",
+   "segment": {
+    "x1": 1048,
+    "y1": 176,
+    "x2": 1048,
+    "y2": 560
+   },
+   "label": {
+    "x": 1016,
+    "y": 216,
+    "w": 24,
+    "h": 16,
+    "text": "I8 · 5"
+   },
+   "arms": [
+    "R2|dept-b.agent-13|I8",
+    "R2|lane|I8",
+    "R3|dept-c.agent-24|I8",
+    "R3|lane|I8",
+    "R4|dept-d.agent-30|I8",
+    "R4|lane|I8",
+    "R5|dept-e.agent-36|I8",
+    "R5|dept-e.agent-39|I8",
+    "R5|lane|I8"
+   ]
+  },
+  {
+   "id": "I9",
+   "agent_count": 5,
+   "dept_count": 5,
+   "kind": "skill",
+   "name": "skill-syn-03",
+   "provenance": "skills/skill-syn-03/SKILL.md",
+   "segment": {
+    "x1": 496,
+    "y1": 48,
+    "x2": 496,
+    "y2": 944
+   },
+   "label": {
+    "x": 504,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I9 · 5"
+   },
+   "arms": [
+    "R1|dept-a.agent-06|I9",
+    "R1|lane|I9",
+    "R2|dept-b.agent-17|I9",
+    "R2|lane|I9",
+    "R4|dept-d.agent-30|I9",
+    "R4|lane|I9",
+    "R6|dept-f.agent-48|I9",
+    "R6|lane|I9",
+    "R8|lane|I9",
+    "R8|syn-builtin-05|I9"
+   ]
+  },
+  {
+   "id": "I10",
+   "agent_count": 5,
+   "dept_count": 3,
+   "kind": "skill",
+   "name": "skill-syn-11",
+   "provenance": "skills/skill-syn-11/SKILL.md",
+   "segment": {
+    "x1": 296,
+    "y1": 304,
+    "x2": 296,
+    "y2": 944
+   },
+   "label": {
+    "x": 304,
+    "y": 344,
+    "w": 32,
+    "h": 16,
+    "text": "I10 · 5"
+   },
+   "arms": [
+    "R3|dept-c.agent-19|I10",
+    "R3|lane|I10",
+    "R5|dept-e.agent-40|I10",
+    "R5|lane|I10",
+    "R8|lane|I10",
+    "R8|syn-builtin-03|I10",
+    "R8|syn-builtin-05|I10",
+    "R8|syn-builtin-10|I10"
+   ]
+  },
+  {
+   "id": "I11",
+   "agent_count": 5,
+   "dept_count": 5,
+   "kind": "skill",
+   "name": "skill-syn-18",
+   "provenance": "skills/skill-syn-18/SKILL.md",
+   "segment": {
+    "x1": 248,
+    "y1": 176,
+    "x2": 248,
+    "y2": 944
+   },
+   "label": {
+    "x": 208,
+    "y": 216,
+    "w": 32,
+    "h": 16,
+    "text": "I11 · 5"
+   },
+   "arms": [
+    "R2|dept-b.agent-10|I11",
+    "R2|lane|I11",
+    "R3|dept-c.agent-21|I11",
+    "R3|lane|I11",
+    "R5|dept-e.agent-37|I11",
+    "R5|lane|I11",
+    "R6|dept-f.agent-42|I11",
+    "R6|lane|I11",
+    "R8|lane|I11",
+    "R8|syn-builtin-06|I11"
+   ]
+  },
+  {
+   "id": "I12",
+   "agent_count": 5,
+   "dept_count": 4,
+   "kind": "skill",
+   "name": "skill-syn-19",
+   "provenance": "skills/skill-syn-19/SKILL.md",
+   "segment": {
+    "x1": 1448,
+    "y1": 176,
+    "x2": 1448,
+    "y2": 944
+   },
+   "label": {
+    "x": 1408,
+    "y": 216,
+    "w": 32,
+    "h": 16,
+    "text": "I12 · 5"
+   },
+   "arms": [
+    "R2|dept-b.agent-12|I12",
+    "R2|dept-b.agent-16|I12",
+    "R2|lane|I12",
+    "R4|dept-d.agent-29|I12",
+    "R4|lane|I12",
+    "R6|dept-f.agent-47|I12",
+    "R6|lane|I12",
+    "R8|lane|I12",
+    "R8|syn-builtin-04|I12"
+   ]
+  },
+  {
+   "id": "I13",
+   "agent_count": 4,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "skill-syn-12",
+   "provenance": "skills/skill-syn-12/SKILL.md",
+   "segment": {
+    "x1": 296,
+    "y1": 48,
+    "x2": 296,
+    "y2": 176
+   },
+   "label": {
+    "x": 304,
+    "y": 88,
+    "w": 32,
+    "h": 16,
+    "text": "I13 · 4"
+   },
+   "arms": [
+    "R1|dept-a.agent-04|I13",
+    "R1|dept-a.agent-05|I13",
+    "R1|dept-a.agent-09|I13",
+    "R1|lane|I13",
+    "R2|dept-b.agent-13|I13",
+    "R2|lane|I13"
+   ]
+  },
+  {
+   "id": "I14",
+   "agent_count": 4,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "skill-syn-13",
+   "provenance": "skills/skill-syn-13/SKILL.md",
+   "segment": {
+    "x1": 2048,
+    "y1": 48,
+    "x2": 2048,
+    "y2": 560
+   },
+   "label": {
+    "x": 2056,
+    "y": 88,
+    "w": 32,
+    "h": 16,
+    "text": "I14 · 4"
+   },
+   "arms": [
+    "R1|dept-a.agent-04|I14",
+    "R1|dept-a.agent-09|I14",
+    "R1|lane|I14",
+    "R5|dept-e.agent-36|I14",
+    "R5|dept-e.agent-39|I14",
+    "R5|lane|I14"
+   ]
+  },
+  {
+   "id": "I15",
+   "agent_count": 4,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "skill-syn-14",
+   "provenance": "skills/skill-syn-14/SKILL.md",
+   "segment": {
+    "x1": 1248,
+    "y1": 48,
+    "x2": 1248,
+    "y2": 816
+   },
+   "label": {
+    "x": 1256,
+    "y": 88,
+    "w": 32,
+    "h": 16,
+    "text": "I15 · 4"
+   },
+   "arms": [
+    "R1|dept-a.agent-02|I15",
+    "R1|dept-a.agent-08|I15",
+    "R1|lane|I15",
+    "R7|dept-g.agent-54|I15",
+    "R7|dept-g.agent-55|I15",
+    "R7|lane|I15"
+   ]
+  },
+  {
+   "id": "I16",
+   "agent_count": 4,
+   "dept_count": 4,
+   "kind": "skill",
+   "name": "skill-syn-16",
+   "provenance": "skills/skill-syn-16/SKILL.md",
+   "segment": {
+    "x1": 448,
+    "y1": 176,
+    "x2": 448,
+    "y2": 944
+   },
+   "label": {
+    "x": 456,
+    "y": 216,
+    "w": 32,
+    "h": 16,
+    "text": "I16 · 4"
+   },
+   "arms": [
+    "R2|dept-b.agent-14|I16",
+    "R2|lane|I16",
+    "R4|dept-d.agent-29|I16",
+    "R4|lane|I16",
+    "R7|dept-g.agent-53|I16",
+    "R7|lane|I16",
+    "R8|lane|I16",
+    "R8|syn-builtin-04|I16"
+   ]
+  }
+ ],
+ "arms": [
+  {
+   "id": "R1|dept-a.agent-02|I15",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-02"
+   },
+   "to": "I15",
+   "path": [
+    [
+     632,
+     56
+    ],
+    [
+     632,
+     120
+    ],
+    [
+     1248,
+     120
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 120,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-02|I6",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-02"
+   },
+   "to": "I6",
+   "path": [
+    [
+     616,
+     56
+    ],
+    [
+     616,
+     280
+    ],
+    [
+     1848,
+     280
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 616,
+     "y": 176,
+     "with": "R2",
+     "kind": "lane"
+    },
+    {
+     "x": 648,
+     "y": 280,
+     "with": "I4",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 280,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 280,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 280,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 280,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 280,
+     "with": "I5",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-04|I13",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-04"
+   },
+   "to": "I13",
+   "path": [
+    [
+     1024,
+     56
+    ],
+    [
+     1024,
+     128
+    ],
+    [
+     296,
+     128
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1024,
+     "y": 120,
+     "with": "R1|dept-a.agent-02|I15",
+     "kind": "arm"
+    },
+    {
+     "x": 696,
+     "y": 128,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 128,
+     "with": "R1|dept-a.agent-02|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 128,
+     "with": "I9",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-04|I14",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-04"
+   },
+   "to": "I14",
+   "path": [
+    [
+     1032,
+     56
+    ],
+    [
+     1032,
+     64
+    ],
+    [
+     1624,
+     64
+    ],
+    [
+     1624,
+     136
+    ],
+    [
+     2048,
+     136
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1248,
+     "y": 64,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 136,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 136,
+     "with": "I6",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-04|I2",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-04"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1016,
+     56
+    ],
+    [
+     1016,
+     112
+    ],
+    [
+     696,
+     112
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|dept-a.agent-05|I1",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-05"
+   },
+   "to": "I1",
+   "path": [
+    [
+     1224,
+     56
+    ],
+    [
+     1224,
+     160
+    ],
+    [
+     1456,
+     160
+    ],
+    [
+     1456,
+     232
+    ],
+    [
+     2448,
+     232
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1224,
+     "y": 64,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1224,
+     "y": 120,
+     "with": "R1|dept-a.agent-02|I15",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 160,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1456,
+     "y": 176,
+     "with": "R2",
+     "kind": "lane"
+    },
+    {
+     "x": 1648,
+     "y": 232,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 232,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2048,
+     "y": 232,
+     "with": "I14",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 232,
+     "with": "I7",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-05|I13",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-05"
+   },
+   "to": "I13",
+   "path": [
+    [
+     1216,
+     56
+    ],
+    [
+     1216,
+     128
+    ],
+    [
+     1032,
+     128
+    ],
+    [
+     1032,
+     136
+    ],
+    [
+     296,
+     136
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1216,
+     "y": 64,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1216,
+     "y": 120,
+     "with": "R1|dept-a.agent-02|I15",
+     "kind": "arm"
+    },
+    {
+     "x": 696,
+     "y": 136,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 136,
+     "with": "R1|dept-a.agent-02|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 136,
+     "with": "I9",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-05|I6",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-05"
+   },
+   "to": "I6",
+   "path": [
+    [
+     1232,
+     56
+    ],
+    [
+     1232,
+     112
+    ],
+    [
+     1848,
+     112
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1232,
+     "y": 64,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 112,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1624,
+     "y": 112,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1648,
+     "y": 112,
+     "with": "I5",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-06|I1",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-06"
+   },
+   "to": "I1",
+   "path": [
+    [
+     1424,
+     56
+    ],
+    [
+     1424,
+     104
+    ],
+    [
+     1640,
+     104
+    ],
+    [
+     1640,
+     144
+    ],
+    [
+     2448,
+     144
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1424,
+     "y": 64,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1624,
+     "y": 104,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1640,
+     "y": 112,
+     "with": "R1|dept-a.agent-05|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1640,
+     "y": 136,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1648,
+     "y": 144,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 144,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2048,
+     "y": 144,
+     "with": "I14",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 144,
+     "with": "I7",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-06|I5",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-06"
+   },
+   "to": "I5",
+   "path": [
+    [
+     1432,
+     56
+    ],
+    [
+     1432,
+     72
+    ],
+    [
+     1648,
+     72
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1432,
+     "y": 64,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1624,
+     "y": 72,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-06|I9",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-06"
+   },
+   "to": "I9",
+   "path": [
+    [
+     1416,
+     56
+    ],
+    [
+     1416,
+     72
+    ],
+    [
+     1040,
+     72
+    ],
+    [
+     1040,
+     144
+    ],
+    [
+     496,
+     144
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1416,
+     "y": 64,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 72,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1232,
+     "y": 72,
+     "with": "R1|dept-a.agent-05|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1224,
+     "y": 72,
+     "with": "R1|dept-a.agent-05|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 1216,
+     "y": 72,
+     "with": "R1|dept-a.agent-05|I13",
+     "kind": "arm"
+    },
+    {
+     "x": 1040,
+     "y": 120,
+     "with": "R1|dept-a.agent-02|I15",
+     "kind": "arm"
+    },
+    {
+     "x": 1040,
+     "y": 128,
+     "with": "R1|dept-a.agent-05|I13",
+     "kind": "arm"
+    },
+    {
+     "x": 696,
+     "y": 144,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 144,
+     "with": "R1|dept-a.agent-02|I6",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-07|I5",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-07"
+   },
+   "to": "I5",
+   "path": [
+    [
+     1632,
+     56
+    ],
+    [
+     1632,
+     64
+    ],
+    [
+     1648,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|dept-a.agent-08|I1",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-08"
+   },
+   "to": "I1",
+   "path": [
+    [
+     1832,
+     56
+    ],
+    [
+     1832,
+     80
+    ],
+    [
+     2448,
+     80
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1848,
+     "y": 80,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2048,
+     "y": 80,
+     "with": "I14",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 80,
+     "with": "I7",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-08|I15",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-08"
+   },
+   "to": "I15",
+   "path": [
+    [
+     1816,
+     56
+    ],
+    [
+     1816,
+     80
+    ],
+    [
+     1248,
+     80
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1648,
+     "y": 80,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1624,
+     "y": 80,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1424,
+     "y": 80,
+     "with": "R1|dept-a.agent-06|I1",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-08|I2",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-08"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1824,
+     56
+    ],
+    [
+     1824,
+     160
+    ],
+    [
+     1656,
+     160
+    ],
+    [
+     1656,
+     272
+    ],
+    [
+     696,
+     272
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1824,
+     "y": 112,
+     "with": "R1|dept-a.agent-05|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1824,
+     "y": 136,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1824,
+     "y": 144,
+     "with": "R1|dept-a.agent-06|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 1656,
+     "y": 176,
+     "with": "R2",
+     "kind": "lane"
+    },
+    {
+     "x": 1656,
+     "y": 232,
+     "with": "R1|dept-a.agent-05|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 1648,
+     "y": 272,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 272,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 272,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 272,
+     "with": "I8",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-09|I13",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-09"
+   },
+   "to": "I13",
+   "path": [
+    [
+     2016,
+     56
+    ],
+    [
+     2016,
+     360
+    ],
+    [
+     432,
+     360
+    ],
+    [
+     432,
+     152
+    ],
+    [
+     296,
+     152
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 2016,
+     "y": 80,
+     "with": "R1|dept-a.agent-08|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 2016,
+     "y": 136,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 2016,
+     "y": 144,
+     "with": "R1|dept-a.agent-06|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 2016,
+     "y": 176,
+     "with": "R2",
+     "kind": "lane"
+    },
+    {
+     "x": 2016,
+     "y": 232,
+     "with": "R1|dept-a.agent-05|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 2016,
+     "y": 304,
+     "with": "R3",
+     "kind": "lane"
+    },
+    {
+     "x": 1848,
+     "y": 360,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 360,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 360,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 360,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 360,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 360,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 648,
+     "y": 360,
+     "with": "I4",
+     "kind": "bar"
+    },
+    {
+     "x": 496,
+     "y": 360,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 360,
+     "with": "I16",
+     "kind": "bar"
+    },
+    {
+     "x": 432,
+     "y": 304,
+     "with": "R3",
+     "kind": "lane"
+    },
+    {
+     "x": 432,
+     "y": 176,
+     "with": "R2",
+     "kind": "lane"
+    }
+   ]
+  },
+  {
+   "id": "R1|dept-a.agent-09|I14",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-09"
+   },
+   "to": "I14",
+   "path": [
+    [
+     2032,
+     56
+    ],
+    [
+     2032,
+     64
+    ],
+    [
+     2048,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|dept-a.agent-09|I7",
+   "from": {
+    "route": "R1",
+    "station": "dept-a.agent-09"
+   },
+   "to": "I7",
+   "path": [
+    [
+     2024,
+     56
+    ],
+    [
+     2024,
+     72
+    ],
+    [
+     2248,
+     72
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 2048,
+     "y": 72,
+     "with": "I14",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|lane|I1",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     2440,
+     56
+    ],
+    [
+     2440,
+     64
+    ],
+    [
+     2448,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I13",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I13",
+   "path": [
+    [
+     288,
+     56
+    ],
+    [
+     288,
+     64
+    ],
+    [
+     296,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I14",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I14",
+   "path": [
+    [
+     2040,
+     56
+    ],
+    [
+     2040,
+     64
+    ],
+    [
+     2048,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I15",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I15",
+   "path": [
+    [
+     1240,
+     56
+    ],
+    [
+     1240,
+     64
+    ],
+    [
+     1248,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I2",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I2",
+   "path": [
+    [
+     688,
+     56
+    ],
+    [
+     688,
+     64
+    ],
+    [
+     696,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I5",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I5",
+   "path": [
+    [
+     1640,
+     56
+    ],
+    [
+     1640,
+     64
+    ],
+    [
+     1648,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I6",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I6",
+   "path": [
+    [
+     1840,
+     56
+    ],
+    [
+     1840,
+     64
+    ],
+    [
+     1848,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I7",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I7",
+   "path": [
+    [
+     2240,
+     56
+    ],
+    [
+     2240,
+     64
+    ],
+    [
+     2248,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I9",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I9",
+   "path": [
+    [
+     488,
+     56
+    ],
+    [
+     488,
+     64
+    ],
+    [
+     496,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|dept-b.agent-10|I11",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-10"
+   },
+   "to": "I11",
+   "path": [
+    [
+     416,
+     184
+    ],
+    [
+     416,
+     224
+    ],
+    [
+     248,
+     224
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|dept-b.agent-11|I4",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-11"
+   },
+   "to": "I4",
+   "path": [
+    [
+     632,
+     184
+    ],
+    [
+     632,
+     192
+    ],
+    [
+     648,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|dept-b.agent-11|I5",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-11"
+   },
+   "to": "I5",
+   "path": [
+    [
+     632,
+     168
+    ],
+    [
+     632,
+     152
+    ],
+    [
+     1056,
+     152
+    ],
+    [
+     1056,
+     264
+    ],
+    [
+     1648,
+     264
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 152,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 1056,
+     "y": 176,
+     "with": "R2",
+     "kind": "lane"
+    },
+    {
+     "x": 1248,
+     "y": 264,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 264,
+     "with": "I12",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-12|I12",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-12"
+   },
+   "to": "I12",
+   "path": [
+    [
+     832,
+     184
+    ],
+    [
+     832,
+     240
+    ],
+    [
+     1448,
+     240
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1048,
+     "y": 240,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 1056,
+     "y": 240,
+     "with": "R2|dept-b.agent-11|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 240,
+     "with": "I15",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-12|I4",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-12"
+   },
+   "to": "I4",
+   "path": [
+    [
+     816,
+     184
+    ],
+    [
+     816,
+     200
+    ],
+    [
+     648,
+     200
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 200,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-12|I7",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-12"
+   },
+   "to": "I7",
+   "path": [
+    [
+     816,
+     168
+    ],
+    [
+     816,
+     0
+    ],
+    [
+     2240,
+     0
+    ],
+    [
+     2240,
+     56
+    ],
+    [
+     2248,
+     56
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 816,
+     "y": 152,
+     "with": "R2|dept-b.agent-11|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 816,
+     "y": 144,
+     "with": "R1|dept-a.agent-06|I9",
+     "kind": "arm"
+    },
+    {
+     "x": 816,
+     "y": 136,
+     "with": "R1|dept-a.agent-05|I13",
+     "kind": "arm"
+    },
+    {
+     "x": 816,
+     "y": 128,
+     "with": "R1|dept-a.agent-04|I13",
+     "kind": "arm"
+    },
+    {
+     "x": 816,
+     "y": 120,
+     "with": "R1|dept-a.agent-02|I15",
+     "kind": "arm"
+    },
+    {
+     "x": 816,
+     "y": 112,
+     "with": "R1|dept-a.agent-04|I2",
+     "kind": "arm"
+    },
+    {
+     "x": 816,
+     "y": 48,
+     "with": "R1",
+     "kind": "lane"
+    },
+    {
+     "x": 2240,
+     "y": 48,
+     "with": "R1",
+     "kind": "lane"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-13|I13",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-13"
+   },
+   "to": "I13",
+   "path": [
+    [
+     1016,
+     168
+    ],
+    [
+     1016,
+     160
+    ],
+    [
+     296,
+     160
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 816,
+     "y": 160,
+     "with": "R2|dept-b.agent-12|I7",
+     "kind": "arm"
+    },
+    {
+     "x": 696,
+     "y": 160,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 632,
+     "y": 160,
+     "with": "R2|dept-b.agent-11|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 616,
+     "y": 160,
+     "with": "R1|dept-a.agent-02|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 160,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 432,
+     "y": 160,
+     "with": "R1|dept-a.agent-09|I13",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-13|I8",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-13"
+   },
+   "to": "I8",
+   "path": [
+    [
+     1032,
+     184
+    ],
+    [
+     1032,
+     192
+    ],
+    [
+     1048,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|dept-b.agent-14|I16",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-14"
+   },
+   "to": "I16",
+   "path": [
+    [
+     1216,
+     184
+    ],
+    [
+     1216,
+     248
+    ],
+    [
+     448,
+     248
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1216,
+     "y": 240,
+     "with": "R2|dept-b.agent-12|I12",
+     "kind": "arm"
+    },
+    {
+     "x": 1056,
+     "y": 248,
+     "with": "R2|dept-b.agent-11|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 1048,
+     "y": 248,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 248,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 648,
+     "y": 248,
+     "with": "I4",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 248,
+     "with": "R1|dept-a.agent-02|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 248,
+     "with": "I9",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-15|I4",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-15"
+   },
+   "to": "I4",
+   "path": [
+    [
+     1416,
+     184
+    ],
+    [
+     1416,
+     208
+    ],
+    [
+     1224,
+     208
+    ],
+    [
+     1224,
+     256
+    ],
+    [
+     648,
+     256
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1248,
+     "y": 208,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1224,
+     "y": 240,
+     "with": "R2|dept-b.agent-12|I12",
+     "kind": "arm"
+    },
+    {
+     "x": 1056,
+     "y": 256,
+     "with": "R2|dept-b.agent-11|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 1048,
+     "y": 256,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 256,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-15|I5",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-15"
+   },
+   "to": "I5",
+   "path": [
+    [
+     1432,
+     168
+    ],
+    [
+     1432,
+     128
+    ],
+    [
+     1648,
+     128
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1432,
+     "y": 160,
+     "with": "R1|dept-a.agent-05|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 1624,
+     "y": 128,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1640,
+     "y": 128,
+     "with": "R1|dept-a.agent-06|I1",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-15|I7",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-15"
+   },
+   "to": "I7",
+   "path": [
+    [
+     1424,
+     168
+    ],
+    [
+     1424,
+     120
+    ],
+    [
+     2248,
+     120
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1424,
+     "y": 160,
+     "with": "R1|dept-a.agent-05|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 1624,
+     "y": 120,
+     "with": "R1|dept-a.agent-04|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1640,
+     "y": 120,
+     "with": "R1|dept-a.agent-06|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 1648,
+     "y": 120,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1824,
+     "y": 120,
+     "with": "R1|dept-a.agent-08|I2",
+     "kind": "arm"
+    },
+    {
+     "x": 1848,
+     "y": 120,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2016,
+     "y": 120,
+     "with": "R1|dept-a.agent-09|I13",
+     "kind": "arm"
+    },
+    {
+     "x": 2048,
+     "y": 120,
+     "with": "I14",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-16|I12",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-16"
+   },
+   "to": "I12",
+   "path": [
+    [
+     1616,
+     184
+    ],
+    [
+     1616,
+     224
+    ],
+    [
+     1448,
+     224
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1456,
+     "y": 224,
+     "with": "R1|dept-a.agent-05|I1",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R2|dept-b.agent-17|I9",
+   "from": {
+    "route": "R2",
+    "station": "dept-b.agent-17"
+   },
+   "to": "I9",
+   "path": [
+    [
+     1832,
+     168
+    ],
+    [
+     1832,
+     160
+    ],
+    [
+     1840,
+     160
+    ],
+    [
+     1840,
+     352
+    ],
+    [
+     496,
+     352
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1840,
+     "y": 176,
+     "with": "R2",
+     "kind": "lane"
+    },
+    {
+     "x": 1840,
+     "y": 232,
+     "with": "R1|dept-a.agent-05|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 1840,
+     "y": 280,
+     "with": "R1|dept-a.agent-02|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1840,
+     "y": 304,
+     "with": "R3",
+     "kind": "lane"
+    },
+    {
+     "x": 1648,
+     "y": 352,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 352,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 352,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 352,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 352,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 648,
+     "y": 352,
+     "with": "I4",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|lane|I11",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I11",
+   "path": [
+    [
+     240,
+     184
+    ],
+    [
+     240,
+     192
+    ],
+    [
+     248,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I12",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I12",
+   "path": [
+    [
+     1440,
+     184
+    ],
+    [
+     1440,
+     192
+    ],
+    [
+     1448,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I13",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I13",
+   "path": [
+    [
+     288,
+     168
+    ],
+    [
+     288,
+     160
+    ],
+    [
+     296,
+     160
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I16",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I16",
+   "path": [
+    [
+     440,
+     184
+    ],
+    [
+     440,
+     192
+    ],
+    [
+     448,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I4",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I4",
+   "path": [
+    [
+     640,
+     184
+    ],
+    [
+     640,
+     192
+    ],
+    [
+     648,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I5",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I5",
+   "path": [
+    [
+     1640,
+     168
+    ],
+    [
+     1640,
+     160
+    ],
+    [
+     1648,
+     160
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I7",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I7",
+   "path": [
+    [
+     2240,
+     168
+    ],
+    [
+     2240,
+     160
+    ],
+    [
+     2248,
+     160
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I8",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I8",
+   "path": [
+    [
+     1040,
+     184
+    ],
+    [
+     1040,
+     192
+    ],
+    [
+     1048,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I9",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I9",
+   "path": [
+    [
+     488,
+     168
+    ],
+    [
+     488,
+     160
+    ],
+    [
+     496,
+     160
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|dept-c.agent-19|I10",
+   "from": {
+    "route": "R3",
+    "station": "dept-c.agent-19"
+   },
+   "to": "I10",
+   "path": [
+    [
+     616,
+     312
+    ],
+    [
+     616,
+     320
+    ],
+    [
+     296,
+     320
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 496,
+     "y": 320,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 320,
+     "with": "I16",
+     "kind": "bar"
+    },
+    {
+     "x": 432,
+     "y": 320,
+     "with": "R1|dept-a.agent-09|I13",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R3|dept-c.agent-21|I11",
+   "from": {
+    "route": "R3",
+    "station": "dept-c.agent-21"
+   },
+   "to": "I11",
+   "path": [
+    [
+     1016,
+     296
+    ],
+    [
+     1016,
+     264
+    ],
+    [
+     424,
+     264
+    ],
+    [
+     424,
+     256
+    ],
+    [
+     248,
+     256
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1016,
+     "y": 280,
+     "with": "R1|dept-a.agent-02|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1016,
+     "y": 272,
+     "with": "R1|dept-a.agent-08|I2",
+     "kind": "arm"
+    },
+    {
+     "x": 696,
+     "y": 264,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 648,
+     "y": 264,
+     "with": "I4",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 264,
+     "with": "R1|dept-a.agent-02|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 264,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 264,
+     "with": "I16",
+     "kind": "bar"
+    },
+    {
+     "x": 432,
+     "y": 264,
+     "with": "R1|dept-a.agent-09|I13",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R3|dept-c.agent-24|I8",
+   "from": {
+    "route": "R3",
+    "station": "dept-c.agent-24"
+   },
+   "to": "I8",
+   "path": [
+    [
+     1616,
+     296
+    ],
+    [
+     1616,
+     288
+    ],
+    [
+     1048,
+     288
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1448,
+     "y": 288,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 288,
+     "with": "I15",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R3|lane|I10",
+   "from": {
+    "route": "R3",
+    "station": null
+   },
+   "to": "I10",
+   "path": [
+    [
+     288,
+     312
+    ],
+    [
+     288,
+     320
+    ],
+    [
+     296,
+     320
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|lane|I11",
+   "from": {
+    "route": "R3",
+    "station": null
+   },
+   "to": "I11",
+   "path": [
+    [
+     240,
+     296
+    ],
+    [
+     240,
+     288
+    ],
+    [
+     248,
+     288
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|lane|I8",
+   "from": {
+    "route": "R3",
+    "station": null
+   },
+   "to": "I8",
+   "path": [
+    [
+     1040,
+     296
+    ],
+    [
+     1040,
+     288
+    ],
+    [
+     1048,
+     288
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|dept-d.agent-28|I4",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-28"
+   },
+   "to": "I4",
+   "path": [
+    [
+     432,
+     424
+    ],
+    [
+     432,
+     400
+    ],
+    [
+     648,
+     400
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 448,
+     "y": 400,
+     "with": "I16",
+     "kind": "bar"
+    },
+    {
+     "x": 496,
+     "y": 400,
+     "with": "I9",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-29|I12",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-29"
+   },
+   "to": "I12",
+   "path": [
+    [
+     624,
+     424
+    ],
+    [
+     624,
+     368
+    ],
+    [
+     1448,
+     368
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 624,
+     "y": 400,
+     "with": "R4|dept-d.agent-28|I4",
+     "kind": "arm"
+    },
+    {
+     "x": 648,
+     "y": 368,
+     "with": "I4",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 368,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 368,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 368,
+     "with": "I15",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-29|I16",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-29"
+   },
+   "to": "I16",
+   "path": [
+    [
+     616,
+     424
+    ],
+    [
+     616,
+     416
+    ],
+    [
+     448,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 496,
+     "y": 416,
+     "with": "I9",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-29|I4",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-29"
+   },
+   "to": "I4",
+   "path": [
+    [
+     632,
+     424
+    ],
+    [
+     632,
+     416
+    ],
+    [
+     648,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|dept-d.agent-30|I3",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-30"
+   },
+   "to": "I3",
+   "path": [
+    [
+     832,
+     440
+    ],
+    [
+     832,
+     448
+    ],
+    [
+     848,
+     448
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|dept-d.agent-30|I4",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-30"
+   },
+   "to": "I4",
+   "path": [
+    [
+     816,
+     424
+    ],
+    [
+     816,
+     408
+    ],
+    [
+     648,
+     408
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 408,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-30|I8",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-30"
+   },
+   "to": "I8",
+   "path": [
+    [
+     824,
+     440
+    ],
+    [
+     824,
+     464
+    ],
+    [
+     856,
+     464
+    ],
+    [
+     856,
+     480
+    ],
+    [
+     1048,
+     480
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 464,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-30|I9",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-30"
+   },
+   "to": "I9",
+   "path": [
+    [
+     824,
+     424
+    ],
+    [
+     824,
+     392
+    ],
+    [
+     496,
+     392
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 392,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 648,
+     "y": 392,
+     "with": "I4",
+     "kind": "bar"
+    },
+    {
+     "x": 624,
+     "y": 392,
+     "with": "R4|dept-d.agent-29|I12",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-31|I4",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-31"
+   },
+   "to": "I4",
+   "path": [
+    [
+     1016,
+     424
+    ],
+    [
+     1016,
+     384
+    ],
+    [
+     648,
+     384
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 384,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-32|I6",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-32"
+   },
+   "to": "I6",
+   "path": [
+    [
+     1232,
+     424
+    ],
+    [
+     1232,
+     416
+    ],
+    [
+     1848,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1248,
+     "y": 416,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 416,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 416,
+     "with": "I5",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-33|I1",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-33"
+   },
+   "to": "I1",
+   "path": [
+    [
+     1432,
+     424
+    ],
+    [
+     1432,
+     408
+    ],
+    [
+     2448,
+     408
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1432,
+     "y": 416,
+     "with": "R4|dept-d.agent-32|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1448,
+     "y": 408,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 408,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 408,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2048,
+     "y": 408,
+     "with": "I14",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 408,
+     "with": "I7",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-33|I3",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-33"
+   },
+   "to": "I3",
+   "path": [
+    [
+     1416,
+     440
+    ],
+    [
+     1416,
+     488
+    ],
+    [
+     848,
+     488
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1248,
+     "y": 488,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 488,
+     "with": "I8",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|dept-d.agent-33|I4",
+   "from": {
+    "route": "R4",
+    "station": "dept-d.agent-33"
+   },
+   "to": "I4",
+   "path": [
+    [
+     1416,
+     424
+    ],
+    [
+     1416,
+     376
+    ],
+    [
+     648,
+     376
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1416,
+     "y": 416,
+     "with": "R4|dept-d.agent-32|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 376,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 376,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 376,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|lane|I1",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     2440,
+     424
+    ],
+    [
+     2440,
+     416
+    ],
+    [
+     2448,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I12",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I12",
+   "path": [
+    [
+     1440,
+     424
+    ],
+    [
+     1440,
+     416
+    ],
+    [
+     1448,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I16",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I16",
+   "path": [
+    [
+     440,
+     424
+    ],
+    [
+     440,
+     416
+    ],
+    [
+     448,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I3",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I3",
+   "path": [
+    [
+     840,
+     440
+    ],
+    [
+     840,
+     448
+    ],
+    [
+     848,
+     448
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I4",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I4",
+   "path": [
+    [
+     640,
+     424
+    ],
+    [
+     640,
+     416
+    ],
+    [
+     648,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I6",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I6",
+   "path": [
+    [
+     1840,
+     424
+    ],
+    [
+     1840,
+     416
+    ],
+    [
+     1848,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I8",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I8",
+   "path": [
+    [
+     1040,
+     424
+    ],
+    [
+     1040,
+     416
+    ],
+    [
+     1048,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I9",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I9",
+   "path": [
+    [
+     488,
+     424
+    ],
+    [
+     488,
+     416
+    ],
+    [
+     496,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|dept-e.agent-36|I1",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-36"
+   },
+   "to": "I1",
+   "path": [
+    [
+     616,
+     568
+    ],
+    [
+     616,
+     576
+    ],
+    [
+     608,
+     576
+    ],
+    [
+     608,
+     504
+    ],
+    [
+     2448,
+     504
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 608,
+     "y": 560,
+     "with": "R5",
+     "kind": "lane"
+    },
+    {
+     "x": 696,
+     "y": 504,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 504,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 504,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 504,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 504,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 504,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 504,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2048,
+     "y": 504,
+     "with": "I14",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 504,
+     "with": "I7",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-36|I14",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-36"
+   },
+   "to": "I14",
+   "path": [
+    [
+     624,
+     552
+    ],
+    [
+     624,
+     512
+    ],
+    [
+     2048,
+     512
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 512,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 512,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 512,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 512,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 512,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 512,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 512,
+     "with": "I6",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-36|I6",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-36"
+   },
+   "to": "I6",
+   "path": [
+    [
+     632,
+     568
+    ],
+    [
+     632,
+     616
+    ],
+    [
+     1848,
+     616
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 616,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 616,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 616,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 616,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 616,
+     "with": "I5",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-36|I7",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-36"
+   },
+   "to": "I7",
+   "path": [
+    [
+     624,
+     568
+    ],
+    [
+     624,
+     632
+    ],
+    [
+     2248,
+     632
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 632,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 632,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 632,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 632,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 632,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 632,
+     "with": "I6",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-36|I8",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-36"
+   },
+   "to": "I8",
+   "path": [
+    [
+     632,
+     552
+    ],
+    [
+     632,
+     536
+    ],
+    [
+     1048,
+     536
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 536,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 536,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-37|I1",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-37"
+   },
+   "to": "I1",
+   "path": [
+    [
+     824,
+     568
+    ],
+    [
+     824,
+     640
+    ],
+    [
+     2448,
+     640
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 824,
+     "y": 616,
+     "with": "R5|dept-e.agent-36|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 824,
+     "y": 632,
+     "with": "R5|dept-e.agent-36|I7",
+     "kind": "arm"
+    },
+    {
+     "x": 848,
+     "y": 640,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 640,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 640,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 640,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 640,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 640,
+     "with": "I7",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-37|I11",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-37"
+   },
+   "to": "I11",
+   "path": [
+    [
+     816,
+     552
+    ],
+    [
+     816,
+     544
+    ],
+    [
+     248,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 544,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 632,
+     "y": 544,
+     "with": "R5|dept-e.agent-36|I8",
+     "kind": "arm"
+    },
+    {
+     "x": 624,
+     "y": 544,
+     "with": "R5|dept-e.agent-36|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 608,
+     "y": 544,
+     "with": "R5|dept-e.agent-36|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 544,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 544,
+     "with": "I16",
+     "kind": "bar"
+    },
+    {
+     "x": 296,
+     "y": 544,
+     "with": "I10",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-37|I7",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-37"
+   },
+   "to": "I7",
+   "path": [
+    [
+     832,
+     568
+    ],
+    [
+     832,
+     624
+    ],
+    [
+     2248,
+     624
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 832,
+     "y": 616,
+     "with": "R5|dept-e.agent-36|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 848,
+     "y": 624,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 624,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 624,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 624,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 624,
+     "with": "I6",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-39|I14",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-39"
+   },
+   "to": "I14",
+   "path": [
+    [
+     1232,
+     552
+    ],
+    [
+     1232,
+     544
+    ],
+    [
+     2048,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1248,
+     "y": 544,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 544,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 544,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 544,
+     "with": "I6",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-39|I8",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-39"
+   },
+   "to": "I8",
+   "path": [
+    [
+     1216,
+     552
+    ],
+    [
+     1216,
+     544
+    ],
+    [
+     1048,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|dept-e.agent-40|I1",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-40"
+   },
+   "to": "I1",
+   "path": [
+    [
+     1432,
+     568
+    ],
+    [
+     1432,
+     608
+    ],
+    [
+     2448,
+     608
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1448,
+     "y": 608,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 608,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 608,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 608,
+     "with": "I7",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-40|I10",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-40"
+   },
+   "to": "I10",
+   "path": [
+    [
+     1424,
+     552
+    ],
+    [
+     1424,
+     520
+    ],
+    [
+     296,
+     520
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1424,
+     "y": 544,
+     "with": "R5|dept-e.agent-39|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 520,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 520,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 520,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 520,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 624,
+     "y": 520,
+     "with": "R5|dept-e.agent-36|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 608,
+     "y": 520,
+     "with": "R5|dept-e.agent-36|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 520,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 520,
+     "with": "I16",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|dept-e.agent-40|I3",
+   "from": {
+    "route": "R5",
+    "station": "dept-e.agent-40"
+   },
+   "to": "I3",
+   "path": [
+    [
+     1416,
+     552
+    ],
+    [
+     1416,
+     528
+    ],
+    [
+     848,
+     528
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1416,
+     "y": 544,
+     "with": "R5|dept-e.agent-39|I14",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 528,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 528,
+     "with": "I8",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|lane|I1",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     2440,
+     552
+    ],
+    [
+     2440,
+     544
+    ],
+    [
+     2448,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I10",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I10",
+   "path": [
+    [
+     288,
+     552
+    ],
+    [
+     288,
+     544
+    ],
+    [
+     296,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I11",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I11",
+   "path": [
+    [
+     240,
+     552
+    ],
+    [
+     240,
+     544
+    ],
+    [
+     248,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I14",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I14",
+   "path": [
+    [
+     2040,
+     552
+    ],
+    [
+     2040,
+     544
+    ],
+    [
+     2048,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I3",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I3",
+   "path": [
+    [
+     840,
+     552
+    ],
+    [
+     840,
+     544
+    ],
+    [
+     848,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I6",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I6",
+   "path": [
+    [
+     1840,
+     552
+    ],
+    [
+     1840,
+     544
+    ],
+    [
+     1848,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I7",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I7",
+   "path": [
+    [
+     2240,
+     552
+    ],
+    [
+     2240,
+     544
+    ],
+    [
+     2248,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I8",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I8",
+   "path": [
+    [
+     1040,
+     552
+    ],
+    [
+     1040,
+     544
+    ],
+    [
+     1048,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|dept-f.agent-42|I11",
+   "from": {
+    "route": "R6",
+    "station": "dept-f.agent-42"
+   },
+   "to": "I11",
+   "path": [
+    [
+     616,
+     696
+    ],
+    [
+     616,
+     704
+    ],
+    [
+     248,
+     704
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 496,
+     "y": 704,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 704,
+     "with": "I16",
+     "kind": "bar"
+    },
+    {
+     "x": 296,
+     "y": 704,
+     "with": "I10",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R6|dept-f.agent-44|I2",
+   "from": {
+    "route": "R6",
+    "station": "dept-f.agent-44"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1016,
+     696
+    ],
+    [
+     1016,
+     736
+    ],
+    [
+     696,
+     736
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 736,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R6|dept-f.agent-45|I6",
+   "from": {
+    "route": "R6",
+    "station": "dept-f.agent-45"
+   },
+   "to": "I6",
+   "path": [
+    [
+     1232,
+     696
+    ],
+    [
+     1232,
+     712
+    ],
+    [
+     1848,
+     712
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1248,
+     "y": 712,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 712,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 712,
+     "with": "I5",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R6|dept-f.agent-46|I2",
+   "from": {
+    "route": "R6",
+    "station": "dept-f.agent-46"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1416,
+     696
+    ],
+    [
+     1416,
+     744
+    ],
+    [
+     696,
+     744
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1416,
+     "y": 712,
+     "with": "R6|dept-f.agent-45|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 744,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 744,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R6|dept-f.agent-47|I12",
+   "from": {
+    "route": "R6",
+    "station": "dept-f.agent-47"
+   },
+   "to": "I12",
+   "path": [
+    [
+     1616,
+     696
+    ],
+    [
+     1616,
+     704
+    ],
+    [
+     1448,
+     704
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|dept-f.agent-47|I2",
+   "from": {
+    "route": "R6",
+    "station": "dept-f.agent-47"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1624,
+     696
+    ],
+    [
+     1624,
+     752
+    ],
+    [
+     696,
+     752
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1624,
+     "y": 712,
+     "with": "R6|dept-f.agent-45|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1448,
+     "y": 752,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 752,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 752,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R6|dept-f.agent-48|I9",
+   "from": {
+    "route": "R6",
+    "station": "dept-f.agent-48"
+   },
+   "to": "I9",
+   "path": [
+    [
+     1816,
+     696
+    ],
+    [
+     1816,
+     760
+    ],
+    [
+     496,
+     760
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1816,
+     "y": 712,
+     "with": "R6|dept-f.agent-45|I6",
+     "kind": "arm"
+    },
+    {
+     "x": 1648,
+     "y": 760,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 760,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 760,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 760,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 760,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R6|dept-f.agent-51|I2",
+   "from": {
+    "route": "R6",
+    "station": "dept-f.agent-51"
+   },
+   "to": "I2",
+   "path": [
+    [
+     2416,
+     696
+    ],
+    [
+     2416,
+     992
+    ],
+    [
+     768,
+     992
+    ],
+    [
+     768,
+     936
+    ],
+    [
+     696,
+     936
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 2416,
+     "y": 816,
+     "with": "R7",
+     "kind": "lane"
+    },
+    {
+     "x": 2416,
+     "y": 944,
+     "with": "R8",
+     "kind": "lane"
+    },
+    {
+     "x": 768,
+     "y": 944,
+     "with": "R8",
+     "kind": "lane"
+    }
+   ]
+  },
+  {
+   "id": "R6|lane|I11",
+   "from": {
+    "route": "R6",
+    "station": null
+   },
+   "to": "I11",
+   "path": [
+    [
+     240,
+     680
+    ],
+    [
+     240,
+     672
+    ],
+    [
+     248,
+     672
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|lane|I12",
+   "from": {
+    "route": "R6",
+    "station": null
+   },
+   "to": "I12",
+   "path": [
+    [
+     1440,
+     680
+    ],
+    [
+     1440,
+     672
+    ],
+    [
+     1448,
+     672
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|lane|I2",
+   "from": {
+    "route": "R6",
+    "station": null
+   },
+   "to": "I2",
+   "path": [
+    [
+     688,
+     680
+    ],
+    [
+     688,
+     672
+    ],
+    [
+     696,
+     672
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|lane|I6",
+   "from": {
+    "route": "R6",
+    "station": null
+   },
+   "to": "I6",
+   "path": [
+    [
+     1840,
+     680
+    ],
+    [
+     1840,
+     672
+    ],
+    [
+     1848,
+     672
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|lane|I9",
+   "from": {
+    "route": "R6",
+    "station": null
+   },
+   "to": "I9",
+   "path": [
+    [
+     488,
+     680
+    ],
+    [
+     488,
+     672
+    ],
+    [
+     496,
+     672
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|dept-g.agent-52|I3",
+   "from": {
+    "route": "R7",
+    "station": "dept-g.agent-52"
+   },
+   "to": "I3",
+   "path": [
+    [
+     432,
+     824
+    ],
+    [
+     432,
+     840
+    ],
+    [
+     848,
+     840
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 448,
+     "y": 840,
+     "with": "I16",
+     "kind": "bar"
+    },
+    {
+     "x": 496,
+     "y": 840,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 840,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R7|dept-g.agent-53|I16",
+   "from": {
+    "route": "R7",
+    "station": "dept-g.agent-53"
+   },
+   "to": "I16",
+   "path": [
+    [
+     616,
+     824
+    ],
+    [
+     616,
+     832
+    ],
+    [
+     448,
+     832
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 496,
+     "y": 832,
+     "with": "I9",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R7|dept-g.agent-53|I5",
+   "from": {
+    "route": "R7",
+    "station": "dept-g.agent-53"
+   },
+   "to": "I5",
+   "path": [
+    [
+     632,
+     808
+    ],
+    [
+     632,
+     776
+    ],
+    [
+     1648,
+     776
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 776,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 776,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 776,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 776,
+     "with": "I12",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R7|dept-g.agent-54|I15",
+   "from": {
+    "route": "R7",
+    "station": "dept-g.agent-54"
+   },
+   "to": "I15",
+   "path": [
+    [
+     832,
+     808
+    ],
+    [
+     832,
+     792
+    ],
+    [
+     1248,
+     792
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 792,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R7|dept-g.agent-54|I3",
+   "from": {
+    "route": "R7",
+    "station": "dept-g.agent-54"
+   },
+   "to": "I3",
+   "path": [
+    [
+     832,
+     824
+    ],
+    [
+     832,
+     832
+    ],
+    [
+     848,
+     832
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|dept-g.agent-55|I15",
+   "from": {
+    "route": "R7",
+    "station": "dept-g.agent-55"
+   },
+   "to": "I15",
+   "path": [
+    [
+     1032,
+     808
+    ],
+    [
+     1032,
+     800
+    ],
+    [
+     1248,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|dept-g.agent-56|I2",
+   "from": {
+    "route": "R7",
+    "station": "dept-g.agent-56"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1216,
+     824
+    ],
+    [
+     1216,
+     864
+    ],
+    [
+     696,
+     864
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 864,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R7|dept-g.agent-56|I5",
+   "from": {
+    "route": "R7",
+    "station": "dept-g.agent-56"
+   },
+   "to": "I5",
+   "path": [
+    [
+     1232,
+     808
+    ],
+    [
+     1232,
+     784
+    ],
+    [
+     1648,
+     784
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1232,
+     "y": 800,
+     "with": "R7|dept-g.agent-55|I15",
+     "kind": "arm"
+    },
+    {
+     "x": 1232,
+     "y": 792,
+     "with": "R7|dept-g.agent-54|I15",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 784,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 784,
+     "with": "I12",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R7|lane|I15",
+   "from": {
+    "route": "R7",
+    "station": null
+   },
+   "to": "I15",
+   "path": [
+    [
+     1240,
+     808
+    ],
+    [
+     1240,
+     800
+    ],
+    [
+     1248,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|lane|I16",
+   "from": {
+    "route": "R7",
+    "station": null
+   },
+   "to": "I16",
+   "path": [
+    [
+     440,
+     808
+    ],
+    [
+     440,
+     800
+    ],
+    [
+     448,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|lane|I2",
+   "from": {
+    "route": "R7",
+    "station": null
+   },
+   "to": "I2",
+   "path": [
+    [
+     688,
+     808
+    ],
+    [
+     688,
+     800
+    ],
+    [
+     696,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|lane|I3",
+   "from": {
+    "route": "R7",
+    "station": null
+   },
+   "to": "I3",
+   "path": [
+    [
+     840,
+     808
+    ],
+    [
+     840,
+     800
+    ],
+    [
+     848,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|lane|I5",
+   "from": {
+    "route": "R7",
+    "station": null
+   },
+   "to": "I5",
+   "path": [
+    [
+     1640,
+     808
+    ],
+    [
+     1640,
+     800
+    ],
+    [
+     1648,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I1",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     2440,
+     936
+    ],
+    [
+     2440,
+     928
+    ],
+    [
+     2448,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I10",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I10",
+   "path": [
+    [
+     288,
+     936
+    ],
+    [
+     288,
+     928
+    ],
+    [
+     296,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I11",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I11",
+   "path": [
+    [
+     240,
+     936
+    ],
+    [
+     240,
+     928
+    ],
+    [
+     248,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I12",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I12",
+   "path": [
+    [
+     1440,
+     936
+    ],
+    [
+     1440,
+     928
+    ],
+    [
+     1448,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I16",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I16",
+   "path": [
+    [
+     440,
+     936
+    ],
+    [
+     440,
+     928
+    ],
+    [
+     448,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I2",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I2",
+   "path": [
+    [
+     688,
+     936
+    ],
+    [
+     688,
+     928
+    ],
+    [
+     696,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I3",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I3",
+   "path": [
+    [
+     840,
+     936
+    ],
+    [
+     840,
+     928
+    ],
+    [
+     848,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I6",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I6",
+   "path": [
+    [
+     1840,
+     936
+    ],
+    [
+     1840,
+     928
+    ],
+    [
+     1848,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I7",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I7",
+   "path": [
+    [
+     2240,
+     936
+    ],
+    [
+     2240,
+     928
+    ],
+    [
+     2248,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I9",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I9",
+   "path": [
+    [
+     488,
+     936
+    ],
+    [
+     488,
+     928
+    ],
+    [
+     496,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|syn-builtin-02|I1",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-02"
+   },
+   "to": "I1",
+   "path": [
+    [
+     616,
+     936
+    ],
+    [
+     616,
+     848
+    ],
+    [
+     600,
+     848
+    ],
+    [
+     600,
+     496
+    ],
+    [
+     2448,
+     496
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 600,
+     "y": 840,
+     "with": "R7|dept-g.agent-52|I3",
+     "kind": "arm"
+    },
+    {
+     "x": 600,
+     "y": 832,
+     "with": "R7|dept-g.agent-53|I16",
+     "kind": "arm"
+    },
+    {
+     "x": 600,
+     "y": 816,
+     "with": "R7",
+     "kind": "lane"
+    },
+    {
+     "x": 600,
+     "y": 760,
+     "with": "R6|dept-f.agent-48|I9",
+     "kind": "arm"
+    },
+    {
+     "x": 600,
+     "y": 704,
+     "with": "R6|dept-f.agent-42|I11",
+     "kind": "arm"
+    },
+    {
+     "x": 600,
+     "y": 688,
+     "with": "R6",
+     "kind": "lane"
+    },
+    {
+     "x": 600,
+     "y": 560,
+     "with": "R5",
+     "kind": "lane"
+    },
+    {
+     "x": 600,
+     "y": 544,
+     "with": "R5|dept-e.agent-37|I11",
+     "kind": "arm"
+    },
+    {
+     "x": 600,
+     "y": 520,
+     "with": "R5|dept-e.agent-40|I10",
+     "kind": "arm"
+    },
+    {
+     "x": 696,
+     "y": 496,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 496,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 1048,
+     "y": 496,
+     "with": "I8",
+     "kind": "bar"
+    },
+    {
+     "x": 1248,
+     "y": 496,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1448,
+     "y": 496,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1648,
+     "y": 496,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1848,
+     "y": 496,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2048,
+     "y": 496,
+     "with": "I14",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 496,
+     "with": "I7",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-03|I10",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-03"
+   },
+   "to": "I10",
+   "path": [
+    [
+     816,
+     936
+    ],
+    [
+     816,
+     928
+    ],
+    [
+     296,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 696,
+     "y": 928,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 928,
+     "with": "R8|syn-builtin-02|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 928,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 928,
+     "with": "I16",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-03|I3",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-03"
+   },
+   "to": "I3",
+   "path": [
+    [
+     832,
+     936
+    ],
+    [
+     832,
+     928
+    ],
+    [
+     848,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|syn-builtin-04|I12",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-04"
+   },
+   "to": "I12",
+   "path": [
+    [
+     1032,
+     936
+    ],
+    [
+     1032,
+     928
+    ],
+    [
+     1448,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|syn-builtin-04|I16",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-04"
+   },
+   "to": "I16",
+   "path": [
+    [
+     1024,
+     936
+    ],
+    [
+     1024,
+     912
+    ],
+    [
+     448,
+     912
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 912,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 912,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 912,
+     "with": "R8|syn-builtin-02|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 912,
+     "with": "I9",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-04|I3",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-04"
+   },
+   "to": "I3",
+   "path": [
+    [
+     1016,
+     936
+    ],
+    [
+     1016,
+     920
+    ],
+    [
+     848,
+     920
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|syn-builtin-05|I10",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-05"
+   },
+   "to": "I10",
+   "path": [
+    [
+     1224,
+     936
+    ],
+    [
+     1224,
+     880
+    ],
+    [
+     296,
+     880
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1224,
+     "y": 928,
+     "with": "R8|syn-builtin-04|I12",
+     "kind": "arm"
+    },
+    {
+     "x": 848,
+     "y": 880,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 880,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 880,
+     "with": "R8|syn-builtin-02|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 880,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 880,
+     "with": "I16",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-05|I9",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-05"
+   },
+   "to": "I9",
+   "path": [
+    [
+     1216,
+     936
+    ],
+    [
+     1216,
+     904
+    ],
+    [
+     496,
+     904
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1216,
+     "y": 928,
+     "with": "R8|syn-builtin-04|I12",
+     "kind": "arm"
+    },
+    {
+     "x": 848,
+     "y": 904,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 904,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 616,
+     "y": 904,
+     "with": "R8|syn-builtin-02|I1",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-06|I11",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-06"
+   },
+   "to": "I11",
+   "path": [
+    [
+     1424,
+     936
+    ],
+    [
+     1424,
+     768
+    ],
+    [
+     248,
+     768
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1424,
+     "y": 928,
+     "with": "R8|syn-builtin-04|I12",
+     "kind": "arm"
+    },
+    {
+     "x": 1424,
+     "y": 816,
+     "with": "R7",
+     "kind": "lane"
+    },
+    {
+     "x": 1424,
+     "y": 784,
+     "with": "R7|dept-g.agent-56|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 1424,
+     "y": 776,
+     "with": "R7|dept-g.agent-53|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 768,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 768,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 768,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 600,
+     "y": 768,
+     "with": "R8|syn-builtin-02|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 768,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 768,
+     "with": "I16",
+     "kind": "bar"
+    },
+    {
+     "x": 296,
+     "y": 768,
+     "with": "I10",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-06|I2",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-06"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1416,
+     936
+    ],
+    [
+     1416,
+     896
+    ],
+    [
+     696,
+     896
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1416,
+     "y": 928,
+     "with": "R8|syn-builtin-04|I12",
+     "kind": "arm"
+    },
+    {
+     "x": 1224,
+     "y": 896,
+     "with": "R8|syn-builtin-05|I10",
+     "kind": "arm"
+    },
+    {
+     "x": 848,
+     "y": 896,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-07|I2",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-07"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1624,
+     936
+    ],
+    [
+     1624,
+     872
+    ],
+    [
+     696,
+     872
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1448,
+     "y": 872,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1424,
+     "y": 872,
+     "with": "R8|syn-builtin-06|I11",
+     "kind": "arm"
+    },
+    {
+     "x": 848,
+     "y": 872,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-07|I3",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-07"
+   },
+   "to": "I3",
+   "path": [
+    [
+     1616,
+     936
+    ],
+    [
+     1616,
+     888
+    ],
+    [
+     848,
+     888
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1448,
+     "y": 888,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1424,
+     "y": 888,
+     "with": "R8|syn-builtin-06|I11",
+     "kind": "arm"
+    },
+    {
+     "x": 1224,
+     "y": 888,
+     "with": "R8|syn-builtin-05|I10",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-07|I7",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-07"
+   },
+   "to": "I7",
+   "path": [
+    [
+     1632,
+     936
+    ],
+    [
+     1632,
+     920
+    ],
+    [
+     2248,
+     920
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1848,
+     "y": 920,
+     "with": "I6",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-08|I1",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-08"
+   },
+   "to": "I1",
+   "path": [
+    [
+     1832,
+     936
+    ],
+    [
+     1832,
+     912
+    ],
+    [
+     2448,
+     912
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1832,
+     "y": 920,
+     "with": "R8|syn-builtin-07|I7",
+     "kind": "arm"
+    },
+    {
+     "x": 1848,
+     "y": 912,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 2248,
+     "y": 912,
+     "with": "I7",
+     "kind": "bar"
+    },
+    {
+     "x": 2416,
+     "y": 912,
+     "with": "R6|dept-f.agent-51|I2",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-10|I10",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-10"
+   },
+   "to": "I10",
+   "path": [
+    [
+     2224,
+     936
+    ],
+    [
+     2224,
+     736
+    ],
+    [
+     1024,
+     736
+    ],
+    [
+     1024,
+     784
+    ],
+    [
+     296,
+     784
+    ]
+   ],
+   "angles": [
+    90,
+    0,
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 2224,
+     "y": 920,
+     "with": "R8|syn-builtin-07|I7",
+     "kind": "arm"
+    },
+    {
+     "x": 2224,
+     "y": 912,
+     "with": "R8|syn-builtin-08|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 2224,
+     "y": 816,
+     "with": "R7",
+     "kind": "lane"
+    },
+    {
+     "x": 1848,
+     "y": 736,
+     "with": "I6",
+     "kind": "bar"
+    },
+    {
+     "x": 1816,
+     "y": 736,
+     "with": "R6|dept-f.agent-48|I9",
+     "kind": "arm"
+    },
+    {
+     "x": 1648,
+     "y": 736,
+     "with": "I5",
+     "kind": "bar"
+    },
+    {
+     "x": 1624,
+     "y": 736,
+     "with": "R6|dept-f.agent-47|I2",
+     "kind": "arm"
+    },
+    {
+     "x": 1448,
+     "y": 736,
+     "with": "I12",
+     "kind": "bar"
+    },
+    {
+     "x": 1416,
+     "y": 736,
+     "with": "R6|dept-f.agent-46|I2",
+     "kind": "arm"
+    },
+    {
+     "x": 1248,
+     "y": 736,
+     "with": "I15",
+     "kind": "bar"
+    },
+    {
+     "x": 1024,
+     "y": 744,
+     "with": "R6|dept-f.agent-46|I2",
+     "kind": "arm"
+    },
+    {
+     "x": 1024,
+     "y": 752,
+     "with": "R6|dept-f.agent-47|I2",
+     "kind": "arm"
+    },
+    {
+     "x": 1024,
+     "y": 760,
+     "with": "R6|dept-f.agent-48|I9",
+     "kind": "arm"
+    },
+    {
+     "x": 1024,
+     "y": 768,
+     "with": "R8|syn-builtin-06|I11",
+     "kind": "arm"
+    },
+    {
+     "x": 1024,
+     "y": 776,
+     "with": "R7|dept-g.agent-53|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 848,
+     "y": 784,
+     "with": "I3",
+     "kind": "bar"
+    },
+    {
+     "x": 696,
+     "y": 784,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 632,
+     "y": 784,
+     "with": "R7|dept-g.agent-53|I5",
+     "kind": "arm"
+    },
+    {
+     "x": 600,
+     "y": 784,
+     "with": "R8|syn-builtin-02|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 496,
+     "y": 784,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 448,
+     "y": 784,
+     "with": "I16",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R8|syn-builtin-10|I6",
+   "from": {
+    "route": "R8",
+    "station": "syn-builtin-10"
+   },
+   "to": "I6",
+   "path": [
+    [
+     2216,
+     936
+    ],
+    [
+     2216,
+     928
+    ],
+    [
+     1848,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  }
+ ],
+ "omissions": {
+  "who_commands_whom": true,
+  "single_dept_skills": 0,
+  "single_dept_mcp": 0,
+  "unused": 4,
+  "bars_capped": 0,
+  "unreadable_files": 0,
+  "labels_in_list": 10
+ },
+ "verification": {
+  "parity": {
+   "status": "matches",
+   "matched": 66,
+   "mismatches": [],
+   "reason": null
+  },
+  "unreadable": [],
+  "warnings": [
+   "mcp-unprobed: MCP tool usage unproven for 4 server(s): mcp-syn-05, mcp-syn-10, mcp-syn-15, mcp-syn-20"
+  ],
+  "infos": [],
+  "errors": []
+ },
+ "live": {
+  "status": "absent",
+  "at": null,
+  "states": {},
+  "unmatched": 0
+ },
+ "outline": {
+  "routes": [
+   {
+    "id": "R1",
+    "station_ids": [
+     "dept-a.agent-01",
+     "dept-a.agent-02",
+     "dept-a.agent-03",
+     "dept-a.agent-04",
+     "dept-a.agent-05",
+     "dept-a.agent-06",
+     "dept-a.agent-07",
+     "dept-a.agent-08",
+     "dept-a.agent-09"
+    ]
+   },
+   {
+    "id": "R2",
+    "station_ids": [
+     "dept-b.agent-10",
+     "dept-b.agent-11",
+     "dept-b.agent-12",
+     "dept-b.agent-13",
+     "dept-b.agent-14",
+     "dept-b.agent-15",
+     "dept-b.agent-16",
+     "dept-b.agent-17"
+    ]
+   },
+   {
+    "id": "R3",
+    "station_ids": [
+     "dept-c.agent-18",
+     "dept-c.agent-19",
+     "dept-c.agent-20",
+     "dept-c.agent-21",
+     "dept-c.agent-22",
+     "dept-c.agent-23",
+     "dept-c.agent-24",
+     "dept-c.agent-25",
+     "dept-c.agent-26",
+     "dept-c.agent-27"
+    ]
+   },
+   {
+    "id": "R4",
+    "station_ids": [
+     "dept-d.agent-28",
+     "dept-d.agent-29",
+     "dept-d.agent-30",
+     "dept-d.agent-31",
+     "dept-d.agent-32",
+     "dept-d.agent-33",
+     "dept-d.agent-34"
+    ]
+   },
+   {
+    "id": "R5",
+    "station_ids": [
+     "dept-e.agent-35",
+     "dept-e.agent-36",
+     "dept-e.agent-37",
+     "dept-e.agent-38",
+     "dept-e.agent-39",
+     "dept-e.agent-40"
+    ]
+   },
+   {
+    "id": "R6",
+    "station_ids": [
+     "dept-f.agent-41",
+     "dept-f.agent-42",
+     "dept-f.agent-43",
+     "dept-f.agent-44",
+     "dept-f.agent-45",
+     "dept-f.agent-46",
+     "dept-f.agent-47",
+     "dept-f.agent-48",
+     "dept-f.agent-49",
+     "dept-f.agent-50",
+     "dept-f.agent-51"
+    ]
+   },
+   {
+    "id": "R7",
+    "station_ids": [
+     "dept-g.agent-52",
+     "dept-g.agent-53",
+     "dept-g.agent-54",
+     "dept-g.agent-55",
+     "dept-g.agent-56"
+    ]
+   },
+   {
+    "id": "R8",
+    "station_ids": [
+     "syn-builtin-01",
+     "syn-builtin-02",
+     "syn-builtin-03",
+     "syn-builtin-04",
+     "syn-builtin-05",
+     "syn-builtin-06",
+     "syn-builtin-07",
+     "syn-builtin-08",
+     "syn-builtin-09",
+     "syn-builtin-10"
+    ]
+   }
+  ],
+  "bars": [
+   {
+    "id": "I1",
+    "station_ids": [
+     "dept-a.agent-05",
+     "dept-a.agent-06",
+     "dept-a.agent-08",
+     "dept-d.agent-33",
+     "dept-e.agent-36",
+     "dept-e.agent-37",
+     "dept-e.agent-40",
+     "syn-builtin-02",
+     "syn-builtin-08"
+    ]
+   },
+   {
+    "id": "I2",
+    "station_ids": [
+     "dept-a.agent-04",
+     "dept-a.agent-08",
+     "dept-f.agent-44",
+     "dept-f.agent-46",
+     "dept-f.agent-47",
+     "dept-f.agent-51",
+     "dept-g.agent-56",
+     "syn-builtin-06",
+     "syn-builtin-07"
+    ]
+   },
+   {
+    "id": "I3",
+    "station_ids": [
+     "dept-d.agent-30",
+     "dept-d.agent-33",
+     "dept-e.agent-40",
+     "dept-g.agent-52",
+     "dept-g.agent-54",
+     "syn-builtin-03",
+     "syn-builtin-04",
+     "syn-builtin-07"
+    ]
+   },
+   {
+    "id": "I4",
+    "station_ids": [
+     "dept-b.agent-11",
+     "dept-b.agent-12",
+     "dept-b.agent-15",
+     "dept-d.agent-28",
+     "dept-d.agent-29",
+     "dept-d.agent-30",
+     "dept-d.agent-31",
+     "dept-d.agent-33"
+    ]
+   },
+   {
+    "id": "I5",
+    "station_ids": [
+     "dept-a.agent-06",
+     "dept-a.agent-07",
+     "dept-b.agent-11",
+     "dept-b.agent-15",
+     "dept-g.agent-53",
+     "dept-g.agent-56"
+    ]
+   },
+   {
+    "id": "I6",
+    "station_ids": [
+     "dept-a.agent-02",
+     "dept-a.agent-05",
+     "dept-d.agent-32",
+     "dept-e.agent-36",
+     "dept-f.agent-45",
+     "syn-builtin-10"
+    ]
+   },
+   {
+    "id": "I7",
+    "station_ids": [
+     "dept-a.agent-09",
+     "dept-b.agent-12",
+     "dept-b.agent-15",
+     "dept-e.agent-36",
+     "dept-e.agent-37",
+     "syn-builtin-07"
+    ]
+   },
+   {
+    "id": "I8",
+    "station_ids": [
+     "dept-b.agent-13",
+     "dept-c.agent-24",
+     "dept-d.agent-30",
+     "dept-e.agent-36",
+     "dept-e.agent-39"
+    ]
+   },
+   {
+    "id": "I9",
+    "station_ids": [
+     "dept-a.agent-06",
+     "dept-b.agent-17",
+     "dept-d.agent-30",
+     "dept-f.agent-48",
+     "syn-builtin-05"
+    ]
+   },
+   {
+    "id": "I10",
+    "station_ids": [
+     "dept-c.agent-19",
+     "dept-e.agent-40",
+     "syn-builtin-03",
+     "syn-builtin-05",
+     "syn-builtin-10"
+    ]
+   },
+   {
+    "id": "I11",
+    "station_ids": [
+     "dept-b.agent-10",
+     "dept-c.agent-21",
+     "dept-e.agent-37",
+     "dept-f.agent-42",
+     "syn-builtin-06"
+    ]
+   },
+   {
+    "id": "I12",
+    "station_ids": [
+     "dept-b.agent-12",
+     "dept-b.agent-16",
+     "dept-d.agent-29",
+     "dept-f.agent-47",
+     "syn-builtin-04"
+    ]
+   },
+   {
+    "id": "I13",
+    "station_ids": [
+     "dept-a.agent-04",
+     "dept-a.agent-05",
+     "dept-a.agent-09",
+     "dept-b.agent-13"
+    ]
+   },
+   {
+    "id": "I14",
+    "station_ids": [
+     "dept-a.agent-04",
+     "dept-a.agent-09",
+     "dept-e.agent-36",
+     "dept-e.agent-39"
+    ]
+   },
+   {
+    "id": "I15",
+    "station_ids": [
+     "dept-a.agent-02",
+     "dept-a.agent-08",
+     "dept-g.agent-54",
+     "dept-g.agent-55"
+    ]
+   },
+   {
+    "id": "I16",
+    "station_ids": [
+     "dept-b.agent-14",
+     "dept-d.agent-29",
+     "dept-g.agent-53",
+     "syn-builtin-04"
+    ]
+   }
+  ]
+ }
+}

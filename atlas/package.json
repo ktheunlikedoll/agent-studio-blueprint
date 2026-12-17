@@ -1,0 +1,33 @@
+{
+  "name": "pi-atlas",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generated, read-only, live system map of the pi engine (derive core, G1)",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:browser": "npm run build:web && python3 tests/browser/v0_list.py && python3 tests/browser/export_test.py",
+    "build:web": "vite build --config web/vite.config.ts",
+    "derive": "tsx bin/pi-atlas.ts derive",
+    "serve": "tsx bin/pi-atlas.ts serve"
+  },
+  "dependencies": {
+    "@fontsource/public-sans": "5.3.0",
+    "@xyflow/react": "12.12.1",
+    "elkjs": "0.12.2",
+    "react": "19.1.10",
+    "react-dom": "19.1.10"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.11",
+    "@types/node": "22.19.0",
+    "@types/react": "19.1.10",
+    "@types/react-dom": "19.1.10",
+    "tailwindcss": "4.1.11",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "3.2.7"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "subagents": {
+    "agentOverrides": {
+      "syn-builtin-01": {
+        "disabled": false,
+        "model": "fixture-provider/claude-haiku-2",
+        "thinking": "medium",
+        "skills": []
+      },
+      "syn-builtin-02": {
+        "disabled": false,
+        "model": "fixture-provider/glm-3-flash",
+        "thinking": "medium"
+      },
+      "syn-builtin-03": {
+        "disabled": false,
+        "model": "fixture-provider/gpt-6-mini",
+        "thinking": "medium",
+        "skills": [
+          "skill-syn-07",
+          "skill-syn-11"
+        ]
+      },
+      "syn-builtin-04": {
+        "disabled": false,
+        "model": "fixture-provider/claude-opus-9",
+        "thinking": "medium"
+      },
+      "syn-builtin-05": {
+        "disabled": false,
+        "model": "fixture-provider/claude-haiku-2",
+        "thinking": "medium",
+        "skills": [
+          "skill-syn-03",
+          "skill-syn-11"
+        ]
+      },
+      "syn-builtin-06": {
+        "disabled": false,
+        "model": "fixture-provider/glm-3-flash",
+        "thinking": "medium"
+      },
+      "syn-builtin-07": {
+        "disabled": false,
+        "model": "fixture-provider/gpt-6-mini",
+        "thinking": "medium",
+        "skills": [
+          "skill-syn-06",
+          "skill-syn-07",
+          "skill-syn-17"
+        ]
+      },
+      "syn-builtin-08": {
+        "disabled": false,
+        "model": "fixture-provider/claude-opus-9",
+        "thinking": "medium"
+      },
+      "syn-builtin-09": {
+        "disabled": false,
+        "model": "fixture-provider/claude-haiku-2",
+        "thinking": "medium",
+        "skills": []
+      },
+      "syn-builtin-10": {
+        "disabled": false,
+        "model": "fixture-provider/glm-3-flash",
+        "thinking": "medium"
+      }
+    }
+  }
+}

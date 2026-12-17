@@ -1,0 +1,34 @@
+{
+  "syn-mcp-01": [
+    "syn-mcp-01-tool-a",
+    "syn-mcp-01-tool-b"
+  ],
+  "syn-mcp-02": [
+    "syn-mcp-02-tool-a",
+    "syn-mcp-02-tool-b"
+  ],
+  "syn-mcp-03": [
+    "syn-mcp-03-tool-a",
+    "syn-mcp-03-tool-b"
+  ],
+  "syn-mcp-04": [
+    "syn-mcp-04-tool-a",
+    "syn-mcp-04-tool-b"
+  ],
+  "syn-mcp-05": [
+    "syn-mcp-05-tool-a",
+    "syn-mcp-05-tool-b"
+  ],
+  "syn-mcp-06": [
+    "syn-mcp-06-tool-a",
+    "syn-mcp-06-tool-b"
+  ],
+  "syn-mcp-07": [
+    "syn-mcp-07-tool-a",
+    "syn-mcp-07-tool-b"
+  ],
+  "syn-mcp-08": [
+    "syn-mcp-08-tool-a",
+    "syn-mcp-08-tool-b"
+  ]
+}

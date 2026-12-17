@@ -1,6 +1,6 @@
 {
   "lastChangelogVersion": "1.3.0",
-  "theme": "dark",
+  "theme": "glass",
   "defaultProvider": "openrouter",
   "defaultModel": "z-ai/glm-5.3-flash",
   "defaultThinkingLevel": "high",

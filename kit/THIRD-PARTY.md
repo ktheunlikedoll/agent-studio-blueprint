@@ -27,6 +27,14 @@ The starter kit bundles engine-authored orchestration files and skills. The item
 
 The librarian memory system ships as code only (`memory/*.py|js`, `memory/test_write_exclusivity.sh`, `extensions/memory-router.ts`, `bin/memory-librarian-cron.sh`, `agents/memory-librarian.md`). Deliberately excluded personal/runtime state: `memory/memory.db*` (your record store), `memory/.env` (provider keys for consolidation), `memory/consolidation.{log,lock}`, `memory/model-outputs/` (run journals), `memory/goldset/` (internal evaluation data), `memory/seed/` (personal seed data), and `memory/__pycache__/`. All are created or supplied on the target machine.
 
+## Corvid extension — included runtime, excluded authoring assets
+
+The TUI character extension ships as runtime code (`extensions/corvid/*.ts`, `test/harness.ts`, `README.md`), the frozen artboards (`extensions/corvid/assets/manual/*.png`), the optional pi-subagents widget patch (`patch-pi-subagents-widget.mjs` + `PI-SUBAGENTS-WIDGET-PATCH.md`), and its matching theme (`themes/glass.json`). Deliberately excluded authoring/exploration material: the art exploration galleries and preview captures, wordmark drafts, the derivation scripts (`odin-derive.mjs`, `derive-sprite.py`, `gallery-gen.mjs`, `odin-dissolve.mjs`, `vendor-dither.mjs`), the vendored third-party dither core those scripts use (MIT; not redistributed here), and the live-TUI repro harness. The pixel art is the author's original artwork, shipped under this repository's license. The optional widget patch edits an installed `pi-subagents` bundle at the user's own risk; re-apply it after every `pi-subagents` update.
+
+## Atlas companion tool — included source, excluded research material
+
+`atlas/` is a standalone Node/TypeScript project (its own `package.json`), not installed into the Pi agent home by the kit copy. It ships source (`src/`, `web/`, `bin/`), synthetic fixtures, tests, visual baselines captured from those synthetic fixtures, and a systemd user-unit template (`deploy/pi-atlas.service`, placeholders only). Deliberately excluded: the authoring `.studio/` process record, the `references/` image and research set (third-party reference imagery, not redistributed), the `spike/` research scratch, per-worker handoff notes, and `node_modules`/build output. Third-party dependencies resolve from the project's `package.json`/lockfile under their own licenses (`elkjs` EPL-2.0, `@xyflow/react` MIT, remaining packages MIT/Apache-2.0). The bundled Public Sans font ships with its OFL license text (`web/src/styles/fonts/OFL-PublicSans-LICENSE.txt`).
+
 Verify upstream licenses before redistributing any excluded component or adding it to a derivative kit.
 
 The media-use skill's sample audio binaries are omitted from this text-first kit; provide your own licensed media assets when using that skill.

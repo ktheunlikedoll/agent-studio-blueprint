@@ -1,0 +1,38 @@
+{
+  "subagents": {
+    "agentOverrides": {
+      "context-builder": {
+        "disabled": true
+      },
+      "advisor": {
+        "disabled": true
+      },
+      "delegate": {
+        "disabled": true
+      },
+      "oracle": {
+        "disabled": false,
+        "model": "fixture-provider/claude-haiku-2",
+        "thinking": "high",
+        "skills": [
+          "syn-skill-03",
+          "syn-skill-07"
+        ]
+      },
+      "researcher": {
+        "disabled": true
+      },
+      "reviewer": {
+        "disabled": false,
+        "model": "fixture-provider/claude-haiku-2",
+        "thinking": "high"
+      },
+      "scout": {
+        "disabled": true
+      },
+      "worker": {
+        "disabled": true
+      }
+    }
+  }
+}

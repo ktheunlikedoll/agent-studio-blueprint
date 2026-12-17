@@ -1,0 +1,52 @@
+{
+  "mcpServers": {
+    "syn-mcp-01": {
+      "command": "fixture-cmd-01",
+      "args": [
+        "--stdio"
+      ]
+    },
+    "syn-mcp-02": {
+      "command": "fixture-cmd-02",
+      "args": [
+        "--stdio"
+      ]
+    },
+    "syn-mcp-03": {
+      "command": "fixture-cmd-03",
+      "args": [
+        "--stdio"
+      ]
+    },
+    "syn-mcp-04": {
+      "command": "fixture-cmd-04",
+      "args": [
+        "--stdio"
+      ]
+    },
+    "syn-mcp-05": {
+      "command": "fixture-cmd-05",
+      "args": [
+        "--stdio"
+      ]
+    },
+    "syn-mcp-06": {
+      "command": "fixture-cmd-06",
+      "args": [
+        "--stdio"
+      ]
+    },
+    "syn-mcp-07": {
+      "command": "fixture-cmd-07",
+      "args": [
+        "--stdio"
+      ]
+    },
+    "syn-mcp-08": {
+      "command": "fixture-cmd-08",
+      "args": [
+        "--stdio"
+      ]
+    }
+  }
+}

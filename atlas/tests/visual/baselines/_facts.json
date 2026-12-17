@@ -1,0 +1,580 @@
+{
+  "fonts_loaded": [
+    {
+      "family": "Public Sans",
+      "weight": "400",
+      "status": "loaded"
+    },
+    {
+      "family": "Public Sans",
+      "weight": "600",
+      "status": "loaded"
+    }
+  ],
+  "tnum": {
+    "weight400": {
+      "ones": 280,
+      "eights": 280,
+      "zeros": 280,
+      "mixed": 280
+    },
+    "weight600": {
+      "ones": 280,
+      "eights": 280,
+      "zeros": 280
+    },
+    "proportional_ones_vs_eights": [
+      164,
+      257
+    ]
+  },
+  "default_overflow": {
+    "scrollW": 1440,
+    "clientW": 1440,
+    "offscreen": []
+  },
+  "chrome_collapsed_geometry": {
+    "header_h": 48,
+    "footer_h": 33,
+    "main_h": 819,
+    "header_buttons": 1,
+    "legend_rendered": 0,
+    "status_text": "Herdr: running \u00b7 3 unmatched"
+  },
+  "default_outline_box": {
+    "w": 1,
+    "h": 1,
+    "display": "block"
+  },
+  "list_overflow": {
+    "scrollW": 1440,
+    "clientW": 1440,
+    "offscreen": []
+  },
+  "focus_first": {
+    "tag": "BUTTON",
+    "text": "Chrome",
+    "outline": "solid 2px rgb(236, 235, 230)",
+    "offset": "2px"
+  },
+  "focus_second": {
+    "tag": "DIV",
+    "label": "alpha-lattice, model model-x-fast-1, idle",
+    "outline": "solid 2px rgb(236, 235, 230)",
+    "offset": "2px",
+    "box": {
+      "x": 168,
+      "y": 173,
+      "width": 1104,
+      "height": 48
+    }
+  },
+  "forced_overflow": {
+    "scrollW": 1440,
+    "clientW": 1440,
+    "offscreen": []
+  },
+  "mobile_overflow": {
+    "scrollW": 390,
+    "clientW": 390,
+    "offscreen": []
+  },
+  "lens_on_bar_names_visible": [
+    "Interchange I1, skill gamma-lookup, used by 6 agents in 5 departments",
+    "Interchange I2, MCP server omega-relay, used by 4 agents in 4 departments",
+    "Interchange I3, MCP server lambda-vault, used by 3 agents in 3 departments",
+    "Interchange I4, skill theta-sheet, used by 3 agents in 3 departments",
+    "Interchange I5, skill sigma-notes, used by 2 agents in 2 departments"
+  ],
+  "live_header_variants": {
+    "absent": "Herdr: not running",
+    "error": "Herdr: error (states shown as no live data)",
+    "unavailable": "Herdr: running \u00b7 3 unmatched",
+    "snapshot": "Herdr: snapshot at 2026-11-30T08:59:58Z \u00b7 3 unmatched"
+  },
+  "canvas_t0_collapsed": {
+    "routeHeaders": 8,
+    "stations": 0,
+    "bars": 10,
+    "edgePaths": 38,
+    "viewport": "translate(24px, 161.5px) scale(0.5)",
+    "overflow": {
+      "scrollW": 1440,
+      "clientW": 1440
+    }
+  },
+  "route_header_collapsed": {
+    "routes_measured": 8,
+    "block_height_px": 80,
+    "block_width_px": 184,
+    "lines_per_block": [
+      5
+    ],
+    "line_pitch_px": 16,
+    "min_clearance_to_lane_arm_tick_label_px": 16,
+    "min_gap_between_headers_px": 48,
+    "all_blocks_inside_frame": true,
+    "nearest_non_header_per_route": {
+      "R1": [
+        "lane",
+        "lane:R1",
+        16
+      ],
+      "R2": [
+        "lane",
+        "lane:R2",
+        16
+      ],
+      "R3": [
+        "lane",
+        "lane:R3",
+        16
+      ],
+      "R4": [
+        "lane",
+        "lane:R4",
+        16
+      ],
+      "R5": [
+        "lane",
+        "lane:R5",
+        16
+      ],
+      "R6": [
+        "lane",
+        "lane:R6",
+        16
+      ],
+      "R7": [
+        "lane",
+        "lane:R7",
+        16
+      ],
+      "R8": [
+        "lane",
+        "lane:R8",
+        16
+      ]
+    }
+  },
+  "labels_default_full": {
+    "fixture": "payload-full.json",
+    "tier": "T0",
+    "payload_stations": 55,
+    "labels_in_list": 0,
+    "drawn_stations_default_view": 55,
+    "labelled_default_view": 55,
+    "labelled_share": 1.0
+  },
+  "geometry_pitch": {
+    "station_dx_flow_px": [
+      200
+    ],
+    "station_dx_pairs": 47,
+    "lane_dy_flow_px": [
+      128
+    ],
+    "lane_dy_pairs": 7,
+    "zoom": 0.5
+  },
+  "canvas_default_full": {
+    "routeHeaders": 8,
+    "stations": 55,
+    "bars": 10,
+    "edgePaths": 38,
+    "viewport": "translate(24px, 161.5px) scale(0.5)",
+    "overflow": {
+      "scrollW": 1440,
+      "clientW": 1440
+    }
+  },
+  "labels_default_full_t1": {
+    "fixture": "payload-full-t1.json",
+    "tier": "T1",
+    "payload_stations": 55,
+    "labels_in_list": 0,
+    "drawn_stations_default_view": 55,
+    "labelled_default_view": 55,
+    "labelled_share": 1.0
+  },
+  "canvas_default_full_t1": {
+    "routeHeaders": 8,
+    "stations": 55,
+    "bars": 10,
+    "edgePaths": 38,
+    "viewport": "translate(24px, 161.5px) scale(0.5)",
+    "overflow": {
+      "scrollW": 1440,
+      "clientW": 1440
+    }
+  },
+  "route_header_all_expanded": {
+    "routes_measured": 8,
+    "block_height_px": 80,
+    "block_width_px": 184,
+    "lines_per_block": [
+      5
+    ],
+    "line_pitch_px": 16,
+    "min_clearance_to_lane_arm_tick_label_px": 16,
+    "min_gap_between_headers_px": 48,
+    "all_blocks_inside_frame": true,
+    "nearest_non_header_per_route": {
+      "R1": [
+        "lane",
+        "lane:R1",
+        16
+      ],
+      "R2": [
+        "lane",
+        "lane:R2",
+        16
+      ],
+      "R3": [
+        "lane",
+        "lane:R3",
+        16
+      ],
+      "R4": [
+        "lane",
+        "lane:R4",
+        16
+      ],
+      "R5": [
+        "lane",
+        "lane:R5",
+        16
+      ],
+      "R6": [
+        "lane",
+        "lane:R6",
+        16
+      ],
+      "R7": [
+        "lane",
+        "lane:R7",
+        16
+      ],
+      "R8": [
+        "lane",
+        "lane:R8",
+        16
+      ]
+    }
+  },
+  "canvas_t0_expanded_R1_R3": {
+    "routeHeaders": 8,
+    "stations": 26,
+    "bars": 10,
+    "edgePaths": 38,
+    "viewport": "translate(24px, 161.5px) scale(0.5)",
+    "overflow": {
+      "scrollW": 1440,
+      "clientW": 1440
+    }
+  },
+  "canvas_lens_names_visible": [
+    "syn-skill-03 \u00b7 skill",
+    "syn-skill-07 \u00b7 skill",
+    "syn-skill-01 \u00b7 skill",
+    "syn-skill-02 \u00b7 skill"
+  ],
+  "canvas_broken": {
+    "routeHeaders": 4,
+    "stations": 9,
+    "bars": 1,
+    "edgePaths": 10,
+    "viewport": "translate(24px, 178.782px) scale(0.961326)",
+    "overflow": {
+      "scrollW": 1440,
+      "clientW": 1440
+    },
+    "footer": "Layout: octilinear (T0) \u00b7 Roster parity: not run \u00b7 8 errors, 4 warnings, 2 infos (listed in outline) \u00b7 generated 2026-12-01T09:00:00Z"
+  },
+  "route_header_broken": {
+    "routes_measured": 4,
+    "block_height_px": 80.0,
+    "block_width_px": 184.0,
+    "lines_per_block": [
+      5
+    ],
+    "line_pitch_px": 16,
+    "min_clearance_to_lane_arm_tick_label_px": 16.0,
+    "min_gap_between_headers_px": 48.0,
+    "all_blocks_inside_frame": true,
+    "nearest_non_header_per_route": {
+      "R2": [
+        "lane",
+        "lane:R2",
+        16.0
+      ],
+      "R3": [
+        "lane",
+        "lane:R3",
+        16.0
+      ],
+      "R4": [
+        "lane",
+        "lane:R4",
+        16.0
+      ],
+      "R5": [
+        "lane",
+        "lane:R5",
+        16.0
+      ]
+    }
+  },
+  "canvas_t1_synthetic": {
+    "routeHeaders": 3,
+    "stations": 6,
+    "bars": 2,
+    "edgePaths": 10,
+    "viewport": "translate(24px, 200.7px) scale(1.45)",
+    "overflow": {
+      "scrollW": 1440,
+      "clientW": 1440
+    }
+  },
+  "route_header_t1_synthetic": {
+    "routes_measured": 3,
+    "block_height_px": 80.0,
+    "block_width_px": 184.0,
+    "lines_per_block": [
+      5
+    ],
+    "line_pitch_px": 16,
+    "min_clearance_to_lane_arm_tick_label_px": 16.0,
+    "min_gap_between_headers_px": 16.0,
+    "all_blocks_inside_frame": true,
+    "nearest_non_header_per_route": {
+      "R1": [
+        "lane",
+        "lane:R1",
+        16.0
+      ],
+      "R2": [
+        "lane",
+        "lane:R2",
+        16.0
+      ],
+      "R3": [
+        "lane",
+        "lane:R3",
+        16.0
+      ]
+    }
+  },
+  "t2_dense": {
+    "canvas_mounted": false,
+    "stations": 82
+  },
+  "canvas_states_on": {
+    "running": 6,
+    "idle": 12,
+    "blocked": 6,
+    "unknown": 5
+  },
+  "focus_station": {
+    "role": "station",
+    "label": "audit-09, model fixture-provider/claude-opus-9, no live data",
+    "outline": "solid 2px rgb(236, 235, 230)",
+    "offset": "2px",
+    "box": [
+      230,
+      227.5,
+      12,
+      12
+    ]
+  },
+  "focus_bar": {
+    "role": "interchange",
+    "label": "Interchange I1, skill syn-skill-03, used by 3 agents in 3 departments",
+    "outline": "solid 2px rgb(236, 235, 230)",
+    "offset": "2px",
+    "box": [
+      732,
+      677.5,
+      12,
+      12
+    ]
+  },
+  "canvas_390": {
+    "routeHeaders": 8,
+    "stations": 17,
+    "bars": 10,
+    "edgePaths": 38,
+    "viewport": "translate(24px, 133.5px) scale(0.5)",
+    "overflow": {
+      "scrollW": 390,
+      "clientW": 390
+    }
+  },
+  "tooltip_open": 1,
+  "tooltip_station0_text": "audit-09model fixture-provider/claude-opus-9thinking: highspawn capability: noskills: syn-skill-11tools: read, grep, find, ls, bashSynthetic fixture agent audit-09.agents/pkgalpha/audit-09.md:nameno live data",
+  "tooltip_station0_box": {
+    "w": 269,
+    "h": 162
+  },
+  "t2_dense_390_overflow": {
+    "scrollW": 390,
+    "clientW": 390,
+    "offscreen": []
+  },
+  "canvas_t1_full_collapsed": {
+    "routeHeaders": 8,
+    "stations": 0,
+    "bars": 10,
+    "edgePaths": 38,
+    "viewport": "translate(452.633px, 24px) scale(0.777218)",
+    "overflow": {
+      "scrollW": 3896,
+      "clientW": 3896
+    }
+  },
+  "route_header_t1_full_collapsed": {
+    "routes_measured": 8,
+    "block_height_px": 80.0,
+    "block_width_px": 184.0,
+    "lines_per_block": [
+      5
+    ],
+    "line_pitch_px": 16,
+    "min_clearance_to_lane_arm_tick_label_px": 16.0,
+    "min_gap_between_headers_px": 48.0,
+    "all_blocks_inside_frame": true,
+    "nearest_non_header_per_route": {
+      "R1": [
+        "lane",
+        "lane:R1",
+        16.0
+      ],
+      "R2": [
+        "lane",
+        "lane:R2",
+        16.0
+      ],
+      "R3": [
+        "lane",
+        "lane:R3",
+        16.0
+      ],
+      "R4": [
+        "lane",
+        "lane:R4",
+        16.0
+      ],
+      "R5": [
+        "lane",
+        "lane:R5",
+        16.0
+      ],
+      "R6": [
+        "lane",
+        "lane:R6",
+        16.0
+      ],
+      "R7": [
+        "lane",
+        "lane:R7",
+        16.0
+      ],
+      "R8": [
+        "lane",
+        "lane:R8",
+        16.0
+      ]
+    }
+  },
+  "canvas_t1_full_expanded": {
+    "routeHeaders": 8,
+    "stations": 55,
+    "bars": 10,
+    "edgePaths": 38,
+    "viewport": "translate(452.633px, 24px) scale(0.777218)",
+    "overflow": {
+      "scrollW": 3896,
+      "clientW": 3896
+    }
+  },
+  "route_header_t1_full_expanded": {
+    "routes_measured": 8,
+    "block_height_px": 80.0,
+    "block_width_px": 184.0,
+    "lines_per_block": [
+      5
+    ],
+    "line_pitch_px": 16,
+    "min_clearance_to_lane_arm_tick_label_px": 16.0,
+    "min_gap_between_headers_px": 48.0,
+    "all_blocks_inside_frame": true,
+    "nearest_non_header_per_route": {
+      "R1": [
+        "lane",
+        "lane:R1",
+        16.0
+      ],
+      "R2": [
+        "lane",
+        "lane:R2",
+        16.0
+      ],
+      "R3": [
+        "lane",
+        "lane:R3",
+        16.0
+      ],
+      "R4": [
+        "lane",
+        "lane:R4",
+        16.0
+      ],
+      "R5": [
+        "lane",
+        "lane:R5",
+        16.0
+      ],
+      "R6": [
+        "lane",
+        "lane:R6",
+        16.0
+      ],
+      "R7": [
+        "lane",
+        "lane:R7",
+        16.0
+      ],
+      "R8": [
+        "lane",
+        "lane:R8",
+        16.0
+      ]
+    }
+  },
+  "chrome_expanded_map": {
+    "routeHeaders": 8,
+    "stations": 55,
+    "bars": 10,
+    "edgePaths": 38,
+    "viewport": "translate(24px, 24px) scale(0.5)",
+    "overflow": {
+      "scrollW": 1440,
+      "clientW": 1440
+    }
+  },
+  "chrome_expanded_geometry": {
+    "header_h": 153,
+    "footer_h": 161,
+    "header_buttons": 4,
+    "legend_rendered": 1
+  },
+  "chrome_expanded_list": {
+    "header_buttons": 2,
+    "footer_text": "Layout: list (T2) \u00b7 Roster parity: matches (66 agents) \u00b7 1 warning (listed in outline) \u00b7 generated 2026-12-01T09:00:00Z",
+    "overflow": {
+      "scrollW": 1440,
+      "clientW": 1440,
+      "offscreen": []
+    }
+  }
+}

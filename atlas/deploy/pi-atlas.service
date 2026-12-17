@@ -1,0 +1,53 @@
+# pi-atlas — systemd USER unit TEMPLATE (example; copy to ~/.config/systemd/user/pi-atlas.service)
+#
+# Always-on, read-only, loopback-only live system map of the pi engine on 127.0.0.1:7529.
+#
+# Before installing, replace the placeholders:
+#   /path/to/node        -> absolute path of your Node.js 22+ binary (`command -v node`)
+#   /path/to/pi-atlas    -> absolute path of your checkout of this directory
+#
+# Install / update:
+#   mkdir -p ~/.config/systemd/user
+#   cp deploy/pi-atlas.service ~/.config/systemd/user/pi-atlas.service   # then edit the placeholders
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now pi-atlas.service
+# Verify:
+#   curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:7529/     # 200
+#   journalctl --user -u pi-atlas -n 20 --no-pager                       # serve banner
+#   systemctl --user is-enabled pi-atlas.service                         # enabled
+#   loginctl show-user "$USER" | grep Linger                             # Linger=yes (user units survive logout/reboot)
+#
+# Deliberate choices:
+#  * node + the tsx CLI are invoked by ABSOLUTE path (no npm wrapper, no `env node` shebang lookup, no shell).
+#  * --port 7529 is written out so the intent is auditable and a stray port can never be inherited.
+#  * StartLimitIntervalSec / StartLimitBurst live under [Unit] (correct for systemd >= 230; an older unit
+#    placed them under [Service], where StartLimitIntervalSec is ignored — do not copy that shape).
+#  * No PrivateTmp (it would hide /tmp/pi-subagents-* and break the roster-live overlay).
+#  * No ProtectHome (the derive core reads ~/.pi/agent) and no ReadWritePaths (the process writes nothing).
+#  * HERDR_SOCKET_PATH is the ONLY herdr discovery path (src/live/socket.ts) — unset means "Herdr: not running" forever.
+#  * HOME must be set: resolve-home.ts defaults the config home to ~/.pi/agent.
+#  * web/dist is prebuilt in the tree and re-read from disk per request, so no build step is needed at boot and a
+#    new `npm run build:web` is picked up by a browser reload without restarting the service.
+
+[Unit]
+Description=pi-atlas — read-only live system map of the pi engine (loopback 7529)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=simple
+WorkingDirectory=/path/to/pi-atlas
+Environment=HOME=%h
+Environment=PATH=%h/.local/share/pi-node/current/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=HERDR_SOCKET_PATH=%h/.config/herdr/herdr.sock
+ExecStart=/path/to/node /path/to/pi-atlas/node_modules/tsx/dist/cli.mjs /path/to/pi-atlas/bin/pi-atlas.ts serve --port 7529
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=pi-atlas
+
+[Install]
+WantedBy=default.target

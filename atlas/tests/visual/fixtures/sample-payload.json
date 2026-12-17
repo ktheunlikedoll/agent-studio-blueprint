@@ -1,0 +1,714 @@
+{
+  "meta": {
+    "schema": "pi-atlas.payload/v1",
+    "hash_struct": "sample-struct-0001",
+    "hash_full": "sample-full-0001",
+    "generated_at": "2026-11-30T09:00:00Z",
+    "config_home_label": "config",
+    "tier": "T2",
+    "tier_reason": "arm budget exceeded"
+  },
+  "counts": {
+    "agents": 24,
+    "builtins": 3,
+    "skills": 9,
+    "mcp_servers": 4,
+    "express": 3,
+    "bars_drawn": 5,
+    "bars_total": 5
+  },
+  "geometry": null,
+  "routes": [
+    {
+      "id": "R1",
+      "order": 1,
+      "kind": "dept",
+      "terminus": "alpha-kit",
+      "empty": false,
+      "station_count": 4,
+      "express_count": 1,
+      "model_mix_line": "model-x-deep-2 1 · model-x-fast-1 2 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "alpha-ledger",
+          "identity": "alpha-ledger",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:alpha-kit/alpha-ledger.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "alpha-lattice",
+          "identity": "alpha-lattice",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:alpha-kit/alpha-lattice.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "alpha-quill",
+          "identity": "alpha-quill",
+          "model": "model-x-deep-2",
+          "thinking": "standard",
+          "express": true,
+          "provenance": "synthetic:alpha-kit/alpha-quill.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "alpha-scout",
+          "identity": "alpha-scout",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:alpha-kit/alpha-scout.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    },
+    {
+      "id": "R2",
+      "order": 2,
+      "kind": "dept",
+      "terminus": "beta-forge",
+      "empty": false,
+      "station_count": 3,
+      "express_count": 1,
+      "model_mix_line": "model-x-deep-2 1 · model-x-fast-1 1 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "beta-anvil",
+          "identity": "beta-anvil",
+          "model": "model-x-deep-2",
+          "thinking": "standard",
+          "express": true,
+          "provenance": "synthetic:beta-forge/beta-anvil.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "beta-bellows",
+          "identity": "beta-bellows",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:beta-forge/beta-bellows.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "beta-crucible",
+          "identity": "beta-crucible",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:beta-forge/beta-crucible.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    },
+    {
+      "id": "R3",
+      "order": 3,
+      "kind": "dept",
+      "terminus": "delta-lab",
+      "empty": false,
+      "station_count": 2,
+      "express_count": 0,
+      "model_mix_line": "model-x-deep-2 1 · model-x-fast-1 1",
+      "stations": [
+        {
+          "id": "delta-assay",
+          "identity": "delta-assay",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:delta-lab/delta-assay.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "delta-probe",
+          "identity": "delta-probe",
+          "model": "model-x-deep-2",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:delta-lab/delta-probe.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    },
+    {
+      "id": "R4",
+      "order": 4,
+      "kind": "dept",
+      "terminus": "epsilon-ops",
+      "empty": false,
+      "station_count": 4,
+      "express_count": 0,
+      "model_mix_line": "model-x-deep-2 1 · model-x-fast-1 2 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "epsilon-gauge",
+          "identity": "epsilon-gauge",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:epsilon-ops/epsilon-gauge.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "epsilon-relay",
+          "identity": "epsilon-relay",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:epsilon-ops/epsilon-relay.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "epsilon-sentry",
+          "identity": "epsilon-sentry",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:epsilon-ops/epsilon-sentry.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "epsilon-valve",
+          "identity": "epsilon-valve",
+          "model": "model-x-deep-2",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:epsilon-ops/epsilon-valve.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    },
+    {
+      "id": "R5",
+      "order": 5,
+      "kind": "dept",
+      "terminus": "eta-desk",
+      "empty": false,
+      "station_count": 3,
+      "express_count": 0,
+      "model_mix_line": "model-x-fast-1 2 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "eta-clerk",
+          "identity": "eta-clerk",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:eta-desk/eta-clerk.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "eta-index",
+          "identity": "eta-index",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:eta-desk/eta-index.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "eta-margin",
+          "identity": "eta-margin",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:eta-desk/eta-margin.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    },
+    {
+      "id": "R6",
+      "order": 6,
+      "kind": "dept",
+      "terminus": "zeta-press",
+      "empty": false,
+      "station_count": 3,
+      "express_count": 1,
+      "model_mix_line": "model-x-deep-2 1 · model-x-fast-1 1 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "zeta-draft",
+          "identity": "zeta-draft",
+          "model": "model-x-deep-2",
+          "thinking": "standard",
+          "express": true,
+          "provenance": "synthetic:zeta-press/zeta-draft.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "zeta-galley",
+          "identity": "zeta-galley",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:zeta-press/zeta-galley.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "zeta-proof",
+          "identity": "zeta-proof",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:zeta-press/zeta-proof.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    },
+    {
+      "id": "R7",
+      "order": 7,
+      "kind": "unpackaged",
+      "terminus": "unpackaged",
+      "empty": false,
+      "station_count": 2,
+      "express_count": 0,
+      "model_mix_line": "model-x-fast-1 1 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "kappa-loose",
+          "identity": "kappa-loose",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:unpackaged/kappa-loose.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "kappa-spare",
+          "identity": "kappa-spare",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:unpackaged/kappa-spare.md#package",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    },
+    {
+      "id": "R8",
+      "order": 8,
+      "kind": "builtin",
+      "terminus": "builtin",
+      "empty": false,
+      "station_count": 3,
+      "express_count": 0,
+      "model_mix_line": "model-x-deep-2 1 · model-x-fast-1 1 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "sample-a",
+          "identity": "sample-a",
+          "model": "model-x-deep-2",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:builtin/sample-a.md",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "sample-b",
+          "identity": "sample-b",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:builtin/sample-b.md",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        },
+        {
+          "id": "sample-c",
+          "identity": "sample-c",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:builtin/sample-c.md",
+          "list_only": false,
+          "tick": null,
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    }
+  ],
+  "bars": [
+    {
+      "id": "I1",
+      "agent_count": 6,
+      "dept_count": 5,
+      "kind": "skill",
+      "name": "gamma-lookup",
+      "provenance": "synthetic:skill/gamma-lookup",
+      "segment": null,
+      "label": null,
+      "arms": []
+    },
+    {
+      "id": "I2",
+      "agent_count": 4,
+      "dept_count": 4,
+      "kind": "mcp",
+      "name": "omega-relay",
+      "provenance": "synthetic:mcp/omega-relay",
+      "segment": null,
+      "label": null,
+      "arms": []
+    },
+    {
+      "id": "I3",
+      "agent_count": 3,
+      "dept_count": 3,
+      "kind": "mcp",
+      "name": "lambda-vault",
+      "provenance": "synthetic:mcp/lambda-vault",
+      "segment": null,
+      "label": null,
+      "arms": []
+    },
+    {
+      "id": "I4",
+      "agent_count": 3,
+      "dept_count": 3,
+      "kind": "skill",
+      "name": "theta-sheet",
+      "provenance": "synthetic:skill/theta-sheet",
+      "segment": null,
+      "label": null,
+      "arms": []
+    },
+    {
+      "id": "I5",
+      "agent_count": 2,
+      "dept_count": 2,
+      "kind": "skill",
+      "name": "sigma-notes",
+      "provenance": "synthetic:skill/sigma-notes",
+      "segment": null,
+      "label": null,
+      "arms": []
+    }
+  ],
+  "arms": [],
+  "omissions": {
+    "who_commands_whom": true,
+    "single_dept_skills": 5,
+    "single_dept_mcp": 2,
+    "unused": 1,
+    "bars_capped": 0,
+    "unreadable_files": 1,
+    "labels_in_list": 0
+  },
+  "verification": {
+    "parity": {
+      "status": "matches",
+      "matched": 24,
+      "mismatches": [],
+      "reason": null
+    },
+    "unreadable": [
+      {
+        "path": "synthetic/agents/broken-sample.md",
+        "reason": "front matter not parseable"
+      }
+    ],
+    "warnings": [],
+    "infos": [],
+    "errors": []
+  },
+  "live": {
+    "status": "present",
+    "at": "2026-11-30T08:59:58Z",
+    "states": {
+      "alpha-ledger": "idle",
+      "alpha-lattice": "idle",
+      "alpha-scout": "running",
+      "beta-anvil": "idle",
+      "beta-bellows": "running",
+      "beta-crucible": "idle",
+      "delta-assay": "idle",
+      "delta-probe": "idle",
+      "epsilon-gauge": "idle",
+      "epsilon-relay": "running",
+      "epsilon-sentry": "blocked",
+      "epsilon-valve": "idle",
+      "eta-clerk": "idle",
+      "eta-index": "idle",
+      "zeta-draft": "idle",
+      "zeta-galley": "running",
+      "zeta-proof": "idle",
+      "kappa-loose": "idle",
+      "kappa-spare": "idle",
+      "sample-a": "idle",
+      "sample-c": "running"
+    },
+    "unmatched": 3
+  },
+  "outline": {
+    "routes": [
+      {
+        "id": "R1",
+        "station_ids": [
+          "alpha-ledger",
+          "alpha-lattice",
+          "alpha-quill",
+          "alpha-scout"
+        ]
+      },
+      {
+        "id": "R2",
+        "station_ids": [
+          "beta-anvil",
+          "beta-bellows",
+          "beta-crucible"
+        ]
+      },
+      {
+        "id": "R3",
+        "station_ids": [
+          "delta-assay",
+          "delta-probe"
+        ]
+      },
+      {
+        "id": "R4",
+        "station_ids": [
+          "epsilon-gauge",
+          "epsilon-relay",
+          "epsilon-sentry",
+          "epsilon-valve"
+        ]
+      },
+      {
+        "id": "R5",
+        "station_ids": [
+          "eta-clerk",
+          "eta-index",
+          "eta-margin"
+        ]
+      },
+      {
+        "id": "R6",
+        "station_ids": [
+          "zeta-draft",
+          "zeta-galley",
+          "zeta-proof"
+        ]
+      },
+      {
+        "id": "R7",
+        "station_ids": [
+          "kappa-loose",
+          "kappa-spare"
+        ]
+      },
+      {
+        "id": "R8",
+        "station_ids": [
+          "sample-a",
+          "sample-b",
+          "sample-c"
+        ]
+      }
+    ],
+    "bars": [
+      {
+        "id": "I1",
+        "station_ids": [
+          "alpha-lattice",
+          "alpha-scout",
+          "beta-bellows",
+          "epsilon-relay",
+          "eta-index",
+          "zeta-galley"
+        ]
+      },
+      {
+        "id": "I2",
+        "station_ids": [
+          "alpha-ledger",
+          "beta-anvil",
+          "epsilon-sentry",
+          "sample-a"
+        ]
+      },
+      {
+        "id": "I3",
+        "station_ids": [
+          "epsilon-gauge",
+          "eta-clerk",
+          "kappa-loose"
+        ]
+      },
+      {
+        "id": "I4",
+        "station_ids": [
+          "alpha-quill",
+          "delta-probe",
+          "zeta-draft"
+        ]
+      },
+      {
+        "id": "I5",
+        "station_ids": [
+          "kappa-spare",
+          "sample-c"
+        ]
+      }
+    ]
+  },
+  "live_variants": {
+    "absent": {
+      "status": "absent",
+      "at": null,
+      "states": {},
+      "unmatched": 0
+    },
+    "error": {
+      "status": "error",
+      "at": null,
+      "states": {},
+      "unmatched": 0
+    },
+    "snapshot": {
+      "status": "snapshot",
+      "at": "2026-11-30T08:59:58Z",
+      "states": {
+        "alpha-ledger": "idle",
+        "alpha-lattice": "idle",
+        "alpha-scout": "running",
+        "beta-anvil": "idle",
+        "beta-bellows": "running",
+        "beta-crucible": "idle",
+        "delta-assay": "idle",
+        "delta-probe": "idle",
+        "epsilon-gauge": "idle",
+        "epsilon-relay": "running",
+        "epsilon-sentry": "blocked",
+        "epsilon-valve": "idle",
+        "eta-clerk": "idle",
+        "eta-index": "idle",
+        "zeta-draft": "idle",
+        "zeta-galley": "running",
+        "zeta-proof": "idle",
+        "kappa-loose": "idle",
+        "kappa-spare": "idle",
+        "sample-a": "idle",
+        "sample-c": "running"
+      },
+      "unmatched": 3
+    }
+  }
+}

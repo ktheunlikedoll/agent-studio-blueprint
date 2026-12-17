@@ -1,0 +1,708 @@
+{
+ "meta": {
+  "schema": "pi-atlas.payload/v1",
+  "hash_struct": "e982b13d493e643480fc12bb2dfc85de66e7a465c9ee2291dce9dcb991cd6b53",
+  "hash_full": "2c7217c5db1c598ded65357a37293276c82a401168437c0398d04d8a0784ccd0",
+  "generated_at": "2026-12-01T09:00:00Z",
+  "config_home_label": "config",
+  "tier": "T0",
+  "tier_reason": null
+ },
+ "counts": {
+  "agents": 8,
+  "builtins": 1,
+  "skills": 3,
+  "mcp_servers": 0,
+  "express": 0,
+  "bars_drawn": 1,
+  "bars_total": 1
+ },
+ "geometry": {
+  "units": "px",
+  "grid_px": 8,
+  "width": 1448,
+  "height": 480,
+  "column_order": "elk",
+  "bar_columns": 1,
+  "labels_in_list": 0,
+  "arm_sets": {
+   "station": {
+    "arms": 2,
+    "routed": 2,
+    "crossings_avg": 0,
+    "crossings_max": 0,
+    "bends_max": 3,
+    "expansions_max": 25872,
+    "hops": 1
+   },
+   "lane": {
+    "arms": 2,
+    "routed": 2,
+    "crossings_avg": 0,
+    "crossings_max": 0,
+    "bends_max": 1,
+    "expansions_max": 4994,
+    "hops": 1
+   }
+  },
+  "crossings": {
+   "station": [],
+   "lane": []
+  }
+ },
+ "routes": [
+  {
+   "id": "R1",
+   "order": 1,
+   "kind": "dept",
+   "terminus": "pkgempty",
+   "empty": true,
+   "station_count": 0,
+   "express_count": 0,
+   "model_mix_line": "no agents",
+   "stations": [],
+   "lane": null,
+   "header": null,
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": []
+  },
+  {
+   "id": "R2",
+   "order": 2,
+   "kind": "dept",
+   "terminus": "pkgone",
+   "empty": false,
+   "station_count": 5,
+   "express_count": 0,
+   "model_mix_line": "haiku 3 · glm-3-flash 1 · opus 1",
+   "stations": [
+    {
+     "id": "pkgone.dup-alpha",
+     "identity": "dup-alpha",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgone/dup-alpha-copy.md:name",
+     "description": "Synthetic fixture agent dup-alpha.",
+     "skills": [],
+     "tools": "read",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "dup-alpha"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgone.dup-alpha#2",
+     "identity": "dup-alpha",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgone/dup-alpha.md:name",
+     "description": "Synthetic fixture agent dup-alpha.",
+     "skills": [],
+     "tools": "read, bash",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 632,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "dup-alpha"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgone.mystery",
+     "identity": "mystery",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgone/mystery.md:name",
+     "description": "Synthetic fixture agent mystery.",
+     "skills": [
+      "syn-shared-review"
+     ],
+     "tools": "read",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 832,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "mystery"
+     },
+     "arms_station": [
+      "R2|pkgone.mystery|I1"
+     ]
+    },
+    {
+     "id": "pkgone.root-agent",
+     "identity": "root-agent",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgone/root-agent.md:name",
+     "description": "Synthetic fixture agent root-agent.",
+     "skills": [],
+     "tools": "read",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 1032,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "root-agent"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgone.shared-role",
+     "identity": "shared-role",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgone/shared-role.md:name",
+     "description": "Synthetic fixture agent shared-role.",
+     "skills": [],
+     "tools": "read",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 1232,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "shared-role"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 48,
+    "x0": 224,
+    "x1": 1424
+   },
+   "header": {
+    "x": 24,
+    "y": 24,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": [
+    "R2|lane|I1"
+   ]
+  },
+  {
+   "id": "R3",
+   "order": 3,
+   "kind": "dept",
+   "terminus": "pkgtwo",
+   "empty": false,
+   "station_count": 2,
+   "express_count": 0,
+   "model_mix_line": "glm-3-flash 1 · haiku 1",
+   "stations": [
+    {
+     "id": "pkgtwo.lone-bare",
+     "identity": "lone-bare",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgtwo/lone-bare.md:name",
+     "description": "Synthetic fixture agent lone-bare.",
+     "skills": [
+      "syn-missing-skill",
+      "syn-data-visualization"
+     ],
+     "tools": "read",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "lone-bare"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgtwo.shared-role",
+     "identity": "shared-role",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgtwo/shared-role.md:name",
+     "description": "Synthetic fixture agent shared-role.",
+     "skills": [],
+     "tools": "read",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 632,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "shared-role"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 176,
+    "x0": 224,
+    "x1": 1424
+   },
+   "header": {
+    "x": 24,
+    "y": 152,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 816,
+     "by": "arm",
+     "ref": "R2|pkgone.mystery|I1"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 256,
+     "by": "arm",
+     "ref": "R2|lane|I1"
+    }
+   ],
+   "arms_lane": []
+  },
+  {
+   "id": "R4",
+   "order": 4,
+   "kind": "unpackaged",
+   "terminus": "unpackaged",
+   "empty": false,
+   "station_count": 1,
+   "express_count": 0,
+   "model_mix_line": "glm-3-flash 1",
+   "stations": [
+    {
+     "id": "root-agent",
+     "identity": "root-agent",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/root-agent.md:name",
+     "description": "Synthetic fixture agent root-agent.",
+     "skills": [
+      "syn-shared-review"
+     ],
+     "tools": "read",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "root-agent"
+     },
+     "arms_station": [
+      "R4|root-agent|I1"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 304,
+    "x0": 224,
+    "x1": 1424
+   },
+   "header": {
+    "x": 24,
+    "y": 280,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": [
+    "R4|lane|I1"
+   ]
+  },
+  {
+   "id": "R5",
+   "order": 5,
+   "kind": "builtin",
+   "terminus": "builtin",
+   "empty": false,
+   "station_count": 1,
+   "express_count": 0,
+   "model_mix_line": "haiku 1",
+   "stations": [
+    {
+     "id": "oracle",
+     "identity": "oracle",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "high",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/oracle.md:name",
+     "description": "Synthetic builtin oracle.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "oracle"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 432,
+    "x0": 224,
+    "x1": 1424
+   },
+   "header": {
+    "x": 24,
+    "y": 408,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": []
+  }
+ ],
+ "bars": [
+  {
+   "id": "I1",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-shared-review",
+   "provenance": "skills/syn-shared-review/SKILL.md",
+   "segment": {
+    "x1": 248,
+    "y1": 232,
+    "x2": 272,
+    "y2": 256
+   },
+   "label": {
+    "x": 288,
+    "y": 248,
+    "w": 24,
+    "h": 16,
+    "text": "I1 · 2"
+   },
+   "arms": [
+    "R2|lane|I1",
+    "R2|pkgone.mystery|I1",
+    "R4|lane|I1",
+    "R4|root-agent|I1"
+   ]
+  }
+ ],
+ "arms": [
+  {
+   "id": "R2|lane|I1",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     256,
+     56
+    ],
+    [
+     256,
+     224
+    ],
+    [
+     248,
+     232
+    ]
+   ],
+   "angles": [
+    90,
+    45
+   ],
+   "hops": [
+    {
+     "x": 256,
+     "y": 176,
+     "with": "R3",
+     "kind": "lane"
+    }
+   ]
+  },
+  {
+   "id": "R2|pkgone.mystery|I1",
+   "from": {
+    "route": "R2",
+    "station": "pkgone.mystery"
+   },
+   "to": "I1",
+   "path": [
+    [
+     816,
+     56
+    ],
+    [
+     816,
+     184
+    ],
+    [
+     768,
+     232
+    ],
+    [
+     280,
+     232
+    ],
+    [
+     264,
+     248
+    ]
+   ],
+   "angles": [
+    90,
+    45,
+    0,
+    45
+   ],
+   "hops": [
+    {
+     "x": 816,
+     "y": 176,
+     "with": "R3",
+     "kind": "lane"
+    }
+   ]
+  },
+  {
+   "id": "R4|lane|I1",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     264,
+     296
+    ],
+    [
+     264,
+     264
+    ],
+    [
+     272,
+     256
+    ]
+   ],
+   "angles": [
+    90,
+    45
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|root-agent|I1",
+   "from": {
+    "route": "R4",
+    "station": "root-agent"
+   },
+   "to": "I1",
+   "path": [
+    [
+     416,
+     296
+    ],
+    [
+     416,
+     288
+    ],
+    [
+     368,
+     240
+    ],
+    [
+     288,
+     240
+    ],
+    [
+     272,
+     256
+    ]
+   ],
+   "angles": [
+    90,
+    45,
+    0,
+    45
+   ],
+   "hops": []
+  }
+ ],
+ "omissions": {
+  "who_commands_whom": true,
+  "single_dept_skills": 0,
+  "single_dept_mcp": 0,
+  "unused": 2,
+  "bars_capped": 0,
+  "unreadable_files": 2,
+  "labels_in_list": 0
+ },
+ "verification": {
+  "parity": {
+   "status": "not_run",
+   "matched": 0,
+   "mismatches": [],
+   "reason": "roster file absent (agents/MODEL-ROSTER.md)"
+  },
+  "unreadable": [
+   {
+    "path": "agents/broken-no-frontmatter.md",
+    "reason": "no front-matter block"
+   },
+   {
+    "path": "agents/pkgempty/only-bad.md",
+    "reason": "missing model front matter"
+   }
+  ],
+  "warnings": [
+   "unknown-frontmatter-key: agents/pkgone/mystery.md: unknown front-matter key 'mystery-key'",
+   "symlink-outside-home: skills/ext-linked: symlink resolves outside the config home (target: ../../external-skills/ext-linked)",
+   "override-without-builtin-file: enabled override 'shared-role' has no builtin file; not drawn",
+   "empty-package: pkgempty has no readable agents; route not drawn (listed in outline)"
+  ],
+  "infos": [
+   "agent-in-multiple-packages: bare name 'shared-role' is declared in pkgone, pkgtwo; namespaced runtime names resolve per package, so this is not ambiguous",
+   "override-targets-custom-agent: override key 'lone-bare' is disabled-only and matches the bare name of a packaged custom agent; 'disabled' turns off one built-in agent instead of all of them, so it targets the builtin and does not touch the custom agent"
+  ],
+  "errors": [
+   "unreadable-file: agents/broken-no-frontmatter.md: no front-matter block",
+   "unreadable-file: agents/pkgempty/only-bad.md: missing model front matter",
+   "duplicate-runtime-name: runtime name 'pkgone.dup-alpha' declared more than once; second occurrence kept as 'pkgone.dup-alpha#2'",
+   "agent-in-multiple-packages: bare name 'root-agent' is declared in pkgone, unpackaged; at least one declaration lacks a 'package:' field, so a bare reference is ambiguous",
+   "dangling-skill: skill 'syn-missing-skill' referenced by 'lone-bare' has no skill directory",
+   "dangling-skill: skill 'syn-data-visualization' referenced by 'lone-bare' has no skill directory",
+   "override-targets-custom-agent: override key 'pkgone.dup-alpha' matches the runtime name of a custom agent (overrides are builtin-only)",
+   "override-targets-custom-agent: override key 'shared-role' matches the bare name of a packaged custom agent (overrides are builtin-only)"
+  ]
+ },
+ "live": {
+  "status": "absent",
+  "at": null,
+  "states": {},
+  "unmatched": 0
+ },
+ "outline": {
+  "routes": [
+   {
+    "id": "R1",
+    "station_ids": []
+   },
+   {
+    "id": "R2",
+    "station_ids": [
+     "pkgone.dup-alpha",
+     "pkgone.dup-alpha#2",
+     "pkgone.mystery",
+     "pkgone.root-agent",
+     "pkgone.shared-role"
+    ]
+   },
+   {
+    "id": "R3",
+    "station_ids": [
+     "pkgtwo.lone-bare",
+     "pkgtwo.shared-role"
+    ]
+   },
+   {
+    "id": "R4",
+    "station_ids": [
+     "root-agent"
+    ]
+   },
+   {
+    "id": "R5",
+    "station_ids": [
+     "oracle"
+    ]
+   }
+  ],
+  "bars": [
+   {
+    "id": "I1",
+    "station_ids": [
+     "pkgone.mystery",
+     "root-agent"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+/* NEGATIVE CONTROL — CORVID allowlist (STRATEGY §8.3 amendment A-2, 2026-12-17).
+   The audit's colour set is a VALUE allowlist: the twenty token values (six locked + eight route hues +
+   six corvid chrome hexes). Near-misses of the corvid hexes must still be findings, so the allowlist
+   cannot be widened by a typo. Must exit 1 with one finding per line below. */
+.near-miss-amber {
+  color: #ffa201; /* one digit off #FFA200 */
+}
+
+.near-miss-robe {
+  border-color: #313349; /* one digit off #313348 */
+}
+
+.near-miss-chip {
+  background-color: #4a3126; /* one digit off #4A3125 */
+}
+
+/* The real corvid hexes are NOT findings: they come in through the tokens, never as literals. */
+.corvid-token-ok {
+  color: var(--color-amber);
+  background-color: var(--color-robe);
+}

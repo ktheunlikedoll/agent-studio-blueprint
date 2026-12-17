@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": [
+      "node"
+    ],
+    "allowImportingTsExtensions": true
+  },
+  "include": [
+    "src/**/*.ts",
+    "bin/**/*.ts",
+    "tests/derive/**/*.ts",
+    "tests/server/**/*.ts",
+    "tests/layout/**/*.ts",
+    "tests/live/**/*.ts",
+    "tests/export/**/*.ts",
+    "web/src/app/**/*.ts",
+    "web/src/app/**/*.tsx",
+    "web/src/chrome/derive.ts",
+    "web/src/chrome/types.ts",
+    "web/vite.config.ts",
+    "vitest.config.ts"
+  ]
+}

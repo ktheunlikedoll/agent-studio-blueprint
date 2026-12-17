@@ -19,6 +19,7 @@ The kit is intentionally sanitized. It contains no personal credentials, machine
 - **API keys.** Bring your own keys for the providers represented in `auth.example.json`: Z.ai, MiniMax, OpenRouter, and Tavily. You may configure only the providers you use, but the active default provider must have a key.
 - **Optional tools.** MCP servers and ArtCraft applications are optional. Install only the adapters and desktop/headless tools your workflow actually needs.
 - **Memory module (included, disarmed).** The librarian memory system (`memory/` + `extensions/memory-router.ts`) ships disabled-safe: retrieval tools work once `memory/db.py` has created the store on first use, but consolidation never runs on a schedule until you arm it. See `bin/memory-librarian-cron.sh` for the manual entrypoint and re-arm conditions. Runtime state (`memory.db`, `.env`, logs) is created on your machine and is never bundled.
+- **TUI extensions (included).** `extensions/corvid/` is a rendering-only TUI character extension (pixel-art header and wordmark, reserved side-rail editor, pad agent monitor and subagent fleet, tool-call chips, resource summary) with its optional `glass` theme at `themes/glass.json` (selected in the shipped `settings.json`). It loads automatically from the agent home; `/corvid`, `/corvid-footer`, `/motion`, `/corvid-reload`, `/corvid-resources` drive it — see `extensions/corvid/README.md`. It does not change tool behaviour, routing, or policies.
 
 ## Install
 
@@ -35,7 +36,7 @@ The kit is intentionally sanitized. It contains no personal credentials, machine
    cp -a kit/. ~/.pi/agent/
    ```
 
-   This installs `agents/`, `skills/`, `bin/`, `APPEND_SYSTEM.md`, and the sanitized settings. It does not overwrite `auth.json`, because the kit provides `auth.example.json` instead.
+   This installs `agents/`, `skills/`, `bin/`, `extensions/`, `memory/`, `themes/`, `APPEND_SYSTEM.md`, and the sanitized settings. It does not overwrite `auth.json`, because the kit provides `auth.example.json` instead.
 
 3. Create and fill your local credentials file. Never commit it:
 
@@ -68,6 +69,7 @@ The kit is intentionally sanitized. It contains no personal credentials, machine
 - **Swap models deliberately.** Front matter is the source of truth for named agents. Edit the `model:` or `thinking:` field first, run `bin/model-sync.py`, then run `bin/engine-scan.sh`. Keep model changes evidence-led rather than relying on an unrepeatable local bake-off.
 - **Edit the standing policies.** The ten laws, self-healing protocol, workspace convention, skills doctrine, model tiers, media lanes, and approval gates are yours to adapt. Preserve the single-writer rule, explicit approval boundaries, and evidence requirements unless you have a documented reason to change them.
 - **Install excluded ecosystems only when needed.** Use `THIRD-PARTY.md` as the boundary map. Add upstream skills and their runtimes separately, and verify their licenses before redistributing them.
+- **Try the companion map tool.** `atlas/` (repository root, sibling of `kit/`) is a standalone generated system map of a Pi agent home: `cd atlas && npm install && npm run serve`, then open `http://127.0.0.1:7529`. It reads your config home read-only and never writes to it — see `atlas/README.md` (setup, CLI, systemd user-unit template, tests).
 
 ## Troubleshooting
 

@@ -1,0 +1,7 @@
+/* comment with box-shadow should be ignored */
+.a { box-shadow: 0 0 4px red; color: #ff0000; border-radius: 4px; }
+.b { background-image: linear-gradient(red, blue); filter: blur(2px); }
+.c { transition: all 300ms; opacity: 0.5; font-family: "Inter", sans-serif; }
+@keyframes spin { to { transform: rotate(1turn); } }
+.d { color: rgba(0,0,0,.5); text-transform: uppercase; fill: crimson; }
+@media (prefers-color-scheme: dark) { .e { color: #ECEBE6; } }

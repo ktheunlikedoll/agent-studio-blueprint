@@ -1,0 +1,21 @@
+{
+  "subagents": {
+    "agentOverrides": {
+      "oracle": {
+        "disabled": false,
+        "model": "fixture-provider/claude-haiku-2",
+        "thinking": "high"
+      },
+      "pkgone.dup-alpha": {
+        "disabled": true
+      },
+      "lone-bare": {
+        "disabled": true
+      },
+      "shared-role": {
+        "disabled": false,
+        "model": "fixture-provider/claude-opus-9"
+      }
+    }
+  }
+}

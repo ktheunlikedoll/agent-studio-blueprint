@@ -1,0 +1,606 @@
+{
+  "meta": {
+    "schema": "pi-atlas.payload/v1",
+    "hash_struct": "synthetic-t1-struct-0001",
+    "hash_full": "synthetic-t1-full-0001",
+    "generated_at": "2026-12-01T09:00:00Z",
+    "config_home_label": "config",
+    "tier": "T1",
+    "tier_reason": "forced-t1-qa"
+  },
+  "counts": {
+    "agents": 6,
+    "builtins": 0,
+    "skills": 1,
+    "mcp_servers": 1,
+    "express": 1,
+    "bars_drawn": 2,
+    "bars_total": 2
+  },
+  "geometry": {
+    "units": "px",
+    "grid_px": 8,
+    "width": 960,
+    "height": 288,
+    "column_order": "baseline",
+    "bar_columns": 2,
+    "labels_in_list": 1,
+    "arm_sets": {
+      "station": {
+        "arms": 4,
+        "routed": 4,
+        "crossings_avg": 0,
+        "crossings_max": 0,
+        "bends_max": 1,
+        "expansions_max": 0,
+        "hops": 2
+      },
+      "lane": {
+        "arms": 2,
+        "routed": 2,
+        "crossings_avg": 0,
+        "crossings_max": 0,
+        "bends_max": 1,
+        "expansions_max": 0,
+        "hops": 1
+      }
+    },
+    "crossings": {
+      "station": [],
+      "lane": []
+    }
+  },
+  "routes": [
+    {
+      "id": "R1",
+      "order": 1,
+      "kind": "dept",
+      "terminus": "alpha-kit",
+      "empty": false,
+      "station_count": 2,
+      "express_count": 1,
+      "model_mix_line": "model-x-deep-2 1 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "alpha-kit.alpha-ledger",
+          "identity": "alpha-ledger",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:R1/alpha-ledger.md#package",
+          "list_only": false,
+          "tick": {
+            "x": 376,
+            "y0": 40,
+            "y1": 56
+          },
+          "label": {
+            "side": "above",
+            "x": 384,
+            "y": 8,
+            "w": 72,
+            "h": 32,
+            "text": "alpha-ledger"
+          },
+          "arms_station": [
+            "R1|alpha-kit.alpha-ledger|I2"
+          ]
+        },
+        {
+          "id": "alpha-kit.alpha-quill",
+          "identity": "alpha-quill",
+          "model": "model-x-deep-2",
+          "thinking": "standard",
+          "express": true,
+          "provenance": "synthetic:R1/alpha-quill.md#package",
+          "list_only": false,
+          "tick": {
+            "x": 560,
+            "y0": 40,
+            "y1": 56
+          },
+          "label": {
+            "side": "above",
+            "x": 568,
+            "y": 8,
+            "w": 72,
+            "h": 32,
+            "text": "alpha-quill"
+          },
+          "arms_station": [
+            "R1|alpha-kit.alpha-quill|I1"
+          ]
+        }
+      ],
+      "lane": {
+        "y": 48,
+        "x0": 224,
+        "x1": 800
+      },
+      "header": {
+        "x": 24,
+        "y": 24,
+        "w": 200,
+        "h": 48
+      },
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": [
+        "R1|lane|I2"
+      ]
+    },
+    {
+      "id": "R2",
+      "order": 2,
+      "kind": "dept",
+      "terminus": "beta-forge",
+      "empty": false,
+      "station_count": 2,
+      "express_count": 0,
+      "model_mix_line": "model-x-deep-2 1 · model-x-fast-1 1",
+      "stations": [
+        {
+          "id": "beta-forge.beta-anvil",
+          "identity": "beta-anvil",
+          "model": "model-x-deep-2",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:R2/beta-anvil.md#package",
+          "list_only": false,
+          "tick": {
+            "x": 256,
+            "y0": 136,
+            "y1": 152
+          },
+          "label": {
+            "side": "below",
+            "x": 264,
+            "y": 152,
+            "w": 64,
+            "h": 32,
+            "text": "beta-anvil"
+          },
+          "arms_station": []
+        },
+        {
+          "id": "beta-forge.beta-bellows",
+          "identity": "beta-bellows",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:R2/beta-bellows.md#package",
+          "list_only": false,
+          "tick": {
+            "x": 512,
+            "y0": 136,
+            "y1": 152
+          },
+          "label": {
+            "side": "below",
+            "x": 520,
+            "y": 152,
+            "w": 80,
+            "h": 32,
+            "text": "beta-bellows"
+          },
+          "arms_station": [
+            "R2|beta-forge.beta-bellows|I1"
+          ]
+        }
+      ],
+      "lane": {
+        "y": 144,
+        "x0": 224,
+        "x1": 800
+      },
+      "header": {
+        "x": 24,
+        "y": 120,
+        "w": 200,
+        "h": 48
+      },
+      "hops_station": [
+        {
+          "x": 376,
+          "by": "arm",
+          "ref": "R1|alpha-kit.alpha-ledger|I2"
+        },
+        {
+          "x": 720,
+          "by": "bar",
+          "ref": "I2"
+        }
+      ],
+      "hops_lane": [
+        {
+          "x": 720,
+          "by": "bar",
+          "ref": "I2"
+        }
+      ],
+      "arms_lane": []
+    },
+    {
+      "id": "R3",
+      "order": 3,
+      "kind": "dept",
+      "terminus": "delta-lab",
+      "empty": false,
+      "station_count": 2,
+      "express_count": 0,
+      "model_mix_line": "model-x-fast-1 1 · model-y-mini-3 1",
+      "stations": [
+        {
+          "id": "delta-lab.delta-assay",
+          "identity": "delta-assay",
+          "model": "model-x-fast-1",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:R3/delta-assay.md#package",
+          "list_only": false,
+          "tick": {
+            "x": 432,
+            "y0": 232,
+            "y1": 248
+          },
+          "label": {
+            "side": "below",
+            "x": 440,
+            "y": 248,
+            "w": 64,
+            "h": 32,
+            "text": "delta-assay"
+          },
+          "arms_station": [
+            "R3|delta-lab.delta-assay|I2"
+          ]
+        },
+        {
+          "id": "delta-lab.delta-probe",
+          "identity": "delta-probe",
+          "model": "model-y-mini-3",
+          "thinking": "standard",
+          "express": false,
+          "provenance": "synthetic:R3/delta-probe.md#package",
+          "list_only": true,
+          "tick": {
+            "x": 608,
+            "y0": 232,
+            "y1": 248
+          },
+          "label": null,
+          "arms_station": []
+        }
+      ],
+      "lane": {
+        "y": 240,
+        "x0": 224,
+        "x1": 800
+      },
+      "header": {
+        "x": 24,
+        "y": 216,
+        "w": 200,
+        "h": 48
+      },
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": [
+        "R3|lane|I2"
+      ]
+    },
+    {
+      "id": "R4",
+      "order": 4,
+      "kind": "dept",
+      "terminus": "epsilon-ops",
+      "empty": true,
+      "station_count": 0,
+      "express_count": 0,
+      "model_mix_line": "no agents",
+      "stations": [],
+      "lane": null,
+      "header": null,
+      "hops_station": [],
+      "hops_lane": [],
+      "arms_lane": []
+    }
+  ],
+  "bars": [
+    {
+      "id": "I1",
+      "agent_count": 2,
+      "dept_count": 2,
+      "kind": "skill",
+      "name": "syn-skill-01",
+      "provenance": "skills/syn-skill-01/SKILL.md",
+      "segment": {
+        "x1": 640,
+        "y1": 48,
+        "x2": 640,
+        "y2": 144
+      },
+      "label": {
+        "x": 648,
+        "y": 88,
+        "w": 40,
+        "h": 16,
+        "text": "I1 · 2"
+      },
+      "arms": [
+        "R1|alpha-kit.alpha-quill|I1",
+        "R2|beta-forge.beta-bellows|I1"
+      ]
+    },
+    {
+      "id": "I2",
+      "agent_count": 2,
+      "dept_count": 2,
+      "kind": "mcp",
+      "name": "syn-mcp-02",
+      "provenance": "mcp/syn-mcp-02",
+      "segment": {
+        "x1": 720,
+        "y1": 48,
+        "x2": 720,
+        "y2": 240
+      },
+      "label": {
+        "x": 728,
+        "y": 64,
+        "w": 48,
+        "h": 16,
+        "text": "I2 · 2"
+      },
+      "arms": [
+        "R1|alpha-kit.alpha-ledger|I2",
+        "R3|delta-lab.delta-assay|I2",
+        "R1|lane|I2",
+        "R3|lane|I2"
+      ]
+    }
+  ],
+  "arms": [
+    {
+      "id": "R1|alpha-kit.alpha-quill|I1",
+      "from": {
+        "route": "R1",
+        "station": "alpha-kit.alpha-quill"
+      },
+      "to": "I1",
+      "path": [
+        [
+          560,
+          56
+        ],
+        [
+          560,
+          96
+        ],
+        [
+          640,
+          96
+        ]
+      ],
+      "angles": [
+        90,
+        0
+      ],
+      "hops": []
+    },
+    {
+      "id": "R2|beta-forge.beta-bellows|I1",
+      "from": {
+        "route": "R2",
+        "station": "beta-forge.beta-bellows"
+      },
+      "to": "I1",
+      "path": [
+        [
+          512,
+          136
+        ],
+        [
+          512,
+          112
+        ],
+        [
+          640,
+          112
+        ]
+      ],
+      "angles": [
+        90,
+        0
+      ],
+      "hops": []
+    },
+    {
+      "id": "R1|alpha-kit.alpha-ledger|I2",
+      "from": {
+        "route": "R1",
+        "station": "alpha-kit.alpha-ledger"
+      },
+      "to": "I2",
+      "path": [
+        [
+          376,
+          56
+        ],
+        [
+          376,
+          192
+        ],
+        [
+          720,
+          192
+        ]
+      ],
+      "angles": [
+        90,
+        0
+      ],
+      "hops": [
+        {
+          "x": 376,
+          "y": 136,
+          "with": "R2",
+          "kind": "lane"
+        }
+      ]
+    },
+    {
+      "id": "R3|delta-lab.delta-assay|I2",
+      "from": {
+        "route": "R3",
+        "station": "delta-lab.delta-assay"
+      },
+      "to": "I2",
+      "path": [
+        [
+          432,
+          232
+        ],
+        [
+          432,
+          216
+        ],
+        [
+          720,
+          216
+        ]
+      ],
+      "angles": [
+        90,
+        0
+      ],
+      "hops": []
+    },
+    {
+      "id": "R1|lane|I2",
+      "from": {
+        "route": "R1",
+        "station": null
+      },
+      "to": "I2",
+      "path": [
+        [
+          784,
+          48
+        ],
+        [
+          784,
+          96
+        ],
+        [
+          720,
+          96
+        ]
+      ],
+      "angles": [
+        90,
+        0
+      ],
+      "hops": []
+    },
+    {
+      "id": "R3|lane|I2",
+      "from": {
+        "route": "R3",
+        "station": null
+      },
+      "to": "I2",
+      "path": [
+        [
+          752,
+          240
+        ],
+        [
+          752,
+          200
+        ],
+        [
+          720,
+          200
+        ]
+      ],
+      "angles": [
+        90,
+        0
+      ],
+      "hops": []
+    }
+  ],
+  "omissions": {
+    "who_commands_whom": true,
+    "single_dept_skills": 0,
+    "single_dept_mcp": 0,
+    "unused": 0,
+    "bars_capped": 0,
+    "unreadable_files": 0,
+    "labels_in_list": 1
+  },
+  "verification": {
+    "parity": {
+      "status": "matches",
+      "matched": 6,
+      "mismatches": [],
+      "reason": null
+    },
+    "unreadable": [],
+    "warnings": [],
+    "infos": [],
+    "errors": []
+  },
+  "live": {
+    "status": "absent",
+    "at": null,
+    "states": {},
+    "unmatched": 0
+  },
+  "outline": {
+    "routes": [
+      {
+        "id": "R1",
+        "station_ids": [
+          "alpha-kit.alpha-ledger",
+          "alpha-kit.alpha-quill"
+        ]
+      },
+      {
+        "id": "R2",
+        "station_ids": [
+          "beta-forge.beta-anvil",
+          "beta-forge.beta-bellows"
+        ]
+      },
+      {
+        "id": "R3",
+        "station_ids": [
+          "delta-lab.delta-assay",
+          "delta-lab.delta-probe"
+        ]
+      },
+      {
+        "id": "R4",
+        "station_ids": []
+      }
+    ],
+    "bars": [
+      {
+        "id": "I1",
+        "station_ids": [
+          "alpha-kit.alpha-quill",
+          "beta-forge.beta-bellows"
+        ]
+      },
+      {
+        "id": "I2",
+        "station_ids": [
+          "alpha-kit.alpha-ledger",
+          "delta-lab.delta-assay"
+        ]
+      }
+    ]
+  }
+}

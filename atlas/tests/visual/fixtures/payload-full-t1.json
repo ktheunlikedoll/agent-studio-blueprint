@@ -1,0 +1,3786 @@
+{
+ "meta": {
+  "schema": "pi-atlas.payload/v1",
+  "hash_struct": "60c435bf67ef3c0dabe860097ff63722b059f835008c4180901fe3728e1b1d02",
+  "hash_full": "0137033b0daa5ba287c073adcb37990b0333fa26f7a04b8f1c90886acc024e9b",
+  "generated_at": "2026-12-01T09:00:00Z",
+  "config_home_label": "config",
+  "tier": "T1",
+  "tier_reason": null
+ },
+ "counts": {
+  "agents": 53,
+  "builtins": 2,
+  "skills": 68,
+  "mcp_servers": 8,
+  "express": 7,
+  "bars_drawn": 10,
+  "bars_total": 10
+ },
+ "geometry": {
+  "units": "px",
+  "grid_px": 8,
+  "width": 3848,
+  "height": 992,
+  "column_order": "baseline",
+  "bar_columns": 5,
+  "labels_in_list": 0,
+  "arm_sets": {
+   "station": {
+    "arms": 22,
+    "routed": 22,
+    "crossings_avg": 0.18,
+    "crossings_max": 1,
+    "bends_max": 1,
+    "expansions_max": 4041,
+    "hops": 10
+   },
+   "lane": {
+    "arms": 22,
+    "routed": 22,
+    "crossings_avg": 0,
+    "crossings_max": 0,
+    "bends_max": 1,
+    "expansions_max": 24,
+    "hops": 10
+   }
+  },
+  "crossings": {
+   "station": [
+    {
+     "x": 1416,
+     "y": 224,
+     "arms": [
+      "R2|pkgbeta.lead-19|I4",
+      "R2|pkgbeta.review-20|I9"
+     ]
+    },
+    {
+     "x": 1416,
+     "y": 352,
+     "arms": [
+      "R3|pkgdelta.probe-32|I1",
+      "R3|pkgdelta.trace-34|I10"
+     ]
+    }
+   ],
+   "lane": []
+  }
+ },
+ "routes": [
+  {
+   "id": "R1",
+   "order": 1,
+   "kind": "dept",
+   "terminus": "pkgalpha",
+   "empty": false,
+   "station_count": 17,
+   "express_count": 2,
+   "model_mix_line": "opus 5 · glm-3-flash 4 · gpt-6-mini 4 · haiku 4",
+   "stations": [
+    {
+     "id": "pkgalpha.audit-09",
+     "identity": "audit-09",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgalpha/audit-09.md:name",
+     "description": "Synthetic fixture agent audit-09.",
+     "skills": [
+      "syn-skill-11"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 288,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "audit-09"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.build-03",
+     "identity": "build-03",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgalpha/build-03.md:name",
+     "description": "Synthetic fixture agent build-03.",
+     "skills": [
+      "syn-skill-25"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 488,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "build-03"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.check-05",
+     "identity": "check-05",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgalpha/check-05.md:name",
+     "description": "Synthetic fixture agent check-05.",
+     "skills": [
+      "syn-skill-32",
+      "syn-skill-61"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 688,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "check-05"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.draft-08",
+     "identity": "draft-08",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgalpha/draft-08.md:name",
+     "description": "Synthetic fixture agent draft-08.",
+     "skills": [
+      "syn-skill-08"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 1032,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "draft-08"
+     },
+     "arms_station": [
+      "R1|pkgalpha.draft-08|I8"
+     ]
+    },
+    {
+     "id": "pkgalpha.index-13",
+     "identity": "index-13",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgalpha/index-13.md:name",
+     "description": "Synthetic fixture agent index-13.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 1232,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "index-13"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.label-12",
+     "identity": "label-12",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgalpha/label-12.md:name",
+     "description": "Synthetic fixture agent label-12.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 1432,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "label-12"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.lead-01",
+     "identity": "lead-01",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": true,
+     "provenance": "agents/pkgalpha/lead-01.md:name",
+     "description": "Synthetic fixture agent lead-01.",
+     "skills": [
+      "syn-skill-01",
+      "syn-skill-11",
+      "syn-missing-skill"
+     ],
+     "tools": "read, bash, subagent",
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 1632,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "lead-01"
+     },
+     "arms_station": [
+      "R1|pkgalpha.lead-01|I3"
+     ]
+    },
+    {
+     "id": "pkgalpha.merge-15",
+     "identity": "merge-15",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgalpha/merge-15.md:name",
+     "description": "Synthetic fixture agent merge-15.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1824,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 1832,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "merge-15"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.plan-07",
+     "identity": "plan-07",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgalpha/plan-07.md:name",
+     "description": "Synthetic fixture agent plan-07.",
+     "skills": [
+      "syn-skill-07"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 2024,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "above",
+      "x": 2032,
+      "y": 8,
+      "w": 128,
+      "h": 32,
+      "text": "plan-07"
+     },
+     "arms_station": [
+      "R1|pkgalpha.plan-07|I2"
+     ]
+    },
+    {
+     "id": "pkgalpha.probe-14",
+     "identity": "probe-14",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgalpha/probe-14.md:name",
+     "description": "Synthetic fixture agent probe-14.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 2224,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 2232,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "probe-14"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.review-02",
+     "identity": "review-02",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": true,
+     "provenance": "agents/pkgalpha/review-02.md:name",
+     "description": "Synthetic fixture agent review-02.",
+     "skills": [
+      "syn-skill-11",
+      "syn-skill-18"
+     ],
+     "tools": "read, bash, subagent",
+     "list_only": false,
+     "tick": {
+      "x": 2424,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 2432,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "review-02"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.route-11",
+     "identity": "route-11",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgalpha/route-11.md:name",
+     "description": "Synthetic fixture agent route-11.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 2624,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 2632,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "route-11"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.scan-06",
+     "identity": "scan-06",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgalpha/scan-06.md:name",
+     "description": "Synthetic fixture agent scan-06.",
+     "skills": [
+      "syn-skill-68"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 2824,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 2832,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "scan-06"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.shape-17",
+     "identity": "shape-17",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgalpha/shape-17.md:name",
+     "description": "Synthetic fixture agent shape-17.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 3024,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 3032,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "shape-17"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.sync-10",
+     "identity": "sync-10",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgalpha/sync-10.md:name",
+     "description": "Synthetic fixture agent sync-10.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 3224,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 3232,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "sync-10"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.trace-16",
+     "identity": "trace-16",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgalpha/trace-16.md:name",
+     "description": "Synthetic fixture agent trace-16.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 3424,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 3432,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "trace-16"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgalpha.write-04",
+     "identity": "write-04",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgalpha/write-04.md:name",
+     "description": "Synthetic fixture agent write-04.",
+     "skills": [
+      "syn-skill-32"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 3624,
+      "y0": 40,
+      "y1": 56
+     },
+     "label": {
+      "side": "below",
+      "x": 3632,
+      "y": 56,
+      "w": 128,
+      "h": 32,
+      "text": "write-04"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 48,
+    "x0": 224,
+    "x1": 3824
+   },
+   "header": {
+    "x": 24,
+    "y": 24,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": [
+    "R1|lane|I2",
+    "R1|lane|I3",
+    "R1|lane|I8"
+   ]
+  },
+  {
+   "id": "R2",
+   "order": 2,
+   "kind": "dept",
+   "terminus": "pkgbeta",
+   "empty": false,
+   "station_count": 12,
+   "express_count": 1,
+   "model_mix_line": "glm-3-flash 3 · gpt-6-mini 3 · haiku 3 · opus 3",
+   "stations": [
+    {
+     "id": "pkgbeta.audit-27",
+     "identity": "audit-27",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgbeta/audit-27.md:name",
+     "description": "Synthetic fixture agent audit-27.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "audit-27"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgbeta.build-21",
+     "identity": "build-21",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgbeta/build-21.md:name",
+     "description": "Synthetic fixture agent build-21.",
+     "skills": [
+      "syn-skill-26",
+      "syn-skill-33"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 632,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "build-21"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgbeta.check-23",
+     "identity": "check-23",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgbeta/check-23.md:name",
+     "description": "Synthetic fixture agent check-23.",
+     "skills": [
+      "syn-skill-12"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 864,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "check-23"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgbeta.draft-26",
+     "identity": "draft-26",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgbeta/draft-26.md:name",
+     "description": "Synthetic fixture agent draft-26.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 1064,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "draft-26"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgbeta.forge-18",
+     "identity": "forge-18",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": true,
+     "provenance": "agents/pkgbeta/forge-18.md:name",
+     "description": "Synthetic fixture agent forge-18.",
+     "skills": [
+      "syn-skill-01",
+      "syn-skill-12"
+     ],
+     "tools": "read, bash, subagent",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 1232,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "forge-18"
+     },
+     "arms_station": [
+      "R2|pkgbeta.forge-18|I3"
+     ]
+    },
+    {
+     "id": "pkgbeta.lead-19",
+     "identity": "lead-19",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgbeta/lead-19.md:name",
+     "description": "Synthetic fixture agent lead-19.",
+     "skills": [
+      "syn-skill-02",
+      "syn-skill-08",
+      "syn-skill-19"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 1464,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "lead-19"
+     },
+     "arms_station": [
+      "R2|pkgbeta.lead-19|I4",
+      "R2|pkgbeta.lead-19|I8"
+     ]
+    },
+    {
+     "id": "pkgbeta.plan-25",
+     "identity": "plan-25",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgbeta/plan-25.md:name",
+     "description": "Synthetic fixture agent plan-25.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 1632,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "plan-25"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgbeta.review-20",
+     "identity": "review-20",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgbeta/review-20.md:name",
+     "description": "Synthetic fixture agent review-20.",
+     "skills": [
+      "syn-skill-09",
+      "syn-skill-26"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1824,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "above",
+      "x": 1832,
+      "y": 136,
+      "w": 128,
+      "h": 32,
+      "text": "review-20"
+     },
+     "arms_station": [
+      "R2|pkgbeta.review-20|I9"
+     ]
+    },
+    {
+     "id": "pkgbeta.route-29",
+     "identity": "route-29",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgbeta/route-29.md:name",
+     "description": "Synthetic fixture agent route-29.",
+     "skills": [],
+     "tools": "",
+     "list_only": false,
+     "tick": {
+      "x": 2024,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 2032,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "route-29"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgbeta.scan-24",
+     "identity": "scan-24",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgbeta/scan-24.md:name",
+     "description": "Synthetic fixture agent scan-24.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 2224,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 2232,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "scan-24"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgbeta.sync-28",
+     "identity": "sync-28",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgbeta/sync-28.md:name",
+     "description": "Synthetic fixture agent sync-28.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 2424,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 2432,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "sync-28"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgbeta.write-22",
+     "identity": "write-22",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgbeta/write-22.md:name",
+     "description": "Synthetic fixture agent write-22.",
+     "skills": [
+      "syn-skill-62"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 2624,
+      "y0": 168,
+      "y1": 184
+     },
+     "label": {
+      "side": "below",
+      "x": 2632,
+      "y": 184,
+      "w": 128,
+      "h": 32,
+      "text": "write-22"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 176,
+    "x0": 224,
+    "x1": 3824
+   },
+   "header": {
+    "x": 24,
+    "y": 152,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "arms_lane": [
+    "R2|lane|I3",
+    "R2|lane|I4",
+    "R2|lane|I8",
+    "R2|lane|I9"
+   ]
+  },
+  {
+   "id": "R3",
+   "order": 3,
+   "kind": "dept",
+   "terminus": "pkgdelta",
+   "empty": false,
+   "station_count": 9,
+   "express_count": 1,
+   "model_mix_line": "haiku 3 · glm-3-flash 2 · gpt-6-mini 2 · opus 2",
+   "stations": [
+    {
+     "id": "pkgdelta.forge-36",
+     "identity": "forge-36",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgdelta/forge-36.md:name",
+     "description": "Synthetic fixture agent forge-36.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 288,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "forge-36"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgdelta.index-31",
+     "identity": "index-31",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgdelta/index-31.md:name",
+     "description": "Synthetic fixture agent index-31.",
+     "skills": [
+      "syn-skill-02",
+      "syn-skill-20"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 488,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "index-31"
+     },
+     "arms_station": [
+      "R3|pkgdelta.index-31|I4"
+     ]
+    },
+    {
+     "id": "pkgdelta.label-30",
+     "identity": "label-30",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": true,
+     "provenance": "agents/pkgdelta/label-30.md:name",
+     "description": "Synthetic fixture agent label-30.",
+     "skills": [
+      "syn-skill-13",
+      "syn-skill-63"
+     ],
+     "tools": "read, bash, subagent",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 688,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "label-30"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgdelta.lead-37",
+     "identity": "lead-37",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgdelta/lead-37.md:name",
+     "description": "Synthetic fixture agent lead-37.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1032,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "lead-37"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgdelta.merge-33",
+     "identity": "merge-33",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgdelta/merge-33.md:name",
+     "description": "Synthetic fixture agent merge-33.",
+     "skills": [
+      "syn-skill-09",
+      "syn-skill-34"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1232,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "merge-33"
+     },
+     "arms_station": [
+      "R3|pkgdelta.merge-33|I9"
+     ]
+    },
+    {
+     "id": "pkgdelta.probe-32",
+     "identity": "probe-32",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgdelta/probe-32.md:name",
+     "description": "Synthetic fixture agent probe-32.",
+     "skills": [
+      "syn-skill-03",
+      "syn-skill-20",
+      "syn-skill-27"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "above",
+      "x": 1432,
+      "y": 264,
+      "w": 128,
+      "h": 32,
+      "text": "probe-32"
+     },
+     "arms_station": [
+      "R3|pkgdelta.probe-32|I1"
+     ]
+    },
+    {
+     "id": "pkgdelta.review-38",
+     "identity": "review-38",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgdelta/review-38.md:name",
+     "description": "Synthetic fixture agent review-38.",
+     "skills": [],
+     "tools": null,
+     "list_only": false,
+     "tick": {
+      "x": 1624,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1632,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "review-38"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgdelta.shape-35",
+     "identity": "shape-35",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgdelta/shape-35.md:name",
+     "description": "Synthetic fixture agent shape-35.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1824,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "below",
+      "x": 1832,
+      "y": 312,
+      "w": 128,
+      "h": 32,
+      "text": "shape-35"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgdelta.trace-34",
+     "identity": "trace-34",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgdelta/trace-34.md:name",
+     "description": "Synthetic fixture agent trace-34.",
+     "skills": [
+      "syn-skill-10",
+      "syn-skill-63"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 2024,
+      "y0": 296,
+      "y1": 312
+     },
+     "label": {
+      "side": "above",
+      "x": 2032,
+      "y": 264,
+      "w": 128,
+      "h": 32,
+      "text": "trace-34"
+     },
+     "arms_station": [
+      "R3|pkgdelta.trace-34|I10"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 304,
+    "x0": 224,
+    "x1": 3824
+   },
+   "header": {
+    "x": 24,
+    "y": 280,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "arms_lane": [
+    "R3|lane|I1",
+    "R3|lane|I10",
+    "R3|lane|I4",
+    "R3|lane|I9"
+   ]
+  },
+  {
+   "id": "R4",
+   "order": 4,
+   "kind": "dept",
+   "terminus": "pkgepsilon",
+   "empty": false,
+   "station_count": 4,
+   "express_count": 1,
+   "model_mix_line": "glm-3-flash 1 · gpt-6-mini 1 · haiku 1 · opus 1",
+   "stations": [
+    {
+     "id": "pkgepsilon.build-39",
+     "identity": "build-39",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": true,
+     "provenance": "agents/pkgepsilon/build-39.md:name",
+     "description": "Synthetic fixture agent build-39.",
+     "skills": [
+      "syn-skill-04",
+      "syn-skill-10",
+      "syn-skill-14",
+      "syn-skill-35"
+     ],
+     "tools": "read, bash, subagent",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 464,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "build-39"
+     },
+     "arms_station": [
+      "R4|pkgepsilon.build-39|I10",
+      "R4|pkgepsilon.build-39|I5"
+     ]
+    },
+    {
+     "id": "pkgepsilon.check-41",
+     "identity": "check-41",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkgepsilon/check-41.md:name",
+     "description": "Synthetic fixture agent check-41.",
+     "skills": [
+      "syn-skill-03",
+      "syn-skill-28"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 632,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "check-41"
+     },
+     "arms_station": [
+      "R4|pkgepsilon.check-41|I1"
+     ]
+    },
+    {
+     "id": "pkgepsilon.scan-42",
+     "identity": "scan-42",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgepsilon/scan-42.md:name",
+     "description": "Synthetic fixture agent scan-42.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 864,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "scan-42"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkgepsilon.write-40",
+     "identity": "write-40",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkgepsilon/write-40.md:name",
+     "description": "Synthetic fixture agent write-40.",
+     "skills": [
+      "syn-skill-14",
+      "syn-skill-21",
+      "syn-skill-35",
+      "syn-skill-64"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 424,
+      "y1": 440
+     },
+     "label": {
+      "side": "below",
+      "x": 1032,
+      "y": 440,
+      "w": 128,
+      "h": 32,
+      "text": "write-40"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 432,
+    "x0": 224,
+    "x1": 3824
+   },
+   "header": {
+    "x": 24,
+    "y": 408,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I1"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I1"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "arms_lane": [
+    "R4|lane|I1",
+    "R4|lane|I10",
+    "R4|lane|I5"
+   ]
+  },
+  {
+   "id": "R5",
+   "order": 5,
+   "kind": "dept",
+   "terminus": "pkggamma",
+   "empty": false,
+   "station_count": 3,
+   "express_count": 1,
+   "model_mix_line": "glm-3-flash 1 · gpt-6-mini 1 · opus 1",
+   "stations": [
+    {
+     "id": "pkggamma.audit-45",
+     "identity": "audit-45",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/pkggamma/audit-45.md:name",
+     "description": "Synthetic fixture agent audit-45.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": {
+      "side": "below",
+      "x": 288,
+      "y": 568,
+      "w": 128,
+      "h": 32,
+      "text": "audit-45"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "pkggamma.draft-44",
+     "identity": "draft-44",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/pkggamma/draft-44.md:name",
+     "description": "Synthetic fixture agent draft-44.",
+     "skills": [
+      "syn-skill-04",
+      "syn-skill-22",
+      "syn-skill-29",
+      "syn-skill-36"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": {
+      "side": "below",
+      "x": 488,
+      "y": 568,
+      "w": 128,
+      "h": 32,
+      "text": "draft-44"
+     },
+     "arms_station": [
+      "R5|pkggamma.draft-44|I5"
+     ]
+    },
+    {
+     "id": "pkggamma.plan-43",
+     "identity": "plan-43",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": true,
+     "provenance": "agents/pkggamma/plan-43.md:name",
+     "description": "Synthetic fixture agent plan-43.",
+     "skills": [
+      "syn-skill-05",
+      "syn-skill-15",
+      "syn-skill-29",
+      "syn-skill-65"
+     ],
+     "tools": "read, bash, subagent",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 552,
+      "y1": 568
+     },
+     "label": {
+      "side": "above",
+      "x": 688,
+      "y": 520,
+      "w": 128,
+      "h": 32,
+      "text": "plan-43"
+     },
+     "arms_station": [
+      "R5|pkggamma.plan-43|I6"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 560,
+    "x0": 224,
+    "x1": 3824
+   },
+   "header": {
+    "x": 24,
+    "y": 536,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I1"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I1"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "arms_lane": [
+    "R5|lane|I5",
+    "R5|lane|I6"
+   ]
+  },
+  {
+   "id": "R6",
+   "order": 6,
+   "kind": "dept",
+   "terminus": "pkgzeta",
+   "empty": false,
+   "station_count": 2,
+   "express_count": 0,
+   "model_mix_line": "glm-3-flash 1 · haiku 1",
+   "stations": [
+    {
+     "id": "pkgzeta.route-47",
+     "identity": "route-47",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/pkgzeta/route-47.md:name",
+     "description": "Synthetic fixture agent route-47.",
+     "skills": [
+      "syn-skill-06",
+      "syn-skill-23",
+      "syn-skill-37",
+      "syn-skill-66"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "above",
+      "x": 288,
+      "y": 648,
+      "w": 128,
+      "h": 32,
+      "text": "route-47"
+     },
+     "arms_station": [
+      "R6|pkgzeta.route-47|I7"
+     ]
+    },
+    {
+     "id": "pkgzeta.sync-46",
+     "identity": "sync-46",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/pkgzeta/sync-46.md:name",
+     "description": "Synthetic fixture agent sync-46.",
+     "skills": [
+      "syn-skill-05",
+      "syn-skill-16",
+      "syn-skill-23",
+      "syn-skill-30",
+      "syn-skill-66"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 680,
+      "y1": 696
+     },
+     "label": {
+      "side": "below",
+      "x": 632,
+      "y": 696,
+      "w": 128,
+      "h": 32,
+      "text": "sync-46"
+     },
+     "arms_station": [
+      "R6|pkgzeta.sync-46|I6"
+     ]
+    }
+   ],
+   "lane": {
+    "y": 688,
+    "x0": 224,
+    "x1": 3824
+   },
+   "header": {
+    "x": 24,
+    "y": 664,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I1"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I1"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "arms_lane": [
+    "R6|lane|I6",
+    "R6|lane|I7"
+   ]
+  },
+  {
+   "id": "R7",
+   "order": 7,
+   "kind": "unpackaged",
+   "terminus": "unpackaged",
+   "empty": false,
+   "station_count": 6,
+   "express_count": 1,
+   "model_mix_line": "gpt-6-mini 2 · opus 2 · glm-3-flash 1 · haiku 1",
+   "stations": [
+    {
+     "id": "index-49",
+     "identity": "index-49",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/index-49.md:name",
+     "description": "Synthetic fixture agent index-49.",
+     "skills": [
+      "syn-skill-06",
+      "syn-skill-17",
+      "syn-skill-24"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "below",
+      "x": 288,
+      "y": 824,
+      "w": 128,
+      "h": 32,
+      "text": "index-49"
+     },
+     "arms_station": [
+      "R7|index-49|I7"
+     ]
+    },
+    {
+     "id": "label-48",
+     "identity": "label-48",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": true,
+     "provenance": "agents/label-48.md:name",
+     "description": "Synthetic fixture agent label-48.",
+     "skills": [
+      "syn-skill-17",
+      "syn-skill-38",
+      "syn-skill-67",
+      "syn-data-visualization"
+     ],
+     "tools": "read, bash, subagent",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "below",
+      "x": 632,
+      "y": 824,
+      "w": 128,
+      "h": 32,
+      "text": "label-48"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "merge-51",
+     "identity": "merge-51",
+     "model": "fixture-provider/glm-3-flash",
+     "thinking": "low",
+     "express": false,
+     "provenance": "agents/merge-51.md:name",
+     "description": "Synthetic fixture agent merge-51.",
+     "skills": [
+      "syn-skill-38"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 824,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "below",
+      "x": 864,
+      "y": 824,
+      "w": 128,
+      "h": 32,
+      "text": "merge-51"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "probe-50",
+     "identity": "probe-50",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "medium",
+     "express": false,
+     "provenance": "agents/probe-50.md:name",
+     "description": "Synthetic fixture agent probe-50.",
+     "skills": [
+      "syn-skill-07",
+      "syn-skill-31"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1024,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "above",
+      "x": 1032,
+      "y": 776,
+      "w": 128,
+      "h": 32,
+      "text": "probe-50"
+     },
+     "arms_station": [
+      "R7|probe-50|I2"
+     ]
+    },
+    {
+     "id": "shape-53",
+     "identity": "shape-53",
+     "model": "fixture-provider/claude-opus-9",
+     "thinking": "high",
+     "express": false,
+     "provenance": "agents/shape-53.md:name",
+     "description": "Synthetic fixture agent shape-53.",
+     "skills": [],
+     "tools": null,
+     "list_only": false,
+     "tick": {
+      "x": 1224,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "below",
+      "x": 1232,
+      "y": 824,
+      "w": 128,
+      "h": 32,
+      "text": "shape-53"
+     },
+     "arms_station": []
+    },
+    {
+     "id": "trace-52",
+     "identity": "trace-52",
+     "model": "fixture-provider/gpt-6-mini",
+     "thinking": "off",
+     "express": false,
+     "provenance": "agents/trace-52.md:name",
+     "description": "Synthetic fixture agent trace-52.",
+     "skills": [],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 1424,
+      "y0": 808,
+      "y1": 824
+     },
+     "label": {
+      "side": "below",
+      "x": 1432,
+      "y": 824,
+      "w": 128,
+      "h": 32,
+      "text": "trace-52"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 816,
+    "x0": 224,
+    "x1": 3824
+   },
+   "header": {
+    "x": 24,
+    "y": 792,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I1"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "hops_lane": [
+    {
+     "x": 448,
+     "by": "bar",
+     "ref": "I1"
+    },
+    {
+     "x": 848,
+     "by": "bar",
+     "ref": "I2"
+    }
+   ],
+   "arms_lane": [
+    "R7|lane|I2",
+    "R7|lane|I7"
+   ]
+  },
+  {
+   "id": "R8",
+   "order": 8,
+   "kind": "builtin",
+   "terminus": "builtin",
+   "empty": false,
+   "station_count": 2,
+   "express_count": 0,
+   "model_mix_line": "haiku 2",
+   "stations": [
+    {
+     "id": "oracle",
+     "identity": "oracle",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "high",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/oracle.md:name",
+     "description": "Synthetic builtin oracle.",
+     "skills": [
+      "syn-skill-03",
+      "syn-skill-07"
+     ],
+     "tools": "read, grep, find, ls, bash",
+     "list_only": false,
+     "tick": {
+      "x": 424,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 432,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "oracle"
+     },
+     "arms_station": [
+      "R8|oracle|I1",
+      "R8|oracle|I2"
+     ]
+    },
+    {
+     "id": "reviewer",
+     "identity": "reviewer",
+     "model": "fixture-provider/claude-haiku-2",
+     "thinking": "high",
+     "express": false,
+     "provenance": "npm/node_modules/pi-subagents/agents/reviewer.md:name",
+     "description": "Synthetic builtin reviewer.",
+     "skills": [],
+     "tools": "read, grep, find, ls, contact_supervisor",
+     "list_only": false,
+     "tick": {
+      "x": 624,
+      "y0": 936,
+      "y1": 952
+     },
+     "label": {
+      "side": "below",
+      "x": 632,
+      "y": 952,
+      "w": 128,
+      "h": 32,
+      "text": "reviewer"
+     },
+     "arms_station": []
+    }
+   ],
+   "lane": {
+    "y": 944,
+    "x0": 224,
+    "x1": 3824
+   },
+   "header": {
+    "x": 24,
+    "y": 920,
+    "w": 200,
+    "h": 48
+   },
+   "hops_station": [],
+   "hops_lane": [],
+   "arms_lane": [
+    "R8|lane|I1",
+    "R8|lane|I2"
+   ]
+  }
+ ],
+ "bars": [
+  {
+   "id": "I1",
+   "agent_count": 3,
+   "dept_count": 3,
+   "kind": "skill",
+   "name": "syn-skill-03",
+   "provenance": "skills/syn-skill-03/SKILL.md",
+   "segment": {
+    "x1": 448,
+    "y1": 304,
+    "x2": 448,
+    "y2": 944
+   },
+   "label": {
+    "x": 456,
+    "y": 344,
+    "w": 24,
+    "h": 16,
+    "text": "I1 · 3"
+   },
+   "arms": [
+    "R3|lane|I1",
+    "R3|pkgdelta.probe-32|I1",
+    "R4|lane|I1",
+    "R4|pkgepsilon.check-41|I1",
+    "R8|lane|I1",
+    "R8|oracle|I1"
+   ]
+  },
+  {
+   "id": "I2",
+   "agent_count": 3,
+   "dept_count": 3,
+   "kind": "skill",
+   "name": "syn-skill-07",
+   "provenance": "skills/syn-skill-07/SKILL.md",
+   "segment": {
+    "x1": 848,
+    "y1": 48,
+    "x2": 848,
+    "y2": 944
+   },
+   "label": {
+    "x": 856,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I2 · 3"
+   },
+   "arms": [
+    "R1|lane|I2",
+    "R1|pkgalpha.plan-07|I2",
+    "R7|lane|I2",
+    "R7|probe-50|I2",
+    "R8|lane|I2",
+    "R8|oracle|I2"
+   ]
+  },
+  {
+   "id": "I3",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-skill-01",
+   "provenance": "skills/syn-skill-01/SKILL.md",
+   "segment": {
+    "x1": 648,
+    "y1": 48,
+    "x2": 648,
+    "y2": 176
+   },
+   "label": {
+    "x": 656,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I3 · 2"
+   },
+   "arms": [
+    "R1|lane|I3",
+    "R1|pkgalpha.lead-01|I3",
+    "R2|lane|I3",
+    "R2|pkgbeta.forge-18|I3"
+   ]
+  },
+  {
+   "id": "I4",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-skill-02",
+   "provenance": "skills/syn-skill-02/SKILL.md",
+   "segment": {
+    "x1": 248,
+    "y1": 176,
+    "x2": 248,
+    "y2": 304
+   },
+   "label": {
+    "x": 256,
+    "y": 216,
+    "w": 24,
+    "h": 16,
+    "text": "I4 · 2"
+   },
+   "arms": [
+    "R2|lane|I4",
+    "R2|pkgbeta.lead-19|I4",
+    "R3|lane|I4",
+    "R3|pkgdelta.index-31|I4"
+   ]
+  },
+  {
+   "id": "I5",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-skill-04",
+   "provenance": "skills/syn-skill-04/SKILL.md",
+   "segment": {
+    "x1": 248,
+    "y1": 432,
+    "x2": 248,
+    "y2": 560
+   },
+   "label": {
+    "x": 256,
+    "y": 472,
+    "w": 24,
+    "h": 16,
+    "text": "I5 · 2"
+   },
+   "arms": [
+    "R4|lane|I5",
+    "R4|pkgepsilon.build-39|I5",
+    "R5|lane|I5",
+    "R5|pkggamma.draft-44|I5"
+   ]
+  },
+  {
+   "id": "I6",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-skill-05",
+   "provenance": "skills/syn-skill-05/SKILL.md",
+   "segment": {
+    "x1": 648,
+    "y1": 560,
+    "x2": 648,
+    "y2": 688
+   },
+   "label": {
+    "x": 656,
+    "y": 600,
+    "w": 24,
+    "h": 16,
+    "text": "I6 · 2"
+   },
+   "arms": [
+    "R5|lane|I6",
+    "R5|pkggamma.plan-43|I6",
+    "R6|lane|I6",
+    "R6|pkgzeta.sync-46|I6"
+   ]
+  },
+  {
+   "id": "I7",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-skill-06",
+   "provenance": "skills/syn-skill-06/SKILL.md",
+   "segment": {
+    "x1": 248,
+    "y1": 688,
+    "x2": 248,
+    "y2": 816
+   },
+   "label": {
+    "x": 256,
+    "y": 728,
+    "w": 24,
+    "h": 16,
+    "text": "I7 · 2"
+   },
+   "arms": [
+    "R6|lane|I7",
+    "R6|pkgzeta.route-47|I7",
+    "R7|index-49|I7",
+    "R7|lane|I7"
+   ]
+  },
+  {
+   "id": "I8",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-skill-08",
+   "provenance": "skills/syn-skill-08/SKILL.md",
+   "segment": {
+    "x1": 448,
+    "y1": 48,
+    "x2": 448,
+    "y2": 176
+   },
+   "label": {
+    "x": 456,
+    "y": 88,
+    "w": 24,
+    "h": 16,
+    "text": "I8 · 2"
+   },
+   "arms": [
+    "R1|lane|I8",
+    "R1|pkgalpha.draft-08|I8",
+    "R2|lane|I8",
+    "R2|pkgbeta.lead-19|I8"
+   ]
+  },
+  {
+   "id": "I9",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-skill-09",
+   "provenance": "skills/syn-skill-09/SKILL.md",
+   "segment": {
+    "x1": 1048,
+    "y1": 176,
+    "x2": 1048,
+    "y2": 304
+   },
+   "label": {
+    "x": 1016,
+    "y": 216,
+    "w": 24,
+    "h": 16,
+    "text": "I9 · 2"
+   },
+   "arms": [
+    "R2|lane|I9",
+    "R2|pkgbeta.review-20|I9",
+    "R3|lane|I9",
+    "R3|pkgdelta.merge-33|I9"
+   ]
+  },
+  {
+   "id": "I10",
+   "agent_count": 2,
+   "dept_count": 2,
+   "kind": "skill",
+   "name": "syn-skill-10",
+   "provenance": "skills/syn-skill-10/SKILL.md",
+   "segment": {
+    "x1": 648,
+    "y1": 304,
+    "x2": 648,
+    "y2": 432
+   },
+   "label": {
+    "x": 656,
+    "y": 376,
+    "w": 32,
+    "h": 16,
+    "text": "I10 · 2"
+   },
+   "arms": [
+    "R3|lane|I10",
+    "R3|pkgdelta.trace-34|I10",
+    "R4|lane|I10",
+    "R4|pkgepsilon.build-39|I10"
+   ]
+  }
+ ],
+ "arms": [
+  {
+   "id": "R1|lane|I2",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I2",
+   "path": [
+    [
+     840,
+     56
+    ],
+    [
+     840,
+     64
+    ],
+    [
+     848,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I3",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I3",
+   "path": [
+    [
+     640,
+     56
+    ],
+    [
+     640,
+     64
+    ],
+    [
+     648,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|lane|I8",
+   "from": {
+    "route": "R1",
+    "station": null
+   },
+   "to": "I8",
+   "path": [
+    [
+     440,
+     56
+    ],
+    [
+     440,
+     64
+    ],
+    [
+     448,
+     64
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R1|pkgalpha.draft-08|I8",
+   "from": {
+    "route": "R1",
+    "station": "pkgalpha.draft-08"
+   },
+   "to": "I8",
+   "path": [
+    [
+     1016,
+     56
+    ],
+    [
+     1016,
+     112
+    ],
+    [
+     448,
+     112
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 112,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 648,
+     "y": 112,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|pkgalpha.lead-01|I3",
+   "from": {
+    "route": "R1",
+    "station": "pkgalpha.lead-01"
+   },
+   "to": "I3",
+   "path": [
+    [
+     1616,
+     56
+    ],
+    [
+     1616,
+     120
+    ],
+    [
+     648,
+     120
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 120,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R1|pkgalpha.plan-07|I2",
+   "from": {
+    "route": "R1",
+    "station": "pkgalpha.plan-07"
+   },
+   "to": "I2",
+   "path": [
+    [
+     2016,
+     56
+    ],
+    [
+     2016,
+     128
+    ],
+    [
+     848,
+     128
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I3",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I3",
+   "path": [
+    [
+     640,
+     168
+    ],
+    [
+     640,
+     160
+    ],
+    [
+     648,
+     160
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I4",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I4",
+   "path": [
+    [
+     240,
+     184
+    ],
+    [
+     240,
+     192
+    ],
+    [
+     248,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I8",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I8",
+   "path": [
+    [
+     440,
+     168
+    ],
+    [
+     440,
+     160
+    ],
+    [
+     448,
+     160
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|lane|I9",
+   "from": {
+    "route": "R2",
+    "station": null
+   },
+   "to": "I9",
+   "path": [
+    [
+     1040,
+     184
+    ],
+    [
+     1040,
+     192
+    ],
+    [
+     1048,
+     192
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R2|pkgbeta.forge-18|I3",
+   "from": {
+    "route": "R2",
+    "station": "pkgbeta.forge-18"
+   },
+   "to": "I3",
+   "path": [
+    [
+     1216,
+     168
+    ],
+    [
+     1216,
+     160
+    ],
+    [
+     648,
+     160
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 160,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|pkgbeta.lead-19|I4",
+   "from": {
+    "route": "R2",
+    "station": "pkgbeta.lead-19"
+   },
+   "to": "I4",
+   "path": [
+    [
+     1416,
+     184
+    ],
+    [
+     1416,
+     240
+    ],
+    [
+     248,
+     240
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1048,
+     "y": 240,
+     "with": "I9",
+     "kind": "bar"
+    },
+    {
+     "x": 848,
+     "y": 240,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|pkgbeta.lead-19|I8",
+   "from": {
+    "route": "R2",
+    "station": "pkgbeta.lead-19"
+   },
+   "to": "I8",
+   "path": [
+    [
+     1416,
+     168
+    ],
+    [
+     1416,
+     152
+    ],
+    [
+     448,
+     152
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 152,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 648,
+     "y": 152,
+     "with": "I3",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R2|pkgbeta.review-20|I9",
+   "from": {
+    "route": "R2",
+    "station": "pkgbeta.review-20"
+   },
+   "to": "I9",
+   "path": [
+    [
+     1816,
+     184
+    ],
+    [
+     1816,
+     224
+    ],
+    [
+     1048,
+     224
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1416,
+     "y": 224,
+     "with": "R2|pkgbeta.lead-19|I4",
+     "kind": "arm"
+    }
+   ]
+  },
+  {
+   "id": "R3|lane|I1",
+   "from": {
+    "route": "R3",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     440,
+     312
+    ],
+    [
+     440,
+     320
+    ],
+    [
+     448,
+     320
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|lane|I10",
+   "from": {
+    "route": "R3",
+    "station": null
+   },
+   "to": "I10",
+   "path": [
+    [
+     640,
+     312
+    ],
+    [
+     640,
+     320
+    ],
+    [
+     648,
+     320
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|lane|I4",
+   "from": {
+    "route": "R3",
+    "station": null
+   },
+   "to": "I4",
+   "path": [
+    [
+     240,
+     296
+    ],
+    [
+     240,
+     288
+    ],
+    [
+     248,
+     288
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|lane|I9",
+   "from": {
+    "route": "R3",
+    "station": null
+   },
+   "to": "I9",
+   "path": [
+    [
+     1040,
+     296
+    ],
+    [
+     1040,
+     288
+    ],
+    [
+     1048,
+     288
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|pkgdelta.index-31|I4",
+   "from": {
+    "route": "R3",
+    "station": "pkgdelta.index-31"
+   },
+   "to": "I4",
+   "path": [
+    [
+     616,
+     296
+    ],
+    [
+     616,
+     288
+    ],
+    [
+     248,
+     288
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|pkgdelta.merge-33|I9",
+   "from": {
+    "route": "R3",
+    "station": "pkgdelta.merge-33"
+   },
+   "to": "I9",
+   "path": [
+    [
+     1216,
+     296
+    ],
+    [
+     1216,
+     288
+    ],
+    [
+     1048,
+     288
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R3|pkgdelta.probe-32|I1",
+   "from": {
+    "route": "R3",
+    "station": "pkgdelta.probe-32"
+   },
+   "to": "I1",
+   "path": [
+    [
+     1416,
+     312
+    ],
+    [
+     1416,
+     368
+    ],
+    [
+     448,
+     368
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 848,
+     "y": 368,
+     "with": "I2",
+     "kind": "bar"
+    },
+    {
+     "x": 648,
+     "y": 368,
+     "with": "I10",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R3|pkgdelta.trace-34|I10",
+   "from": {
+    "route": "R3",
+    "station": "pkgdelta.trace-34"
+   },
+   "to": "I10",
+   "path": [
+    [
+     2016,
+     312
+    ],
+    [
+     2016,
+     352
+    ],
+    [
+     648,
+     352
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 1416,
+     "y": 352,
+     "with": "R3|pkgdelta.probe-32|I1",
+     "kind": "arm"
+    },
+    {
+     "x": 848,
+     "y": 352,
+     "with": "I2",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|lane|I1",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     440,
+     424
+    ],
+    [
+     440,
+     416
+    ],
+    [
+     448,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I10",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I10",
+   "path": [
+    [
+     640,
+     424
+    ],
+    [
+     640,
+     416
+    ],
+    [
+     648,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|lane|I5",
+   "from": {
+    "route": "R4",
+    "station": null
+   },
+   "to": "I5",
+   "path": [
+    [
+     240,
+     440
+    ],
+    [
+     240,
+     448
+    ],
+    [
+     248,
+     448
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|pkgepsilon.build-39|I10",
+   "from": {
+    "route": "R4",
+    "station": "pkgepsilon.build-39"
+   },
+   "to": "I10",
+   "path": [
+    [
+     432,
+     424
+    ],
+    [
+     432,
+     408
+    ],
+    [
+     648,
+     408
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 448,
+     "y": 408,
+     "with": "I1",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R4|pkgepsilon.build-39|I5",
+   "from": {
+    "route": "R4",
+    "station": "pkgepsilon.build-39"
+   },
+   "to": "I5",
+   "path": [
+    [
+     416,
+     440
+    ],
+    [
+     416,
+     448
+    ],
+    [
+     248,
+     448
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R4|pkgepsilon.check-41|I1",
+   "from": {
+    "route": "R4",
+    "station": "pkgepsilon.check-41"
+   },
+   "to": "I1",
+   "path": [
+    [
+     616,
+     424
+    ],
+    [
+     616,
+     416
+    ],
+    [
+     448,
+     416
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I5",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I5",
+   "path": [
+    [
+     240,
+     552
+    ],
+    [
+     240,
+     544
+    ],
+    [
+     248,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|lane|I6",
+   "from": {
+    "route": "R5",
+    "station": null
+   },
+   "to": "I6",
+   "path": [
+    [
+     640,
+     568
+    ],
+    [
+     640,
+     576
+    ],
+    [
+     648,
+     576
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R5|pkggamma.draft-44|I5",
+   "from": {
+    "route": "R5",
+    "station": "pkggamma.draft-44"
+   },
+   "to": "I5",
+   "path": [
+    [
+     616,
+     552
+    ],
+    [
+     616,
+     544
+    ],
+    [
+     248,
+     544
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 448,
+     "y": 544,
+     "with": "I1",
+     "kind": "bar"
+    }
+   ]
+  },
+  {
+   "id": "R5|pkggamma.plan-43|I6",
+   "from": {
+    "route": "R5",
+    "station": "pkggamma.plan-43"
+   },
+   "to": "I6",
+   "path": [
+    [
+     816,
+     568
+    ],
+    [
+     816,
+     576
+    ],
+    [
+     648,
+     576
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|lane|I6",
+   "from": {
+    "route": "R6",
+    "station": null
+   },
+   "to": "I6",
+   "path": [
+    [
+     640,
+     680
+    ],
+    [
+     640,
+     672
+    ],
+    [
+     648,
+     672
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|lane|I7",
+   "from": {
+    "route": "R6",
+    "station": null
+   },
+   "to": "I7",
+   "path": [
+    [
+     240,
+     696
+    ],
+    [
+     240,
+     704
+    ],
+    [
+     248,
+     704
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|pkgzeta.route-47|I7",
+   "from": {
+    "route": "R6",
+    "station": "pkgzeta.route-47"
+   },
+   "to": "I7",
+   "path": [
+    [
+     416,
+     696
+    ],
+    [
+     416,
+     704
+    ],
+    [
+     248,
+     704
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R6|pkgzeta.sync-46|I6",
+   "from": {
+    "route": "R6",
+    "station": "pkgzeta.sync-46"
+   },
+   "to": "I6",
+   "path": [
+    [
+     632,
+     680
+    ],
+    [
+     632,
+     672
+    ],
+    [
+     648,
+     672
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|index-49|I7",
+   "from": {
+    "route": "R7",
+    "station": "index-49"
+   },
+   "to": "I7",
+   "path": [
+    [
+     416,
+     808
+    ],
+    [
+     416,
+     800
+    ],
+    [
+     248,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|lane|I2",
+   "from": {
+    "route": "R7",
+    "station": null
+   },
+   "to": "I2",
+   "path": [
+    [
+     840,
+     808
+    ],
+    [
+     840,
+     800
+    ],
+    [
+     848,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|lane|I7",
+   "from": {
+    "route": "R7",
+    "station": null
+   },
+   "to": "I7",
+   "path": [
+    [
+     240,
+     808
+    ],
+    [
+     240,
+     800
+    ],
+    [
+     248,
+     800
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R7|probe-50|I2",
+   "from": {
+    "route": "R7",
+    "station": "probe-50"
+   },
+   "to": "I2",
+   "path": [
+    [
+     1016,
+     824
+    ],
+    [
+     1016,
+     864
+    ],
+    [
+     848,
+     864
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I1",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I1",
+   "path": [
+    [
+     440,
+     936
+    ],
+    [
+     440,
+     928
+    ],
+    [
+     448,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|lane|I2",
+   "from": {
+    "route": "R8",
+    "station": null
+   },
+   "to": "I2",
+   "path": [
+    [
+     840,
+     936
+    ],
+    [
+     840,
+     928
+    ],
+    [
+     848,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|oracle|I1",
+   "from": {
+    "route": "R8",
+    "station": "oracle"
+   },
+   "to": "I1",
+   "path": [
+    [
+     432,
+     936
+    ],
+    [
+     432,
+     928
+    ],
+    [
+     448,
+     928
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": []
+  },
+  {
+   "id": "R8|oracle|I2",
+   "from": {
+    "route": "R8",
+    "station": "oracle"
+   },
+   "to": "I2",
+   "path": [
+    [
+     424,
+     936
+    ],
+    [
+     424,
+     920
+    ],
+    [
+     848,
+     920
+    ]
+   ],
+   "angles": [
+    90,
+    0
+   ],
+   "hops": [
+    {
+     "x": 448,
+     "y": 920,
+     "with": "I1",
+     "kind": "bar"
+    }
+   ]
+  }
+ ],
+ "omissions": {
+  "who_commands_whom": true,
+  "single_dept_skills": 36,
+  "single_dept_mcp": 0,
+  "unused": 30,
+  "bars_capped": 0,
+  "unreadable_files": 0,
+  "labels_in_list": 0
+ },
+ "verification": {
+  "parity": {
+   "status": "matches",
+   "matched": 55,
+   "mismatches": [],
+   "reason": null
+  },
+  "unreadable": [],
+  "warnings": [
+   "empty-tools-value: agents/pkgbeta/route-29.md: tools: is empty; treated as inherit (no express)",
+   "symlink-outside-home: skills/syn-skill-61: symlink resolves outside the config home (target: ../../external-skills/syn-skill-61)",
+   "symlink-outside-home: skills/syn-skill-62: symlink resolves outside the config home (target: ../../external-skills/syn-skill-62)",
+   "symlink-outside-home: skills/syn-skill-63: symlink resolves outside the config home (target: ../../external-skills/syn-skill-63)",
+   "symlink-outside-home: skills/syn-skill-64: symlink resolves outside the config home (target: ../../external-skills/syn-skill-64)",
+   "symlink-outside-home: skills/syn-skill-65: symlink resolves outside the config home (target: ../../external-skills/syn-skill-65)",
+   "symlink-outside-home: skills/syn-skill-66: symlink resolves outside the config home (target: ../../external-skills/syn-skill-66)",
+   "symlink-outside-home: skills/syn-skill-67: symlink resolves outside the config home (target: ../../external-skills/syn-skill-67)",
+   "symlink-outside-home: skills/syn-skill-68: symlink resolves outside the config home (target: ../../external-skills/syn-skill-68)",
+   "mcp-unprobed: MCP tool usage unproven for 8 server(s): syn-mcp-01, syn-mcp-02, syn-mcp-03, syn-mcp-04, syn-mcp-05, syn-mcp-06, syn-mcp-07, syn-mcp-08"
+  ],
+  "infos": [],
+  "errors": [
+   "dangling-skill: skill 'syn-data-visualization' referenced by 'label-48' has no skill directory",
+   "dangling-skill: skill 'syn-missing-skill' referenced by 'lead-01' has no skill directory"
+  ]
+ },
+ "live": {
+  "status": "absent",
+  "at": null,
+  "states": {},
+  "unmatched": 0
+ },
+ "outline": {
+  "routes": [
+   {
+    "id": "R1",
+    "station_ids": [
+     "pkgalpha.audit-09",
+     "pkgalpha.build-03",
+     "pkgalpha.check-05",
+     "pkgalpha.draft-08",
+     "pkgalpha.index-13",
+     "pkgalpha.label-12",
+     "pkgalpha.lead-01",
+     "pkgalpha.merge-15",
+     "pkgalpha.plan-07",
+     "pkgalpha.probe-14",
+     "pkgalpha.review-02",
+     "pkgalpha.route-11",
+     "pkgalpha.scan-06",
+     "pkgalpha.shape-17",
+     "pkgalpha.sync-10",
+     "pkgalpha.trace-16",
+     "pkgalpha.write-04"
+    ]
+   },
+   {
+    "id": "R2",
+    "station_ids": [
+     "pkgbeta.audit-27",
+     "pkgbeta.build-21",
+     "pkgbeta.check-23",
+     "pkgbeta.draft-26",
+     "pkgbeta.forge-18",
+     "pkgbeta.lead-19",
+     "pkgbeta.plan-25",
+     "pkgbeta.review-20",
+     "pkgbeta.route-29",
+     "pkgbeta.scan-24",
+     "pkgbeta.sync-28",
+     "pkgbeta.write-22"
+    ]
+   },
+   {
+    "id": "R3",
+    "station_ids": [
+     "pkgdelta.forge-36",
+     "pkgdelta.index-31",
+     "pkgdelta.label-30",
+     "pkgdelta.lead-37",
+     "pkgdelta.merge-33",
+     "pkgdelta.probe-32",
+     "pkgdelta.review-38",
+     "pkgdelta.shape-35",
+     "pkgdelta.trace-34"
+    ]
+   },
+   {
+    "id": "R4",
+    "station_ids": [
+     "pkgepsilon.build-39",
+     "pkgepsilon.check-41",
+     "pkgepsilon.scan-42",
+     "pkgepsilon.write-40"
+    ]
+   },
+   {
+    "id": "R5",
+    "station_ids": [
+     "pkggamma.audit-45",
+     "pkggamma.draft-44",
+     "pkggamma.plan-43"
+    ]
+   },
+   {
+    "id": "R6",
+    "station_ids": [
+     "pkgzeta.route-47",
+     "pkgzeta.sync-46"
+    ]
+   },
+   {
+    "id": "R7",
+    "station_ids": [
+     "index-49",
+     "label-48",
+     "merge-51",
+     "probe-50",
+     "shape-53",
+     "trace-52"
+    ]
+   },
+   {
+    "id": "R8",
+    "station_ids": [
+     "oracle",
+     "reviewer"
+    ]
+   }
+  ],
+  "bars": [
+   {
+    "id": "I1",
+    "station_ids": [
+     "oracle",
+     "pkgdelta.probe-32",
+     "pkgepsilon.check-41"
+    ]
+   },
+   {
+    "id": "I2",
+    "station_ids": [
+     "oracle",
+     "pkgalpha.plan-07",
+     "probe-50"
+    ]
+   },
+   {
+    "id": "I3",
+    "station_ids": [
+     "pkgalpha.lead-01",
+     "pkgbeta.forge-18"
+    ]
+   },
+   {
+    "id": "I4",
+    "station_ids": [
+     "pkgbeta.lead-19",
+     "pkgdelta.index-31"
+    ]
+   },
+   {
+    "id": "I5",
+    "station_ids": [
+     "pkgepsilon.build-39",
+     "pkggamma.draft-44"
+    ]
+   },
+   {
+    "id": "I6",
+    "station_ids": [
+     "pkggamma.plan-43",
+     "pkgzeta.sync-46"
+    ]
+   },
+   {
+    "id": "I7",
+    "station_ids": [
+     "index-49",
+     "pkgzeta.route-47"
+    ]
+   },
+   {
+    "id": "I8",
+    "station_ids": [
+     "pkgalpha.draft-08",
+     "pkgbeta.lead-19"
+    ]
+   },
+   {
+    "id": "I9",
+    "station_ids": [
+     "pkgbeta.review-20",
+     "pkgdelta.merge-33"
+    ]
+   },
+   {
+    "id": "I10",
+    "station_ids": [
+     "pkgdelta.trace-34",
+     "pkgepsilon.build-39"
+    ]
+   }
+  ]
+ }
+}

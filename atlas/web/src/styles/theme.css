@@ -1,0 +1,392 @@
+/*
+ * pi-atlas — dark token table and page chrome base (art-director, G5).
+ *
+ * Single theme: dark. There is no light stylesheet and no prefers-color-scheme
+ * switching. Values below are LOCKED (STRATEGY §2.8). The colour literals in
+ * this file are the ONLY colour literals allowed anywhere under web/src/**
+ * (enforced by tests/visual/css_audit.py, hue-creep guard W6): the six locked tokens,
+ * the eight route tokens added by the P4 amendment v2 (user authority, the operator
+ * 2026-12-01; route hexes FROZEN by the art director, measured by tests/visual/colorblind_routes.py),
+ * and the seven CORVID chrome tokens added by the §8.3 amendment A-1/A-2 (2026-12-17).
+ * The corvid hexes are confined to the CHROME IDENTITY ZONE (header, footer, wordmark, character art,
+ * tooltip chips). Nothing on the map carries them.
+ *
+ * Cascade layers: React Flow CSS is imported into the `xyflow` layer, which sits
+ * below Tailwind utilities, so it can never override a utility class.
+ */
+
+/*
+ * ENTRY ORDER (required). Tailwind resolves its packages from the file that imports
+ * them, so the app entry (web/src/styles/app.css, not this file) imports Tailwind, then this file:
+ *
+ *     @layer theme, base, xyflow, components, utilities;
+ *     @import "tailwindcss/utilities.css" layer(utilities) source(none);
+ *     @import "@xyflow/react/dist/base.css" layer(xyflow);
+ *     @import "./theme.css";
+ *
+ * Preflight is deliberately NOT imported: its ::placeholder rule emits
+ * color-mix(… transparent), which is translucency. The minimal reset is below.
+ * `xyflow` sits between base and components, so React Flow CSS (imported into that
+ * layer later) is always below every Tailwind utility.
+ */
+@layer theme, base, xyflow, components, utilities;
+
+/* Chrome class names are scanned from the chrome source. (Canvas sources: see app.css.) */
+@source "../chrome";
+
+/* ── Bundled font (offline; never fetched at runtime) ─────────────────────── */
+/* Public Sans, OFL-1.1 (see fonts/OFL-PublicSans-LICENSE.txt). Verified in   */
+/* tests/visual/capture.py: tnum present; digits equal width under tabular-nums. */
+@font-face {
+  font-family: "Public Sans";
+  src: url("./fonts/public-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Public Sans";
+  src: url("./fonts/public-sans-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: block;
+}
+
+/* ── Tailwind v4 theme ────────────────────────────────────────────────────── */
+/* Reset every default (colours, radii, shadows, blur, fonts, easing, keyframes) */
+/* so that no utility can ever emit a banned value. Only this system remains.   */
+@theme {
+  --*: initial;
+
+  /* Colour, the six locked tokens (STRATEGY §2.8). Run and block carry STATE; ink carries bars, stations and
+     identity. Route hues below carry DEPARTMENT identity (P4 amendment v2). */
+  --color-substrate: #151514; /* the only background; flat                    */
+  --color-ink: #ECEBE6;       /* ~15:1 — lines, ticks, bars, numerals, identity */
+  --color-ink-2: #9A9A94;     /* model line, counts, idle ring, hatch, omissions */
+  --color-run: #5FBF86;       /* DEFINED, not spent in chrome (see handoff)     */
+  --color-block: #E0704F;     /* blocked glyph only                             */
+  --color-rule: #34342F;      /* decorative separators only; never meaning      */
+
+  /* Type: one neutral grotesque, sizes 11/12/13/15, weights 400/600 only. */
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --default-font-family: var(--font-sans);
+  /* No monospace anywhere, including model ids and paths. */
+  --default-mono-font-family: var(--font-sans);
+
+  --text-11: 11px;
+  --text-11--line-height: 16px;
+  --text-12: 12px;
+  --text-12--line-height: 16px;
+  --text-13: 13px;
+  --text-13--line-height: 20px;
+  --text-15: 15px;
+  --text-15--line-height: 24px;
+
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+
+  /* Spacing: 8px module. p-3 = 24px (page margin), h-6 = 48px (header), etc. */
+  --spacing: 8px;
+
+  /* Breakpoints (reset above, so declared explicitly). */
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+}
+
+/* Route palette: a SEPARATE `static` theme block. Tailwind v4 emits only the theme variables a utility uses, and the
+   route colours are read by var(--color-route-N) from the canvas and legend (a computed name the scanner cannot see),
+   so a plain @theme block would drop six of the eight (measured: only route-1 and route-8 were emitted). `static`
+   always emits them. The eight hexes are FROZEN (P4 amendment v2; tests/visual/colorblind_routes.py). */
+@theme static {
+  /* Route palette (P4 amendment v2; FROZEN, art-director measured: tests/visual/colorblind_routes.py). One hue per
+     department. A route's lane and its arms take its colour; interchange bars, stations and labels stay ink.
+     No route hue may collide with run or block (>= 15 dE2000 under every vision type, enforced). */
+  --color-route-1: #4688D9; /* R1: lane and arms of department route 1 (also its legend swatch) */
+  --color-route-2: #AA4666; /* R2: lane and arms of department route 2 */
+  --color-route-3: #C5A1F2; /* R3: lane and arms of department route 3 */
+  --color-route-4: #0B756A; /* R4: lane and arms of department route 4 */
+  --color-route-5: #CECFF1; /* R5: lane and arms of department route 5 */
+  --color-route-6: #7E56A4; /* R6: lane and arms of department route 6 */
+  --color-route-7: #A64842; /* R7: lane and arms of department route 7 (unpackaged) */
+  --color-route-8: #AD6C9F; /* R8: lane and arms of department route 8 (builtin) */
+
+  /* CORVID chrome tokens (STRATEGY §8.3 amendment A-1/A-2, 2026-12-17; allowlist triple amended together:
+     theme.css + tests/visual/css_audit.py TOKEN_HEX + tests/visual/contrast_tokens.py CORVID_LOCKED).
+     CHROME IDENTITY ZONE ONLY — header, footer, wordmark, character art, tooltip chips. Never the map:
+     no corvid colour, chip or accent appears on the canvas (P4 scope amendment A-1 binds the map, not the chrome).
+     Flat fills only; no alpha, color-mix, glow, gradient, blur or shadow (all still banned by css_audit).
+     Emitted statically so both utility classes (bg-robe) and var(--color-robe) consumers (the character SVG)
+     resolve, whichever the chrome uses. Measured by tests/visual/contrast_tokens.py. */
+  --color-robe: #313348;         /* corvid identity surface (wordmark top, chip-violet fill); SURFACE ONLY — 1.48 vs substrate */
+  --color-robe-shadow: #1C1E2E;  /* deeper identity surface (wordmark bottom); SURFACE ONLY — 1.11 vs substrate */
+  --color-amber: #FFA200;        /* the single corvid accent: wordmark O, active disclosure, character art — 9.07 vs substrate (text-grade) */
+  --color-chip-amber: #4A3125;   /* tooltip chip fill: delegation / subagent / MCP — ink on it 10.01 */
+  --color-chip-blue: #24393E;    /* tooltip chip fill: web / reference — ink on it 10.17 */
+  --color-chip-neutral: #33393A; /* tooltip chip fill: fallback (unclassified) — ink on it 9.84 */
+  --color-chip-violet: #313348;  /* tooltip chip fill: memory / goal — equals robe by design (ink on it 10.36) */
+}
+
+/* ── Shared chrome classes (components layer: below utilities, above base) ── */
+@layer components {
+  /* Rule-token separators. Decorative only, never carry meaning. */
+  .rule-t {
+    border-top: var(--stroke) solid var(--color-rule);
+  }
+
+  .rule-b {
+    border-bottom: var(--stroke) solid var(--color-rule);
+  }
+}
+
+/* ── React Flow → tokens (components layer: above base.css's xyflow layer) ── */
+/* base.css defines --xy-*-default fallbacks (see css_audit.py vendor allowance). These rules map the variables */
+/* the canvas uses onto the six tokens, so no canvas colour is a literal. Nothing here adds hue or effects.   */
+@layer components {
+  .react-flow {
+    --xy-background-color: var(--color-substrate);
+    --xy-attribution-background-color: transparent;
+    --xy-edge-stroke: currentColor;
+    --xy-edge-stroke-width: var(--stroke);
+    --xy-node-color: var(--color-ink);
+    --xy-handle-background-color: var(--color-rule);
+  }
+
+  /* Nodes and edges are inert to the pointer except their own hit boxes (.canvas-hit). Pan stays free. */
+  /* The base reset clamps every svg to max-width: 100%, which collapses React Flow's per-edge svg (its parent is */
+  /* zero-sized) and hides the edge. Edge svgs are positioned in the flow's own space: lift the clamp for them.  */
+  .react-flow__edges svg {
+    max-width: none;
+  }
+
+  .react-flow__node {
+    pointer-events: none;
+  }
+
+  .react-flow__edge {
+    pointer-events: none;
+  }
+
+  .canvas-hit {
+    pointer-events: auto;
+  }
+
+  /* Canvas line: a flat stroke in currentColor (forced colours keep the structure). One stroke token. Lanes and arms set */
+  /* their route colour as an inline `color` (edges.tsx); bars and stations inherit ink, so they stay ink.                 */
+  .canvas-line {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: var(--stroke);
+    stroke-linecap: butt;
+    stroke-linejoin: miter;
+  }
+
+  /* Interchange bar weight (element-class grammar, spec §1): the heaviest mark on the map. Same paint and caps as */
+  /* .canvas-line; only the weight differs. Used together with .canvas-line on the bar path (declared after it).  */
+  .canvas-bar {
+    stroke-width: 4px;
+  }
+
+  /* Lane hover strip (pointer-only, invisible): substrate paint, 24px wide, butt ends. Never focusable. */
+  .canvas-strip {
+    fill: none;
+    stroke: var(--color-substrate);
+    stroke-width: 24px;
+    stroke-linecap: butt;
+  }
+
+  /* Attribution: kept (MIT attribution link), small, ink-2, flat. See the handoff for the decision. */
+  .react-flow__attribution {
+    margin: 0;
+    padding: 0 8px;
+    font-size: 11px;
+    line-height: 16px;
+    background: transparent;
+  }
+
+  .react-flow__attribution a {
+    color: var(--color-ink-2);
+    text-decoration: underline;
+  }
+
+  .react-flow__panel {
+    margin: 16px;
+  }
+
+  /* Controls: zoom and fit only (showInteractive={false}). Flat, substrate, rule border, radius 0. */
+  /* Lifted clear of the attribution link (bottom-right). */
+  .react-flow__controls {
+    gap: 0;
+    margin-bottom: 40px;
+  }
+
+  .react-flow__controls-button {
+    width: 32px;
+    height: 32px;
+    padding: 8px;
+    background: var(--color-substrate);
+    border: 1px solid var(--color-rule);
+    color: var(--color-ink);
+  }
+
+  .react-flow__controls-button + .react-flow__controls-button {
+    margin-top: -1px;
+  }
+
+  .react-flow__controls-button:hover {
+    border-color: var(--color-ink-2);
+  }
+
+  .react-flow__controls-button svg {
+    width: 12px;
+    height: 12px;
+    max-width: 12px;
+    max-height: 12px;
+    fill: currentColor;
+  }
+
+  /* NodeResizer is not mounted; these keep its handle, if ever mounted, on the same flat rules. */
+  .react-flow__resize-control.handle {
+    border-color: var(--color-ink);
+    border-radius: 0;
+  }
+}
+
+/* ── Non-colour custom properties (the geometry tokens the chrome shares) ─── */
+@layer base {
+  :root {
+    color-scheme: dark; /* fixed dark UA chrome; this is not a theme switch */
+
+    --stroke: 1.5px;            /* one value for every line-level mark */
+    --focus-width: 2px;         /* the ONLY focus treatment */
+    --focus-offset: 2px;
+    --radius: 0;                /* radius 0 everywhere */
+
+    --header-height: 48px;
+    --page-margin: 24px;
+    /* Geometry tokens (live-feedback cycle 1, user authority 2026-12-01; src/layout/constants.ts is the source):
+       LANE_PITCH 96 → 128px and STATION_PITCH 136 → 200px. Canvas lane and station positions come from the frozen
+       payload; these vars are for any pitch-derived chrome spacing only. Synced by art, confirm cycle 2026-12-01. */
+    --lane-pitch: 128px;
+    --station-pitch: 200px;
+    --hub-pitch: 48px;
+    --label-gap: 8px;
+    --hit-min: 24px;            /* every interactive element: ≥24×24 hit area */
+
+    --motion-state: 120ms;      /* the single allowed transition duration */
+  }
+}
+
+/* ── Base: flat substrate, one ink, zero radius ───────────────────────────── */
+@layer base {
+  :where(*),
+  :where(*)::before,
+  :where(*)::after {
+    border-radius: 0;
+  }
+
+  /* Minimal reset (replaces preflight; see the entry-order note above). */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  ul,
+  ol,
+  dl,
+  dd,
+  figure {
+    margin: 0;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+
+  ul,
+  ol {
+    list-style: none;
+    padding: 0;
+  }
+
+  img,
+  svg {
+    display: block;
+    max-width: 100%;
+  }
+
+  html {
+    background-color: var(--color-substrate);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 20px;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-substrate);
+    color: var(--color-ink);
+  }
+
+  /* Text buttons: no pills, no badges, no fill. The control is the words. */
+  button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+    text-align: inherit;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  /* Focus: 2px ink outline, 2px offset. Always visible for keyboard focus. */
+  :focus-visible {
+    outline: var(--focus-width) solid var(--color-ink);
+    outline-offset: var(--focus-offset);
+  }
+
+  /* Lines and glyphs are drawn in currentColor so forced-colours keeps structure. */
+  svg {
+    overflow: visible;
+  }
+
+  /*
+   * The ONE allowed transition: a 120ms opacity fade on state glyphs.
+   * Each state glyph is always mounted; only its opacity changes (data-on).
+   * Under prefers-reduced-motion the change is instant.
+   */
+  .state-glyph {
+    opacity: 0;
+    transition: opacity var(--motion-state) linear;
+  }
+
+  .state-glyph[data-on="true"] {
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .state-glyph {
+      transition: none;
+    }
+  }
+}
