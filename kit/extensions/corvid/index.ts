@@ -88,6 +88,25 @@ import {
 import { registerToolChips } from "./tools.ts";
 import { collectResources, formatResourceDetail } from "./resources.ts";
 import { loadOdinRailArt, resetOdinRailArtCache } from "./odin-art.ts";
+import { readdirSync, readFileSync } from "node:fs";
+import { homedir } from "node:os";
+import { join } from "node:path";
+
+/** True when the installed pi-subagents bundle carries the corvid widget-
+ * suppression patch marker. A pi-subagents update can overwrite the patched
+ * bundle (0.91.0 did, 2026-12-21) and silently bring back the async/fleet
+ * widgets beside the pad — this check surfaces that at session start. */
+function piSubagentsWidgetPatchPresent(): boolean {
+	try {
+		const dir = process.env.PI_SUBAGENTS_DIR?.trim() || join(homedir(), ".pi/agent/npm/node_modules/pi-subagents");
+		const bundleDir = join(dir, "bundle");
+		return readdirSync(bundleDir)
+			.filter((f) => f.endsWith(".js"))
+			.some((f) => readFileSync(join(bundleDir, f), "utf8").includes("__CORVID_PAD_MONITOR"));
+	} catch {
+		return true; // absent/unreadable pi-subagents — nothing to check
+	}
+}
 
 // Barrel re-exports: the public surface (tests and tooling import it from
 // here — the pre-merge tests imported everything from extensions/corvid.ts).
@@ -139,6 +158,15 @@ export default function corvid(pi: ExtensionAPI): void {
 		if (ctx.hasUI) {
 			const art = loadOdinRailArt();
 			if (art.kind === "error") ctx.ui.notify(art.message, "error");
+			// pi-subagents widget-patch guard: an update can overwrite the
+			// patched bundle (0.91.0, 2026-12-21) and the duplicate widgets
+			// reappear in the chat area. Surface it + the one-line fix.
+			if (!piSubagentsWidgetPatchPresent()) {
+				ctx.ui.notify(
+					"corvid: pi-subagents bundle is UNPATCHED (an update overwrote the widget patch) — async widgets will duplicate the pad. Run: node ~/.pi/agent/extensions/corvid/patch-pi-subagents-widget.mjs",
+					"warning",
+				);
+			}
 		}
 	});
 

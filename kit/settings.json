@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.11.0",
   "theme": "glass",
   "defaultProvider": "openrouter",
   "defaultModel": "deepseek/deepseek-v4.1-flash-1214",
@@ -56,7 +56,7 @@
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.91.0",
     "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1"
   },
   "radiusIntroShown": true,

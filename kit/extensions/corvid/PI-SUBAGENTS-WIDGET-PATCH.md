@@ -2,6 +2,21 @@
 
 **Date:** 2026-12-15 (v2 same day) · **pi-subagents version at patch time:** 0.90.0 · **Status:** applied (v2)
 
+**2026-12-21 — pi-subagents 0.91.0 update (re-anchored + automated re-apply):**
+the 0.91.0 bundle changed three signatures, so the 0.90.0 anchors missed and the
+update silently reverted the patch (async card + fleet hint reappeared —
+observed live). Fixed:
+- anchors updated to the 0.91.0 shapes: `renderWidget(ctx, jobs, initiallyCollapsed = false, layout = "adaptive", fleetCommand = false)`,
+  `widgetJobTree(jobs, now, owners, sessionCwd)`,
+  `buildSingleLineWidgetLines(jobs, theme, width, frame, elapsedSuffix = "", projectionFor = workflowWidgetProjectionLookup())`
+  (the three fleet-status guards matched unchanged); applied to `chunk-3X4GNRN5.js`.
+- **Wire the patcher into your post-update hook** (after the glass patch, non-fatal) —
+  it then re-applies automatically and the "REQUIRED after every update" step is no
+  longer a human-only chore.
+- **corvid session_start warns** (`ctx.ui.notify`, warning) when the installed
+  bundle no longer carries `__CORVID_PAD_MONITOR` (pi-subagents moved: set
+  `PI_SUBAGENTS_DIR` if not at the default path).
+
 ## Why
 
 the operator's live evidence (screenshot 2026-12-15, `~/Pictures/Screenshots/Screenshot_20261215_095211.png`):

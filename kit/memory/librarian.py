@@ -179,8 +179,11 @@ STRUCTURED OBSERVATIONS (already redacted):
         if os.environ.get(key): env[key]=os.environ[key]
     try:
         agent_prompt=(HERE/'agents/memory-librarian.md').read_text(encoding='utf-8')
+        # Payload by STDIN, never argv (CRON-DRIFT-LIBRARIAN 2026-11-04: E2BIG 'Argument list too long'
+        # when observations+existing push the prompt past ARG_MAX). pi prepends piped stdin to the prompt.
         p=subprocess.run([str(HERE/'bin/pi'),'--print','--no-session','--no-tools','--no-extensions','--model',MODEL,
-                          '--system-prompt',agent_prompt,prompt],
+                          '--system-prompt',agent_prompt],
+                         input=prompt,
                          cwd=str(HERE),env=env,text=True,capture_output=True,timeout=600)
         data=extract_json(p.stdout)
         return data, p.returncode, (p.stderr[-1000:] if p.stderr else '')

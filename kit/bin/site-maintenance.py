@@ -43,6 +43,7 @@ import socket
 import ssl
 import subprocess
 import sys
+import threading
 import time
 import tomllib
 import urllib.error
@@ -54,6 +55,17 @@ from pathlib import Path
 
 EXIT_OK, EXIT_REFUSED, EXIT_INCONCLUSIVE, EXIT_ERROR = 0, 1, 2, 3
 UA = "Mozilla/5.0 (compatible; site-maintenance/1.0; report-only)"
+# Polite-crawl pacing: minimum seconds between request starts to the same external
+# destination IP (paced by resolved IP, not hostname: several sites may share one server,
+# so per-hostname pacing multiplies the rate). A burst in the worker pool can trip a
+# shared host's anti-bot (observed 2026-12-18 and 2026-12-20), even at 1 req/s per
+# hostname. Loopback is not paced.
+REQUEST_SPACING_S = 3.0
+# Circuit breaker: after this many consecutive hard failures (timeout / connection error /
+# 429 / 5xx) to one destination IP, stop sending requests there for the cooldown and let
+# the checks go inconclusive. Prevents a check from hammering a refusing host into a ban.
+BREAKER_THRESHOLD = 4
+BREAKER_COOLDOWN_S = 1800
 INTERSTITIAL_TITLE_MARKERS = ("one moment, please", "just a moment", "checking your browser",
                               "attention required")
 MAX_PAGE = 2_000_000
@@ -207,6 +219,12 @@ DEFAULT_CONFIG = {
     "max_links": 200,
     "max_secret_urls": 50,
     "max_drift_files": 400,
+    # Quiet-crawl posture (2026-12-20): attack-shaped exposure probes (/.env, /.git/HEAD,
+    # /wp-config.php.bak, /backup.zip ...) are OFF by default — they are literal scanners'
+    # signatures and the host's WAF 403s them then bans the IP. Drift is sampled: at most
+    # max_drift_checks files per site per run, rotating by hash(date|path).
+    "exposure_probes": False,
+    "max_drift_checks": 24,
     "max_drift_file_bytes": 5_242_880,
     "notify": True,
     "feeds": {
@@ -240,7 +258,7 @@ def load_config(p: Paths) -> dict:
 def dump_config(cfg: dict) -> str:
     out = ["# site-maintenance config. `armed` is flipped only by the orchestrator at arm time (see skill)."]
     for k in ("armed", "control_hosts", "request_timeout_s", "max_links", "max_secret_urls",
-              "max_drift_files", "max_drift_file_bytes", "notify"):
+              "max_drift_files", "max_drift_file_bytes", "exposure_probes", "max_drift_checks", "notify"):
         out.append(f"{k} = {toml_val(cfg[k])}")
     for section in ("feeds", "digest"):
         out.append("")
@@ -404,11 +422,67 @@ class Resp:
 
 
 _OPENER = urllib.request.build_opener()
+_PACE_LOCK = threading.Lock()
+_PACE_NEXT: dict[str, float] = {}
+_DNS_CACHE: dict[str, tuple[float, str]] = {}
+_BREAK_LOCK = threading.Lock()
+_BREAK_FAILS: dict[str, int] = {}
+_BREAK_OPEN_UNTIL: dict[str, float] = {}
+
+
+def _is_loopback(host: str) -> bool:
+    return not host or host == "localhost" or host.startswith("127.") or host == "::1"
+
+
+def _dest_key(host: str) -> str:
+    """Destination-IP bucket for pacing/breaker (DNS cached 5 min; falls back to hostname)."""
+    now = time.monotonic()
+    hit = _DNS_CACHE.get(host)
+    if hit and hit[0] > now:
+        return hit[1]
+    try:
+        ip = socket.getaddrinfo(host, None, proto=socket.IPPROTO_TCP)[0][4][0]
+    except OSError:
+        ip = host
+    _DNS_CACHE[host] = (now + 300.0, ip)
+    return ip
+
+
+def _pace(key: str) -> None:
+    with _PACE_LOCK:
+        at = max(_PACE_NEXT.get(key, 0.0), time.monotonic())
+        _PACE_NEXT[key] = at + REQUEST_SPACING_S
+    delay = at - time.monotonic()
+    if delay > 0:
+        time.sleep(delay)
+
+
+def _breaker_open(key: str) -> bool:
+    with _BREAK_LOCK:
+        return _BREAK_OPEN_UNTIL.get(key, 0.0) > time.monotonic()
+
+
+def _breaker_record(key: str, failed: bool) -> None:
+    with _BREAK_LOCK:
+        if not failed:
+            _BREAK_FAILS[key] = 0
+            _BREAK_OPEN_UNTIL.pop(key, None)
+            return
+        n = _BREAK_FAILS.get(key, 0) + 1
+        _BREAK_FAILS[key] = n
+        if n >= BREAKER_THRESHOLD:
+            _BREAK_OPEN_UNTIL[key] = time.monotonic() + BREAKER_COOLDOWN_S
 
 
 def fetch(url: str, method: str = "GET", cap: int = MAX_PAGE, timeout: float = 15,
           headers: dict | None = None) -> Resp:
     """Read-only HTTP. Bodies are capped; callers decide what to keep (nothing is persisted)."""
+    host = (urllib.parse.urlsplit(url).hostname or "").lower()
+    key = None if _is_loopback(host) else _dest_key(host)
+    if key is not None:
+        if _breaker_open(key):
+            return Resp(None, {}, None, url, "CircuitOpen")
+        _pace(key)
     hdrs = {"User-Agent": UA, "Accept": "*/*"}
     if headers:
         hdrs.update(headers)
@@ -416,6 +490,8 @@ def fetch(url: str, method: str = "GET", cap: int = MAX_PAGE, timeout: float = 1
     try:
         with _OPENER.open(req, timeout=timeout) as r:
             body = r.read(cap) if method != "HEAD" else None
+            if key is not None:
+                _breaker_record(key, r.status == 429 or r.status >= 500)
             return Resp(r.status, {k.lower(): v for k, v in r.headers.items()}, body, r.geturl(), None)
     except urllib.error.HTTPError as e:
         body = None
@@ -426,8 +502,12 @@ def fetch(url: str, method: str = "GET", cap: int = MAX_PAGE, timeout: float = 1
             body = None
         finally:
             e.close()
+        if key is not None:
+            _breaker_record(key, e.code == 429 or e.code >= 500)
         return Resp(e.code, {k.lower(): v for k, v in (e.headers or {}).items()}, body, url, None)
     except Exception as e:  # network, DNS, TLS, timeout: class name only
+        if key is not None:
+            _breaker_record(key, True)
         return Resp(None, {}, None, url, type(e).__name__)
 
 
@@ -573,7 +653,10 @@ def check_uptime(r: SiteResult, canon: str, timeout: float) -> Resp:
     r.run("UPTIME")
     home = r.get(canon, timeout=timeout)
     if home.status is None:
-        r.fail("UPTIME", "high", "canonical", f"unreachable: {home.error}")
+        if home.error == "CircuitOpen":
+            r.inconc("UPTIME", "circuit open: host not answering after repeated failures; check aborted")
+        else:
+            r.fail("UPTIME", "high", "canonical", f"unreachable: {home.error}")
     elif home.status in (401, 403, 429):
         r.inconc("UPTIME", f"blocked or rate-limited: HTTP {home.status}")
     elif home.status >= 400:
@@ -928,6 +1011,12 @@ def check_drift(r: SiteResult, site: dict, origin: str, cfg: dict, timeout: floa
     if len(files) > cfg["max_drift_files"]:
         r.inconc(cid, f"{len(files)} files exceed max_drift_files cap; not compared")
         return
+    sample_cap = int(cfg.get("max_drift_checks", 24))
+    if sample_cap > 0 and len(files) > sample_cap:
+        day = now_utc().strftime("%Y-%m-%d")
+        files = sorted(files, key=lambda t: hashlib.sha256(f"{day}|{t[0]}".encode()).hexdigest())[:sample_cap]
+        info["sampled"] = len(files)
+        r.extra["drift"] = info
     mismatched = missing = blocked = compared = 0
 
     # Conditional-GET cache (state/drift-cache.json): when the git blob for a file is
@@ -952,7 +1041,7 @@ def check_drift(r: SiteResult, site: dict, origin: str, cfg: dict, timeout: floa
                 hdrs = {"If-Modified-Since": ent["lastmod"]}
         return fetch(origin + "/" + urllib.parse.quote(rel), cap=max_bytes + 1, timeout=timeout, headers=hdrs)
 
-    workers = int(cfg.get("drift_workers", 8))
+    workers = int(cfg.get("drift_workers", 2))
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         served_list = list(pool.map(_get, files))
     for (rel, sha), rsp in zip(files, served_list):
@@ -1115,7 +1204,8 @@ def check_site(site: dict, cfg: dict, p=None) -> SiteResult:
     check_tls(r, canon, timeout)
     check_domain(r, site, timeout)
     page, sitemap_locs = check_hygiene(r, site, origin, canon, home, timeout)
-    check_exposure(r, origin, timeout)
+    if cfg.get("exposure_probes"):
+        check_exposure(r, origin, timeout)
     check_drift(r, site, origin, cfg, timeout, p)
     check_links(r, origin, canon, page, sitemap_locs, cfg, timeout)
     check_secrets(r, origin, canon, page, sitemap_locs, cfg, timeout)
@@ -1731,6 +1821,9 @@ def cmd_check(p: Paths, args) -> int:
     if args.control_hosts:
         cfg["control_hosts"] = args.control_hosts.split(",")
     sites = active_sites(p)
+    ref = getattr(args, "ref", None)
+    if ref:
+        sites = [s for s in sites if s["ref"] == ref]
     run = Run("check", p)
     rc = EXIT_ERROR
     try:
@@ -1977,6 +2070,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("check")
     c.add_argument("--control-hosts", help="comma-separated override (tests / drills)")
+    c.add_argument("--ref", help="only check one site (PRJ-####) — drill/validation")
     f = sub.add_parser("feeds")
     f.add_argument("--only", choices=["kev", "nvd", "hn", "hugo"])
     f.add_argument("--notify", action="store_true")

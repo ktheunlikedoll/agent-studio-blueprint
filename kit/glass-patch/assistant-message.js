@@ -53,13 +53,16 @@ class GlassFrame {
     }
 }
 // glass-ui patch: block-glyph thought bubble for COLLAPSED thinking (near-white silhouette, violet label)
+const TB_WORDS = "thinking,pondering,cogitating,musing,reflecting,contemplating,ruminating,deliberating,reasoning,mulling,brooding,wondering,puzzling,meditating,weighing,considering,plotting,scheming,speculating,hypothesizing,theorizing,analyzing,exploring,imagining,envisioning,dreaming,calculating,computing,processing,deciphering,untangling,sifting,gathering,scouting,surveying,percolating,brewing,simmering,marinating,dissecting,examining,probing,questioning,brainstorming,ideating,deducing,inferring,synthesizing,connecting,crafting,hatching,wandering,noodling,ratiocinating,philosophizing,appraising,evaluating,assessing,interpreting,decoding,parsing,conjecturing,surmising,postulating,extrapolating,triangulating,correlating,scrutinizing,perusing,investigating,delving,excavating,spelunking,sleuthing,scavenging,foraging,rummaging,fossicking,roaming,meandering,wayfaring,questing,winnowing,collating,cataloguing,distilling,steeping,fermenting,clarifying,unravelling,tracing,weaving,forging,whittling,tinkering,honing,sketching,drafting,architecting,orchestrating,prototyping,iterating,simulating,conjuring";
 class ThoughtBubble {
     label;
     active;
+    seed;
     cache;
-    constructor(label, active) {
+    constructor(label, active, seed) {
         this.label = label;
         this.active = !!active;
+        this.seed = seed ?? "";
     }
     invalidate() {
         this.cache = undefined;
@@ -67,12 +70,15 @@ class ThoughtBubble {
     render(width) {
         const white = theme.colors["text"], violet = theme.colors["customMessageBg"];
         const paint = (s) => theme.style(s, { fg: white });
-        const center = theme.italic(theme.style("\u231b " + this.label, { fg: violet, bg: white }));
+        const words = TB_WORDS.split(",");
+        const h = ((s) => { let x = 0; for (let i = 0; i < s.length; i++) x = (x * 31 + s.charCodeAt(i)) | 0; return Math.abs(x); })(this.seed || String(Math.random()));
+        const label = this.label.replace(/Thinking/i, words[h % words.length]);
+        const center = theme.italic(theme.style("\u231b " + label, { fg: violet, bg: white }));
         const cw = visibleWidth(center);
         const W = cw + 10;
         if (width < W + 4) return [truncateToWidth(center, width)];
         const frame = this.active ? Math.floor(Date.now() / 260) % 4 : 0;
-        if (this.cache && this.cache.width === width && this.cache.frame === frame) return this.cache.out;
+        if (this.cache && this.cache.width === width && this.cache.frame === frame && this.cache.label === label) return this.cache.out;
         const body = "█".repeat(W - 2);
         const tail = [[W - 7, W - 10, 2], [W - 7, W - 11, 3], [W - 8, W - 11, 2], [W - 8, W - 10, 1]][frame];
         const out = [
@@ -82,7 +88,7 @@ class ThoughtBubble {
             paint(" ".repeat(tail[0]) + "▄▄"),
             paint(" ".repeat(tail[1]) + "▄" + " ".repeat(tail[2]) + "▀▀"),
         ];
-        return (this.cache = { width, frame, out }, out);
+        return (this.cache = { width, frame, label, out }, out);
     }
 }
 // ===== end glass-ui patch =====
@@ -228,7 +234,7 @@ export class AssistantMessageComponent extends Container {
                 // glass-ui patch: thinking renders inside a rounded filled frame;
                 // hidden thinking renders as a block-glyph thought bubble
                 const thinkingComponent = hidden
-                    ? new ThoughtBubble(this.hiddenThinkingLabel, this.isStreaming)
+                    ? new ThoughtBubble(this.hiddenThinkingLabel, this.isStreaming, (this._tbSeed ?? (this._tbSeed = Math.random())) + ":" + runIndex)
                     : new GlassFrame(markdownBlock("thinking", thinking, () => new Markdown(thinking, 0, 0, this.markdownTheme, {
                         color: (text) => theme.fg("thinkingText", text),
                         italic: true,

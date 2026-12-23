@@ -1,0 +1,11 @@
+[Unit]
+Description=OpenRouter seat-model routing drift check (Standing Policy #16)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/.pi/agent
+Environment=HOME=%h
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/%U/bus
+ExecStart=/usr/bin/python3 %h/.pi/agent/bin/openrouter-routing-check.py
+TimeoutStartSec=600

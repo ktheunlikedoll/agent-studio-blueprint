@@ -4,6 +4,7 @@
 # runs only in manual mode (or via the /memory-consolidate command) until the operator arms it.
 # RE-ARM ONLY AFTER: librarian gate v2 (ADD/UPDATE/NOOP/CONFLICT, fail-closed), --no-tools/--no-extensions
 # confirmed in the invoke call, scope allowlist active, fallback fail-closed, one manual shakeout with persisted output.
+# The consolidation prompt is piped to the model via STDIN, never argv (E2BIG fix).
 # Cron form: 0 5 * * * ${PI_CONFIG_DIR:-$HOME/.pi/agent}/bin/memory-librarian-cron.sh
 set -eu
 AGENT_DIR=${PI_CONFIG_DIR:-$HOME/.pi/agent}

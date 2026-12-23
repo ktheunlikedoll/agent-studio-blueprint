@@ -142,18 +142,18 @@ const FILTER = "  jobs = __corvidSuppressLiveJobs(jobs);\n";
 const ASYNC_ANCHORS = [
 	{
 		name: "renderWidget (mount/update/unmount path)",
-		anchor: 'function renderWidget(ctx, jobs, initiallyCollapsed = false, layout = "adaptive") {\n',
-		replacement: 'function renderWidget(ctx, jobs, initiallyCollapsed = false, layout = "adaptive") {\n' + FILTER,
+		anchor: 'function renderWidget(ctx, jobs, initiallyCollapsed = false, layout = "adaptive", fleetCommand = false) {\n',
+		replacement: 'function renderWidget(ctx, jobs, initiallyCollapsed = false, layout = "adaptive", fleetCommand = false) {\n' + FILTER,
 	},
 	{
 		name: "widgetJobTree (mounted component animation re-renders)",
-		anchor: "function widgetJobTree(jobs, now) {\n",
-		replacement: "function widgetJobTree(jobs, now) {\n" + FILTER,
+		anchor: "function widgetJobTree(jobs, now, owners, sessionCwd) {\n",
+		replacement: "function widgetJobTree(jobs, now, owners, sessionCwd) {\n" + FILTER,
 	},
 	{
 		name: "buildSingleLineWidgetLines (collapsed one-line variant)",
-		anchor: 'function buildSingleLineWidgetLines(jobs, theme, width, frame, elapsedSuffix = "") {\n',
-		replacement: 'function buildSingleLineWidgetLines(jobs, theme, width, frame, elapsedSuffix = "") {\n' + FILTER,
+		anchor: 'function buildSingleLineWidgetLines(jobs, theme, width, frame, elapsedSuffix = "", projectionFor = workflowWidgetProjectionLookup()) {\n',
+		replacement: 'function buildSingleLineWidgetLines(jobs, theme, width, frame, elapsedSuffix = "", projectionFor = workflowWidgetProjectionLookup()) {\n' + FILTER,
 	},
 ];
 
